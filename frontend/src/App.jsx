@@ -1,13407 +1,2598 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap");
-
-:root {
-  font-family:
-    Inter,
-    system-ui,
-    -apple-system,
-    BlinkMacSystemFont,
-    "Segoe UI",
-    sans-serif;
-  color: var(--ui-color-5835693a2e);
-  background: var(--ui-color-e5042cd375);
-  color-scheme: dark;
-  --bg: #050816;
-  --panel: #040918;
-  --panel2: #0b152a;
-  --border: var(--ui-color-8d851f19a5);
-  --muted: #8392ab;
-  --blue: #55c8ff;
-  --blue-soft: #10213b;
-
-  /* Theme color tokens */
-  --ui-color-5835693a2e: #e8f0fb;
-  --ui-color-e5042cd375: #050816;
-  --ui-color-8d851f19a5: #1c2a43;
-  --ui-color-929958b29e: #122755;
-  --ui-color-2ea340b23d: #040918;
-  --ui-color-d99fb6a0ec: #11385a;
-  --ui-color-1f67123d2f: #55c8ff;
-  --ui-color-16acd64abb: #70809b;
-  --ui-color-3eb224453e: #213454;
-  --ui-color-60a46e89e0: #0b152a;
-  --ui-color-8c135ee6f4: #8593ad;
-  --ui-color-becd3d7efa: #aebbd0;
-  --ui-color-389affed06: #263958;
-  --ui-color-2345214417: #091327;
-  --ui-color-bc2510900d: #55c8ff20;
-  --ui-color-c2047bb66b: #314766;
-  --ui-color-0e70d494c9: #1b2b45;
-  --ui-color-27cce96bdf: #071126;
-  --ui-color-b4169a0221: #09162b;
-  --ui-color-3306964fb3: #1a2c47;
-  --ui-color-298dd2d2e1: #dce8f8;
-  --ui-color-e1a8e319b3: #0d1d36;
-  --ui-color-afbc2cdf60: #102641;
-  --ui-color-da2737f39b: #65d3ff;
-  --ui-color-54c79e0bc8: #8da3c0;
-  --ui-color-8886e713b1: #050d1d;
-  --ui-color-5711538d13: #93a9c7;
-  --ui-color-9db3c38a74: #0b1a30;
-  --ui-color-a4c9244e00: #d3e9ff;
-  --ui-color-e3d49a1c35: #203450;
-  --ui-color-8e4bc2ab07: #6e86a5;
-  --ui-color-3adc773869: #1b2d48;
-  --ui-color-0d8bd26204: #0d1930;
-  --ui-color-0c9e0d9f9a: #526783;
-  --ui-color-44e135d473: #637a99;
-  --ui-color-815a9ad009: #8392ab;
-  --ui-color-51d2cc52fc: #17233b;
-  --ui-color-bd91ccb2dc: #050b1b;
-  --ui-color-45f81f838f: #4ade80;
-  --ui-color-383883a017: #4ade8055;
-  --ui-color-b957127b16: #1d3150;
-  --ui-color-ca8765f2b2: #8297b5;
-  --ui-color-a3bbd2a010: #1d2e4c;
-  --ui-color-e4bff9deb8: #32618e;
-  --ui-color-38ab4cbf73: #6e89aa;
-  --ui-color-f8e1d4d03e: #1d4563;
-  --ui-color-5b454e887e: #10243e;
-  --ui-color-ba4edba555: #61d5ff;
-  --ui-color-172b6efa3b: #174064;
-  --ui-color-8e749a9b77: #d9f3ff;
-  --ui-color-bb78e47f2c: #cbd7e8;
-  --ui-color-ad2fcd9203: #1c2d4b;
-  --ui-color-e86479fe88: #d0dced;
-  --ui-color-3fc2adb188: #091429;
-  --ui-color-120ac42110: #10213b;
-  --ui-color-1f137dbd40: #244367;
-  --ui-color-07bf020ddf: #73d5ff;
-  --ui-color-3e7731906e: #10243b;
-  --ui-color-eb6e44f3c9: #263d5c;
-  --ui-color-0c7b677f70: #9cddff;
-  --ui-color-37b04c7ad7: #2a4262;
-  --ui-color-55b1ae50c6: #071225;
-  --ui-color-2fdc2ab289: #86ddff;
-  --ui-color-371b1f1962: #263a57;
-  --ui-color-7bfd0c4253: #0a1830;
-  --ui-color-2b2f624bb0: #263c5c;
-  --ui-color-60c8c2a7cb: #050b17;
-  --ui-color-8ff6eb1e9f: #8fa8c8;
-  --ui-color-5d3d714d94: #0e1a2e;
-  --ui-color-b480edcfb8: #355578;
-  --ui-color-deaafac4ad: #10243d;
-  --ui-color-52ab678dfd: #d4e8ff;
-  --ui-color-e246bb7020: #d7e6fa;
-  --ui-color-b81a56f733: #a8b7cc;
-  --ui-color-53957204a6: #203454;
-  --ui-color-1e59be20de: #071023;
-  --ui-color-f10770bf5f: #0005;
-  --ui-color-00d597e8cc: #edf5ff;
-  --ui-color-ec87e494f0: #647895;
-  --ui-color-847986321e: #04101a;
-  --ui-color-a227190c3e: #52637e;
-  --ui-color-f290aa1d9f: #8ba0bb;
-  --ui-color-9d69ea42c2: #506580;
-  --ui-color-8a07f9fb46: #10254a;
-  --ui-color-904cc4ab33: #070f20;
-  --ui-color-94d71b5944: #030711;
-  --ui-color-d82ccd4102: #dce9fa;
-  --ui-color-fe7c71a66d: #294363;
-  --ui-color-6d5747f531: #050c19;
-  --ui-color-7bdc44be1f: #0009;
-  --ui-color-00780c0716: #2f9fff12;
-  --ui-color-b89a09b1ac: #0b1628;
-  --ui-color-6b7b321647: #1b2e49;
-  --ui-color-74f7d01f84: #8da5c5;
-  --ui-color-100c928939: #ff6e6e;
-  --ui-color-8d926cefd7: #f8c75e;
-  --ui-color-606a667a88: #51d99b;
-  --ui-color-a3eff025c1: #506b8c;
-  --ui-color-e71d355bd8: #103252;
-  --ui-color-40bb13c92e: #2b6388;
-  --ui-color-c91915a5f5: #8097b8;
-  --ui-color-3b742c438c: #1b2d49;
-  --ui-color-44ecdacd15: #030813;
-  --ui-color-27ba32377e: #526985;
-  --ui-color-8b51a37486: #aebfd5;
-  --ui-color-3260dc64e0: #5be0a0;
-  --ui-color-90bdae8c2c: #59718f;
-  --ui-color-7e5954737a: #7f97b7;
-  --ui-color-48c60e5e2b: #17263c;
-  --ui-color-5d357e22ec: #2586d5;
-  --ui-color-abd053d69f: #55c8ff55;
-  --ui-color-48fd5ea06e: #617995;
-  --ui-color-2a475ba3de: #2a4567;
-  --ui-color-c7f8373775: #0b1a2e;
-  --ui-color-d0af700b22: #c4d8f0;
-  --ui-color-c72ff859a8: #071329;
-  --ui-color-f9b4ac0b80: #70d7ff;
-  --ui-color-1ec427e80e: #13243d;
-  --ui-color-f263faf86b: #8cddff;
-  --ui-color-d0c2126f5e: rgba(130, 185, 224, 0.2);
-  --ui-color-20b11b0e61: #030915;
-  --ui-color-03b58f821f: rgba(31, 102, 158, 0.24);
-  --ui-color-b8d297fd3c: rgba(28, 91, 135, 0.2);
-  --ui-color-609bf15167: #030713;
-  --ui-color-2b15f3b23d: #07152b;
-  --ui-color-ec08013f87: rgba(4, 12, 27, 0.73);
-  --ui-color-99926328f5: rgba(0, 0, 0, 0.2);
-  --ui-color-05a7ad3542: rgba(255, 255, 255, 0.035);
-  --ui-color-e010d24282: rgba(50, 177, 238, 0.18);
-  --ui-color-1825b7e6a9: rgba(10, 39, 75, 0.62);
-  --ui-color-13f01deccf: rgba(87, 201, 255, 0.24);
-  --ui-color-8013a22b61: rgba(43, 174, 235, 0.12);
-  --ui-color-536e662fd2: rgba(255, 255, 255, 0.1);
-  --ui-color-6b1a3f18ae: #8da7c4;
-  --ui-color-df087258f6: rgba(18, 48, 78, 0.62);
-  --ui-color-2988b9f260: rgba(7, 19, 39, 0.52);
-  --ui-color-27d4be2250: rgba(94, 178, 224, 0.19);
-  --ui-color-7dbe0b1af5: rgba(5, 15, 32, 0.45);
-  --ui-color-928c89d3d5: rgba(108, 161, 205, 0.16);
-  --ui-color-45eebeb4f2: rgba(10, 27, 49, 0.52);
-  --ui-color-1306393276: rgba(3, 11, 25, 0.38);
-  --ui-color-a742f8c979: rgba(30, 92, 133, 0.22);
-  --ui-color-2f37fe9740: rgba(3, 13, 29, 0.54);
-  --ui-color-73268d4449: rgba(114, 164, 204, 0.22);
-  --ui-color-1bf405bd2e: rgba(119, 177, 220, 0.18);
-  --ui-color-3b7a19b651: rgba(12, 28, 52, 0.62);
-  --ui-color-2bdc9ce22a: rgba(4, 12, 26, 0.52);
-  --ui-color-299efcc69f: rgba(0, 0, 0, 0.22);
-  --ui-color-ad25fa5ae8: rgba(5, 14, 30, 0.38);
-  --ui-color-cfe493885f: rgba(130, 185, 224, 0.12);
-  --ui-color-6032f29807: rgba(74, 218, 172, 0.45);
-  --ui-color-59a19c78f6: rgba(33, 105, 159, 0.14);
-  --ui-color-729bd00d75: rgba(131, 185, 222, 0.17);
-  --ui-color-2e577c66ff: rgba(15, 34, 61, 0.48);
-  --ui-color-4573565168: rgba(5, 14, 29, 0.3);
-  --ui-color-522cb3155b: rgba(0, 0, 0, 0.12);
-  --ui-color-e1461e2fb6: #83d8ff;
-  --ui-color-c21b3a616a: rgba(90, 207, 255, 0.25);
-  --ui-color-348270d8e7: rgba(10, 38, 70, 0.46);
-  --ui-color-e0fe8d6896: rgba(105, 204, 247, 0.22);
-  --ui-color-831c1e22a4: rgba(34, 151, 218, 0.13);
-  --ui-color-b3a3e8cf62: rgba(255, 255, 255, 0.08);
-  --ui-color-1fecc4a489: #69d3ff;
-  --ui-color-23dda3e38c: #a6bad1;
-  --ui-color-96293acd2d: rgba(24, 54, 83, 0.6);
-  --ui-color-c1828f37f9: rgba(8, 21, 42, 0.48);
-  --ui-color-57329c6f3c: #dceafa;
-  --ui-color-d3e253816c: rgba(255, 255, 255, 0.045);
-  --ui-color-fcd59425eb: rgba(94, 208, 255, 0.55);
-  --ui-color-770b45a477: rgba(24, 77, 112, 0.7);
-  --ui-color-6a64454609: rgba(8, 25, 48, 0.62);
-  --ui-color-bacd6d4d42: rgba(0, 0, 0, 0.18);
-  --ui-color-2230745c0e: rgba(45, 173, 233, 0.08);
-  --ui-color-eae2cebff1: #67d1ff;
-  --ui-color-f905d68141: #74d6ff;
-  --ui-color-8b07befb73: rgba(127, 179, 218, 0.17);
-  --ui-color-c6fb9e5023: rgba(8, 20, 39, 0.72);
-  --ui-color-9da0c23e4e: rgba(18, 65, 100, 0.76);
-  --ui-color-de9fc41b12: rgba(76, 186, 242, 0.25);
-  --ui-color-8cad37e266: rgba(13, 43, 71, 0.75);
-  --ui-color-914cc2fd5c: rgba(94, 201, 248, 0.22);
-  --ui-color-a82d5dc2d9: #72d9ff;
-  --ui-color-2e08309865: rgba(130, 185, 224, 0.24);
-  --ui-color-0f163ece93: rgba(7, 17, 34, 0.8);
-  --ui-color-33ade86742: rgba(255, 255, 255, 0.05);
-  --ui-color-47b0858fe2: #2db7f2;
-  --ui-color-9880b6c8a3: #087bc6;
-  --ui-color-77835406a5: rgba(20, 151, 219, 0.2);
-  --ui-color-521651d33a: rgba(85, 200, 255, 0.32);
-  --ui-color-e666000822: rgba(35, 137, 205, 0.22);
-  --ui-color-29d37335f8: rgba(20, 70, 112, 0.12);
-  --ui-color-f8c437e5dc: #eaf7ff;
-  --ui-color-46782f4e3a: rgba(85, 200, 255, 0.7);
-  --ui-color-09c84f3bce: rgba(35, 137, 205, 0.34);
-  --ui-color-5815d78186: rgba(20, 70, 112, 0.2);
-  --ui-color-2180da2492: rgba(85, 200, 255, 0.13);
-  --ui-color-6bae7c35e4: rgba(141, 167, 196, 0.22);
-  --ui-color-cd7d1a334e: #8198b5;
-  --ui-color-31537e79bd: rgba(3, 10, 22, 0.28);
-  --ui-color-a036c9f74d: rgba(5, 15, 31, 0.98);
-  --ui-color-042eb69d12: rgba(4, 10, 23, 0.98);
-  --ui-color-8faa3ad1cb: rgba(85, 200, 255, 0.16);
-  --ui-color-e72a1bb7e6: rgba(85, 200, 255, 0.12);
-  --ui-color-527cc44d02: rgba(85, 200, 255, 0.14);
-  --ui-color-8541851eef: rgba(18, 127, 201, 0.12);
-  --ui-color-1dfa17091e: rgba(85, 200, 255, 0.34);
-  --ui-color-bb94417ffa: rgba(18, 55, 86, 0.9);
-  --ui-color-122b557c15: rgba(8, 25, 47, 0.96);
-  --ui-color-f0cc2e4828: rgba(22, 70, 104, 0.95);
-  --ui-color-0160ed2177: rgba(9, 31, 56, 0.98);
-  --ui-color-d70af3355e: rgba(14, 34, 59, 0.88);
-  --ui-color-86eda5e154: rgba(7, 17, 34, 0.9);
-  --ui-color-fecfb1992f: rgba(85, 200, 255, 0.18);
-  --ui-color-7ef9eb4aa9: rgba(255, 255, 255, 0.025);
-  --ui-color-ec97b85d39: #7bdcff;
-  --ui-color-27d30768e4: rgba(85, 200, 255, 0.045);
-  --ui-color-9bff37a35f: rgba(85, 200, 255, 0.2);
-  --ui-color-9ea2cd39da: rgba(3, 12, 26, 0.72);
-  --ui-color-31d17fcf0d: rgba(117, 157, 198, 0.22);
-  --ui-color-c04db30471: rgba(85, 200, 255, 0.1);
-  --ui-color-21ea03d52a: rgba(5, 15, 31, 0.72);
-  --ui-color-6b918e47c3: rgba(117, 157, 198, 0.15);
-  --ui-color-cd380dd280: rgba(85, 200, 255, 0.28);
-  --ui-color-52d8616103: rgba(10, 25, 46, 0.72);
-  --ui-color-79a7f22cbd: rgba(17, 53, 80, 0.76);
-  --ui-color-78aeaaced9: rgba(9, 26, 47, 0.72);
-  --ui-color-6a3a0b8104: rgba(26, 74, 106, 0.42);
-  --ui-color-67117765a5: rgba(85, 200, 255, 0.08);
-  --ui-color-661a575614: rgba(3, 10, 22, 0.62);
-  --ui-color-4ce89b4720: rgba(25, 75, 108, 0.28);
-  --ui-color-f54d2572fb: #78dcff;
-  --ui-color-4f43380ea6: rgba(85, 200, 255, 0.22);
-  --ui-color-d0aeee2cda: #69d5ff;
-  --ui-color-05fc1d8ba1: rgba(91, 169, 213, 0.48);
-  --ui-color-74ea0ef89b: rgba(105, 190, 235, 0.28);
-  --ui-color-60118bdeb6: rgba(20, 45, 72, 0.58);
-  --ui-color-d3eec74163: #d9edff;
-  --ui-color-23481ad7d5: rgba(36, 86, 125, 0.55);
-  --ui-color-aad9fd7578: #607996;
-  --ui-color-7a39ac62d7: rgba(255, 133, 133, 0.35);
-  --ui-color-3f8d82b636: rgba(130, 35, 45, 0.18);
-  --ui-color-75bc5edb27: #ffb6b6;
-  --ui-color-adab69cfa7: rgba(150, 40, 50, 0.3);
-  --ui-color-3fe211a713: rgba(255, 133, 133, 0.65);
-  --ui-color-aba24f62d6: rgba(85, 200, 255, 0.15);
-  --ui-color-1f7fde7033: rgba(8, 23, 42, 0.6);
-  --ui-color-1bb73e1fd7: #79d8ff;
-  --ui-color-654d83c7a9: #819ab8;
-  --ui-color-96795c3185: #a8bad2;
-  --ui-color-650d990f12: #e1f5ff;
-  --ui-color-bc41073e7d: #5bcfff;
-  --ui-color-99d3e7fe59: rgb(160, 186, 218);
-  --ui-color-15361e2c8b: rgb(177, 214, 241);
-  --ui-color-cbc1cfa6cf: rgb(169, 209, 249);
-  --ui-color-99f2cb9720: rgb(188, 211, 230);
-  --ui-color-e0b617e288: rgb(155, 187, 223);
-  --ui-color-ecd26275c4: rgb(171, 182, 196);
-  --ui-color-c659d630ce: rgb(230, 230, 230);
-  --ui-color-d5e9751b85: rgb(172, 214, 246);
-  --ui-color-129911b9ad: rgb(185, 212, 234);
-  --ui-color-25947a73b2: rgba(156, 193, 221, 0.0627);
-  --ui-color-18b255279a: rgb(169, 218, 249);
-  --ui-color-fb7a51c7f3: rgb(169, 213, 249);
-  --ui-color-7a479f5696: rgb(182, 216, 236);
-  --ui-color-cf54530d97: rgb(150, 193, 227);
-  --ui-color-45c790b5d5: rgb(169, 216, 249);
-  --ui-color-f9af91bf91: rgb(117, 191, 232);
-  --ui-color-92eb384c1b: rgb(130, 210, 247);
-  --ui-color-687663bccc: rgb(174, 217, 244);
-  --ui-color-4eb6a9e06c: rgb(185, 214, 233);
-  --ui-color-786aecb55e: rgb(171, 183, 196);
-  --ui-color-d14f901611: #fff;
-  --ui-color-b6850e3c5e: rgb(189, 212, 229);
-  --ui-color-5fcb24f323: rgb(158, 189, 219);
-  --ui-color-b396e5104c: rgb(171, 183, 196);
-  --ui-color-27642fe66b: rgb(190, 212, 228);
-  --ui-color-3bfff90063: rgb(169, 209, 249);
-  --ui-color-acd392b115: rgb(188, 213, 230);
-  --ui-color-8462c2de3e: rgb(178, 215, 240);
-  --ui-color-90be2176b6: rgb(177, 215, 242);
-  --ui-color-f34ae2dfc1: rgb(130, 210, 247);
-  --ui-color-79f9c27aa8: rgb(161, 190, 216);
-  --ui-color-0cf26717f0: rgb(172, 218, 246);
-  --ui-color-0a4c6473d2: rgb(175, 209, 244);
-  --ui-color-99b6b7707f: rgb(171, 184, 196);
-  --ui-color-7a41c12a1a: rgb(176, 216, 242);
-  --ui-color-63f69dee1b: rgb(151, 195, 226);
-  --ui-color-3c4f4cf09c: rgb(187, 213, 231);
-  --ui-color-2ce0cd5c6f: rgb(171, 184, 196);
-  --ui-color-09d81a0bbb: rgb(169, 218, 249);
-  --ui-color-eeac48315d: rgb(176, 218, 242);
-  --ui-color-7725a8a3e0: rgb(130, 209, 247);
-  --ui-color-3fc4a8bd8d: rgb(185, 215, 233);
-  --ui-color-3ad9a03d29: rgb(171, 184, 196);
-  --ui-color-9f59b7349b: rgb(171, 220, 247);
-  --ui-color-d046953cdf: rgb(144, 199, 233);
-  --ui-color-72e34f3e35: rgb(175, 212, 243);
-  --ui-color-5dd0b46049: rgb(181, 213, 237);
-  --ui-color-6fe937e2a4: rgba(169, 217, 249, 0.92);
-  --ui-color-d666100d1d: rgb(190, 212, 228);
-  --ui-color-aee4ca7422: rgb(156, 188, 222);
-  --ui-color-7d088e8142: rgb(171, 183, 196);
-  --ui-color-01a713bc1e: rgb(188, 213, 230);
-  --ui-color-b411edd085: rgb(171, 184, 196);
-  --ui-color-d584424612: rgb(190, 215, 229);
-  --ui-color-521547cd88: rgb(155, 194, 222);
-  --ui-color-a050eebfe7: rgb(170, 219, 248);
-  --ui-color-b058b16fce: rgb(128, 198, 233);
-  --ui-color-4650eeeb42: rgba(230, 230, 230, 0.97);
-  --ui-color-9e35bb415f: rgba(172, 217, 247, 0.97);
-  --ui-color-67cd64a030: rgb(188, 214, 231);
-  --ui-color-01a17e9bf8: rgba(156, 193, 221, 0.08);
-  --ui-color-c2221cc906: rgb(130, 211, 247);
-  --ui-color-3860a0470b: rgb(130, 213, 247);
-  --ui-color-7bb5c1e2f7: rgb(171, 183, 196);
-  --ui-color-97b938d96f: rgb(188, 213, 231);
-  --ui-color-a3466fb44b: rgb(161, 191, 216);
-  --ui-color-20734c3bf4: rgb(170, 220, 248);
-  --ui-color-641bc5d1fd: rgb(155, 207, 233);
-  --ui-color-1d81e1e403: rgb(171, 184, 196);
-  --ui-color-af8c64da42: rgb(171, 183, 196);
-  --ui-color-22e5f31e01: rgb(171, 184, 196);
-  --ui-color-0e3207a306: rgb(12, 14, 17);
-  --ui-color-f6b5e708cf: rgba(156, 193, 222, 0.045);
-  --ui-color-ecfd669822: rgb(169, 220, 249);
-  --ui-color-18fa816669: rgb(176, 220, 242);
-  --ui-color-56968c5238: rgb(153, 196, 225);
-  --ui-color-48e9b61477: rgb(172, 218, 246);
-  --ui-color-14025c9370: rgb(184, 215, 234);
-  --ui-color-232f604653: rgb(130, 208, 247);
-  --ui-color-f84c821358: rgb(188, 214, 230);
-  --ui-color-4898d698c9: rgb(12, 14, 17);
-  --ui-color-18d78e3a93: rgb(172, 218, 246);
-  --ui-color-e0d33e86c4: rgb(142, 204, 235);
-  --ui-color-3bc779f55c: rgb(177, 213, 241);
-  --ui-color-4998d53030: rgb(174, 220, 244);
-  --ui-color-f0f83f7722: rgb(169, 205, 249);
-  --ui-color-36fb20643f: rgb(177, 218, 241);
-  --ui-color-431952a68f: rgba(230, 230, 230, 0.96);
-  --ui-color-737cdbcfb1: rgb(190, 212, 228);
-  --ui-color-5b8ae29b66: rgba(161, 193, 217, 0.09);
-  --ui-color-f0ad4b708a: rgb(171, 183, 196);
-  --ui-color-cb6448c9c4: rgb(171, 184, 196);
-  --ui-color-20ada99ad3: rgb(171, 184, 196);
-  --ui-color-3580576e0e: rgb(171, 184, 196);
-  --ui-color-4b7556815c: rgb(249, 169, 169);
-  --ui-color-02e9bc8aec: rgb(220, 158, 164);
-  --ui-color-3c35005dfb: rgb(237, 181, 185);
-  --ui-color-37286e5d47: rgb(169, 209, 249);
-  --ui-color-d5dbedce60: rgb(187, 214, 232);
-  --ui-color-bd9c14e07a: rgb(188, 214, 230);
-  --ui-color-42ef9fe62a: rgb(171, 184, 196);
-  --ui-color-f15210ee0c: rgb(171, 184, 196);
-  --ui-color-ac3682c3d7: rgb(161, 192, 217);
-  --ui-color-015a53fec0: rgb(171, 184, 196);
-  --ui-color-00b281f07d: rgb(188, 214, 231);
-  --ui-color-11d01062eb: rgb(160, 194, 217);
-  --ui-color-1b4487b882: rgb(145, 202, 232);
-  --ui-color-2677adad8b: rgb(171, 184, 196);
-  --ui-color-be01e16828: rgb(172, 219, 247);
-  --ui-color-9a7d556e81: rgb(150, 194, 227);
-  --ui-color-e0a07185fe: rgba(91, 169, 213, 0.24);
-  --ui-color-081801d399: rgba(147, 201, 230, 0.48);
-  --ui-color-2d02e49859: rgba(161, 193, 217, 0.08);
-  --ui-color-2d2b54aeb5: #7f96b2;
-  --ui-color-8ad2be0805: rgba(255, 95, 105, 0.13);
-  --ui-color-88d19e3c6f: #ff7c86;
-  --ui-color-6c5921e4be: rgb(171, 184, 196);
-  --ui-color-def2028f63: rgb(249, 169, 176);
-  --ui-color-c87cf95a97: rgb(228, 149, 157);
-  --ui-color-d76e811b3c: #1a1d27;
-  --ui-color-529d94084e: #dce1eb;
-  --ui-color-4faca4e2dc: #181a22;
-  --ui-color-77b9e0f277: #09090b;
-  --ui-color-c091504a27: #f4f4f5;
-  --ui-color-96c44fa7c9: #111113;
-  --ui-color-e1e0c92651: #27272a;
-  --ui-color-6772fc27c0: #202024;
-  --ui-color-e8db421ba4: #35353b;
-  --ui-color-512cac129f: #fafafa;
-  --ui-color-0030ed1256: #a1a1aa;
-  --ui-color-9035216f79: #3f3f46;
-  --ui-color-2cf6418764: #29292f;
-  --ui-color-c6dfe13ace: #52525b;
-  --ui-color-c3f056a868: #1c1c20;
-  --ui-color-41d38cf1d9: #303036;
-  --ui-color-00844670db: #71717a;
-  --ui-color-07eefe7a8a: #71717a22;
-  --ui-color-61cc8b9143: #d4d4d8;
-  --ui-color-da798da6cc: #242428;
-  --ui-color-ea5f24703c: #c4b5fd;
-  --ui-color-c3751ca174: rgba(9, 9, 11, 0.92);
-  --ui-color-45ef6295fa: #4ade8040;
-  --ui-color-8c7368d066: #18181b;
-  --ui-color-2b8e081b31: #a5b4fc;
-  --ui-color-b369c676ac: #141417;
-  --ui-color-26f8865d9f: #e4e4e7;
-  --ui-color-ab943601c9: #71717a20;
-  --ui-color-f85b9e2633: rgba(230, 230, 230, 0.92);
-  --ui-color-f726579c90: #050508;
-  --ui-color-23b4be8f41: rgba(81, 65, 160, 0.17);
-  --ui-color-9937371103: rgba(35, 103, 132, 0.11);
-  --ui-color-8af620fd9a: rgba(113, 91, 210, 0.045);
-  --ui-color-1b18632d59: rgba(11, 11, 16, 0.94);
-  --ui-color-da78359014: #29223d;
-  --ui-color-2e1bee6260: #141c2b;
-  --ui-color-d5e75d11e4: rgba(179, 156, 255, 0.24);
-  --ui-color-98205336a9: rgba(139, 111, 255, 0.12);
-  --ui-color-5167afccd3: #f8f7fb;
-  --ui-color-50d0e59b3d: #888697;
-  --ui-color-9d83e7c142: rgba(179, 156, 255, 0.22);
-  --ui-color-b9d96e2829: rgba(121, 93, 198, 0.19);
-  --ui-color-0c29db4ef1: rgba(48, 111, 135, 0.12);
-  --ui-color-e2adf65456: #f0edfa;
-  --ui-color-28d300ec62: rgba(142, 116, 220, 0.2);
-  --ui-color-86a1d0070c: rgba(179, 156, 255, 0.4);
-  --ui-color-b07a0227c5: #898696;
-  --ui-color-2dcbc1ce29: #aaa5b7;
-  --ui-color-f45c89c2f0: #c9c6d2;
-  --ui-color-3a7800544d: rgba(255, 255, 255, 0.055);
-  --ui-color-284d895823: #b8a1ff;
-  --ui-color-12bd705af2: #141319;
-  --ui-color-b1534a861a: #f4f3f8;
-  --ui-color-7778ae881b: rgba(167, 139, 250, 0.65);
-  --ui-color-a173ab50cf: rgba(167, 139, 250, 0.1);
-  --ui-color-aeecd2cbb1: rgba(167, 139, 250, 0.13);
-  --ui-color-ddbd2a5e00: rgba(167, 139, 250, 0.2);
-  --ui-color-a750747323: #9e8be8;
-  --ui-color-cd5ac6603d: rgba(158, 139, 232, 0.35);
-  --ui-color-25a25dc3db: rgba(6, 6, 10, 0.68);
-  --ui-color-a15134c07f: rgba(167, 139, 250, 0.22);
-  --ui-color-42cb3c64fe: rgba(167, 139, 250, 0.09);
-  --ui-color-565c98788c: #f4f2fa;
-  --ui-color-3e20a33cf0: #858292;
-  --ui-color-71f6c138db: #8f8b9b;
-  --ui-color-aa4f860aac: #69d6a3;
-  --ui-color-3f4999c496: rgba(105, 214, 163, 0.5);
-  --ui-color-59c691c81f: #a6a2b1;
-  --ui-color-c9d14c31e1: #34313f;
-  --ui-color-ca5d06eebe: #aaa2bd;
-  --ui-color-160644726d: #a78bfa;
-  --ui-color-54ba0e0181: rgba(167, 139, 250, 0.7);
-  --ui-color-2ff0d4cadd: rgba(144, 111, 222, 0.2);
-  --ui-color-ff20db44c3: rgba(63, 145, 162, 0.1);
-  --ui-color-59d1b77d55: rgba(179, 156, 255, 0.2);
-  --ui-color-87b82746bd: rgba(115, 88, 193, 0.13);
-  --ui-color-60ff70cf0b: #f6f4fa;
-  --ui-color-9ec8b67aa6: #c2a9ff;
-  --ui-color-66f9b7f6e6: #8bd9e7;
-  --ui-color-8265a0b8fa: #9692a1;
-  --ui-color-3dbee4995c: rgba(255, 255, 255, 0.085);
-  --ui-color-c5e75b0d5b: rgba(20, 19, 27, 0.68);
-  --ui-color-6f866d2b90: #d0cdd8;
-  --ui-color-f97eb8d66f: rgba(167, 139, 250, 0.35);
-  --ui-color-7d5747458e: rgba(39, 32, 54, 0.8);
-  --ui-color-b238435436: #b5a1f4;
-  --ui-color-da80b928b5: rgba(167, 139, 250, 0.11);
-  --ui-color-141b41565d: #282532;
-  --ui-color-fc59a437d2: #efedf5;
-  --ui-color-767a2a2b23: #777383;
-  --ui-color-0192dacdf4: #dedbe5;
-  --ui-color-8c3748e4ef: #c3adff;
-  --ui-color-8f2280d378: #24212d;
-  --ui-color-9539ae3c04: #3a3545;
-  --ui-color-bcf86f9348: #bde8ed;
-  --ui-color-7a9084479c: #0c0b11;
-  --ui-color-12b6e08a87: #302b3a;
-  --ui-color-d8cbe27916: #17151e;
-  --ui-color-e0f08d6592: #201c2b;
-  --ui-color-6373e04460: #c7b6f6;
-  --ui-color-e753e7feee: #34303d;
-  --ui-color-accd619299: #121117;
-  --ui-color-ddaf538ba5: rgba(255, 255, 255, 0.12);
-  --ui-color-78eaec95b2: rgba(21, 20, 27, 0.88);
-  --ui-color-f427894e48: rgba(0, 0, 0, 0.38);
-  --ui-color-77c2111a4d: rgba(167, 139, 250, 0.5);
-  --ui-color-76a93bef70: rgba(167, 139, 250, 0.08);
-  --ui-color-9b7f3efc48: #f4f2f8;
-  --ui-color-0fc666b1fe: #777382;
-  --ui-color-030358371e: #c4aaff;
-  --ui-color-8a7b366a30: #78d3df;
-  --ui-color-9eeeebc325: #15111e;
-  --ui-color-955d6c5969: #393542;
-  --ui-color-17aafd0b3e: #817b8b;
-  --ui-color-a5a3e5592b: #b1a4d1;
-  --ui-color-f8d4f58f7e: #b49afa;
-  --ui-color-a307d9096c: rgb(227, 225, 234);
-  --ui-color-10c908102f: rgb(13, 12, 16);
-  --ui-color-5ca6e90a0e: rgb(229, 225, 234);
-  --ui-color-7664d4c454: rgba(227, 225, 234, 0.8);
-  --ui-color-f89a3e8e6b: rgb(183, 179, 188);
-  --ui-color-923a33a994: rgba(255, 255, 255, 0.82);
-  --ui-color-4b85247bd4: rgb(13, 12, 16);
-  --ui-color-c3565a427d: rgb(13, 12, 16);
-  --ui-color-69a5a93a90: rgba(0, 0, 0, 0.6);
-  --ui-color-1ae88974c6: rgba(0, 0, 0, 0.58);
-  --ui-color-81aacf4ad5: rgba(255, 255, 255, 0.04);
-  --ui-color-61427eaad8: #e7e2f1;
-  --ui-color-cb1b01d370: #211934;
-  --ui-color-2ce02c9a11: #07070c;
-  --ui-color-d6540e7227: #0d0b13;
-  --ui-color-0ebe65fec4: #030305;
-  --ui-color-833d76e9ad: rgba(76, 63, 151, 0.17);
-  --ui-color-559ed0f481: rgba(35, 102, 119, 0.11);
-  --ui-color-565f7bbf51: #f5f3fa;
-  --ui-color-a4f8b1849c: rgba(102, 80, 200, 0.22);
-  --ui-color-8fd3f5b912: rgba(30, 90, 125, 0.04);
-  --ui-color-45739dcdd7: rgba(31, 111, 127, 0.12);
-  --ui-color-2015c8c767: rgba(0, 0, 0, 0.65);
-  --ui-color-86730f615e: rgba(0, 0, 0, 0.62);
-  --ui-color-b3e62070da: rgba(4, 4, 7, 0.48);
-  --ui-color-68af4f543b: #d9d6e1;
-  --ui-color-4c250ed890: rgba(182, 161, 255, 0.23);
-  --ui-color-5a500ee333: rgba(153, 126, 255, 0.15);
-  --ui-color-1905fc5261: rgba(88, 199, 215, 0.07);
-  --ui-color-6d77a6eb3a: #f7f5fb;
-  --ui-color-88700896a6: #817e8b;
-  --ui-color-dd73173e84: #777482;
-  --ui-color-aa1eb01311: #79d6a6;
-  --ui-color-b0a1ed61bb: #79d6a677;
-  --ui-color-3efb69dcf3: #bcb8c7;
-  --ui-color-ff19f9546e: #34313d;
-  --ui-color-6ae3fcc1c6: rgba(101, 79, 171, 0.13);
-  --ui-color-0240064704: #8f899e;
-  --ui-color-e8b3051361: #a995ef;
-  --ui-color-b017c2567c: rgba(169, 149, 239, 0.8);
-  --ui-color-fb02e466b9: rgba(184, 165, 255, 0.19);
-  --ui-color-b9aac368e0: rgba(136, 111, 219, 0.17);
-  --ui-color-c4b14fd15d: rgba(65, 155, 166, 0.07);
-  --ui-color-bf95573419: rgba(113, 89, 193, 0.12);
-  --ui-color-94914354fe: rgba(255, 255, 255, 0.06);
-  --ui-color-64adb5ef58: #f3f1f7;
-  --ui-color-22cf187f44: #d5c8ff;
-  --ui-color-7a82a7ac37: #a9a0d9;
-  --ui-color-a163c84b6f: #86d6df;
-  --ui-color-6f90926afd: #898693;
-  --ui-color-48efceec8f: rgba(255, 255, 255, 0.075);
-  --ui-color-2cf286ca77: rgba(17, 16, 22, 0.62);
-  --ui-color-1a69830d15: #c6c2ce;
-  --ui-color-790255b9bb: rgba(176, 157, 244, 0.32);
-  --ui-color-ee0cafad8e: rgba(36, 31, 49, 0.74);
-  --ui-color-e81c9d850e: #a99add;
-  --ui-color-0648013f00: #9f95b8;
-  --ui-color-f296750ed8: rgba(169, 149, 239, 0.1);
-  --ui-color-e114b32329: rgba(169, 149, 239, 0.2);
-  --ui-color-e547eb0200: #24212b;
-  --ui-color-7082b00359: #f0edf6;
-  --ui-color-41d5e4c692: #777381;
-  --ui-color-9037609634: #d9d5e1;
-  --ui-color-f300216d76: #c6b5ff;
-  --ui-color-d94342dbb8: #211e29;
-  --ui-color-ce014bac6f: #383342;
-  --ui-color-bdba9066b5: #bce7ec;
-  --ui-color-2df3d624d6: #0a090d;
-  --ui-color-b24656fe8f: #302b38;
-  --ui-color-31ee7fd786: #15131a;
-  --ui-color-378f03e2e7: #201c29;
-  --ui-color-c6dd335774: #c8b9f5;
-  --ui-color-24426f8bfd: #111015;
-  --ui-color-ff3c07e6a8: rgba(255, 255, 255, 0.105);
-  --ui-color-50ae7a5140: rgba(19, 18, 24, 0.82);
-  --ui-color-89fa8ff771: rgba(177, 157, 245, 0.38);
-  --ui-color-f7b9b1e46f: rgba(177, 157, 245, 0.055);
-  --ui-color-16d1c52bc4: #f1eef6;
-  --ui-color-759ab76848: #c4b4ff;
-  --ui-color-ff8a4c36b2: #85d7df;
-  --ui-color-a713fa1c00: #14121a;
-  --ui-color-3303c22d84: rgba(143, 126, 210, 0.18);
-  --ui-color-e5c4e178a4: #302d37;
-  --ui-color-9c36ed33d0: #77717f;
-  --ui-color-5c64228355: #aaa0c6;
-  --ui-color-8463cf1c69: #b8a5f5;
-  --ui-color-b344650015: rgb(228, 225, 234);
-  --ui-color-1293e492bd: rgb(13, 12, 16);
-  --ui-color-fea5cc08e7: rgba(227, 225, 234, 0.78);
-  --ui-color-b346e7a674: rgba(13, 12, 17, 0.08);
-  --ui-color-1c6b4b48de: rgba(230, 230, 230, 0.68);
-  --ui-color-712992c0d3: rgba(13, 12, 17, 0.1);
-  --ui-color-9c3ca4c060: rgb(182, 178, 189);
-  --ui-color-97b9b30d81: rgba(230, 230, 230, 0.76);
-  --ui-color-142a92ee62: rgba(228, 225, 234, 0.97);
-  --ui-color-eaed2cd183: rgb(229, 225, 234);
-  --ui-color-9f7d692024: rgba(195, 202, 255, 0.13);
-  --ui-color-d0ee922904: rgba(80, 76, 190, 0.16);
-  --ui-color-1b5fe47e4e: rgba(24, 145, 153, 0.09);
-  --ui-color-0bf69ddf17: #050609;
-  --ui-color-67703559ff: #080810;
-  --ui-color-3aa4fbb802: rgba(113, 99, 245, 0.42);
-  --ui-color-965b29e1ec: rgba(91, 110, 231, 0.16);
-  --ui-color-e5c2d7be0c: rgba(45, 193, 184, 0.3);
-  --ui-color-3710c8829a: rgba(73, 128, 222, 0.12);
-  --ui-color-5af1cecdd8: rgba(190, 188, 255, 0.15);
-  --ui-color-aced7201c3: rgba(145, 133, 255, 0.09);
-  --ui-color-a151734c62: rgba(108, 132, 235, 0.045);
-  --ui-color-747d1c8336: rgba(77, 203, 205, 0.035);
-  --ui-color-f29e0a8f0b: rgba(70, 80, 175, 0.035);
-  --ui-color-934cf2fd8b: rgba(8, 10, 28, 0.16);
-  --ui-color-56d89d6fe1: rgba(255, 255, 255, 0.18);
-  --ui-color-47fd7b5755: rgba(125, 211, 221, 0.16);
-  --ui-color-0cd5fb352b: rgba(70, 181, 190, 0.09);
-  --ui-color-64c4a005be: rgba(85, 140, 223, 0.045);
-  --ui-color-2c787b2047: rgba(135, 125, 243, 0.035);
-  --ui-color-9c09638159: rgba(156, 139, 255, 0.1);
-  --ui-color-ecbcee3978: rgba(96, 123, 225, 0.045);
-  --ui-color-2eda4b7194: rgba(74, 190, 191, 0.04);
-  --ui-color-7a2742e251: #5146c8;
-  --ui-color-2a23ce8809: #087e86;
-  --ui-color-eb07cc067b: rgba(255, 255, 255, 0.018);
-  --ui-color-08e65743d4: rgba(255, 255, 255, 0.09);
-  --ui-color-eb22a8aca6: rgba(0, 0, 0, 0.24);
-  --ui-color-eebee7db00: rgba(25, 26, 38, 0.76);
-  --ui-color-1cded02370: rgba(195, 202, 255, 0.23);
-  --ui-color-487cf26cde: rgba(0, 0, 0, 0.32);
-  --ui-color-c4f7233891: rgba(100, 95, 220, 0.08);
-  --ui-color-387bb94d35: rgba(135, 154, 255, 0.22);
-  --ui-color-b045071efc: rgba(118, 109, 255, 0.2);
-  --ui-color-6c565b02f7: rgba(63, 207, 210, 0.08);
-  --ui-color-10cee0ee59: #7e8192;
-  --ui-color-84020fb7c9: #9b9bab;
-  --ui-color-d969f29f04: #c8c8d4;
-  --ui-color-bb8474cf47: rgba(255, 255, 255, 0.7);
-  --ui-color-69371f70cc: rgba(177, 172, 255, 0.3);
-  --ui-color-26207e15ea: #8176f4;
-  --ui-color-2cf03f0b95: #5e9de7;
-  --ui-color-c5f15dcd2f: #54c5c4;
-  --ui-color-ca583c9352: #080912;
-  --ui-color-0929332008: rgba(102, 107, 231, 0.2);
-  --ui-color-1f5fe10656: rgba(102, 107, 231, 0.32);
-  --ui-color-b82c3baef7: #9a9ab1;
-  --ui-color-dd9c4523a4: #7e9bff;
-  --ui-color-32c17e69aa: #b6adff;
-  --ui-color-399e1f7e0b: #8fa9ff;
-  --ui-color-8716690a3c: #7be0dc;
-  --ui-color-6c7c45a480: #b7b7c6;
-  --ui-color-f26d673b92: #8e91ff;
-  --ui-color-e48e614c2b: #77798b;
-  --ui-color-88bd9d6e97: #a5a0ff;
-  --ui-color-a6ba219f9e: #24243b;
-  --ui-color-3e2cbcab38: #272844;
-  --ui-color-740056bff3: #11121d;
-  --ui-color-a91c157472: #aeb2ff;
-  --ui-color-16a5b5facb: rgba(163, 159, 255, 0.14);
-  --ui-color-448828db19: rgba(107, 104, 238, 0.07);
-  --ui-color-a553b51f65: rgba(107, 104, 238, 0.035);
-  --ui-color-664fa086fc: rgba(92, 212, 207, 0.11);
-  --ui-color-767bbefb50: rgba(126, 117, 255, 0.22);
-  --ui-color-c099b1c9d1: rgba(18, 20, 36, 0.86);
-  --ui-color-2f4acd9289: rgba(8, 10, 18, 0.96);
-  --ui-color-102d2518af: rgba(178, 178, 255, 0.27);
-  --ui-color-3a26393390: #ffffff22;
-  --ui-color-9218879d48: rgba(100, 100, 239, 0.19);
-  --ui-color-2c1b480ad5: #7f8199;
-  --ui-color-0b37594207: rgba(167, 169, 255, 0.35);
-  --ui-color-80315a95d3: rgba(35, 35, 55, 0.76);
-  --ui-color-216af4d370: #8b8da0;
-  --ui-color-24a871b273: rgba(128, 126, 255, 0.14);
-  --ui-color-00b093212d: #aaa8ff;
-  --ui-color-3e01376a62: #9a9cff;
-  --ui-color-ad7e52602f: #8e91a5;
-  --ui-color-eea2ce4dfc: #6de0c8;
-  --ui-color-84a8ec51ba: #696b7d;
-  --ui-color-9680c47189: #8e8bff;
-  --ui-color-24ea6c2c3d: rgba(171, 172, 255, 0.3);
-  --ui-color-2ff8ddf3b5: #ffffff18;
-  --ui-color-f4a476b70a: #0007;
-  --ui-color-f38e36ddcc: rgba(109, 106, 238, 0.08);
-  --ui-color-a96e58f86e: #777a91;
-  --ui-color-706c0c4c69: #9294b5;
-  --ui-color-1db69f2773: #8d8fa0;
-  --ui-color-71dcdefced: rgba(153, 155, 255, 0.17);
-  --ui-color-222254a174: rgba(14, 16, 30, 0.9);
-  --ui-color-531ed0ab4e: rgba(15, 19, 32, 0.5);
-  --ui-color-95cb85efb2: #ffffff12;
-  --ui-color-fa1f6a3625: #777b91;
-  --ui-color-15ddc6bfc2: #8d83e8;
-  --ui-color-daf178cd60: #73c6c1;
-  --ui-color-ba2f468d11: #d1b779;
-  --ui-color-19e58546db: #c9cce0;
-  --ui-color-84b1559cb8: #8d8bff;
-  --ui-color-965ce310aa: #797c91;
-  --ui-color-fc63acf223: #7bd7bd;
-  --ui-color-bd15999380: rgba(147, 147, 255, 0.25);
-  --ui-color-dc544edc52: rgba(97, 203, 200, 0.18);
-  --ui-color-b120c0edf6: #9995ff55;
-  --ui-color-a457cfac7c: #363260;
-  --ui-color-2d73f4154e: #141726;
-  --ui-color-d1039385d2: #706bff3b;
-  --ui-color-9d7750a6a0: #9995ff35;
-  --ui-color-887f2ea7d1: #141625;
-  --ui-color-74b5e7024f: #aaa9ce;
-  --ui-color-cfa9fcc0d1: #9291ff35;
-  --ui-color-20fefdbf17: #17182a;
-  --ui-color-a99c11075f: #c4c4df;
-  --ui-color-db247700d9: #7d83d8;
-  --ui-color-b0342a480a: rgba(153, 151, 255, 0.3);
-  --ui-color-1661da2953: rgba(113, 109, 226, 0.1);
-  --ui-color-f48aa2f0fc: #818395;
-  --ui-color-3839c10dac: #7d79e5aa;
-  --ui-color-f26168f0ec: rgba(175, 172, 255, 0.15);
-  --ui-color-6821a3210f: rgba(49, 45, 91, 0.32);
-  --ui-color-c022692c3a: rgba(20, 29, 45, 0.25);
-  --ui-color-e6952d4c0c: rgba(22, 58, 61, 0.22);
-  --ui-color-cc2fcda8f1: #7167f0;
-  --ui-color-fe77b648f2: #9697a8;
-  --ui-color-0dfb8e17e2: rgba(139, 128, 255, 0.55);
-  --ui-color-a9df26714c: rgba(73, 78, 130, 0.17);
-  --ui-color-87e1a0d948: #f2f3fa;
-  --ui-color-a64e489388: #151725;
-  --ui-color-c5ba6b6137: rgba(117, 109, 235, 0.19);
-  --ui-color-ec27ee484e: rgba(24, 145, 153, 0.1);
-  --ui-color-80751746fd: #f7f8ff;
-  --ui-color-1286ec3ef0: #eef0f8;
-  --ui-color-16f60ad90e: rgba(73, 78, 130, 0.18);
-  --ui-color-e85e3e09e0: rgba(255, 255, 255, 0.56);
-  --ui-color-1432e135b4: rgba(112, 103, 226, 0.075);
-  --ui-color-9621486d8c: rgba(24, 145, 153, 0.055);
-  --ui-color-ac1145550c: rgba(255, 255, 255, 0.88);
-  --ui-color-0a065515e1: rgba(88, 85, 180, 0.035);
-  --ui-color-e2b4033e5b: rgba(47, 54, 104, 0.1);
-  --ui-color-09fa70dc1e: rgba(255, 255, 255, 0.78);
-  --ui-color-85f43c1c72: rgba(255, 255, 255, 0.46);
-  --ui-color-e0d5a73015: rgba(37, 42, 84, 0.08);
-  --ui-color-4cc9dbd481: #555a70;
-  --ui-color-0bec3b84a5: #686d80;
-  --ui-color-a8965228dc: #242638;
-  --ui-color-f4f02922ec: #666b7d;
-  --ui-color-6443e47a91: rgba(55, 60, 105, 0.14);
-  --ui-color-2a146ef77a: #272a3d;
-  --ui-color-0c22ef1ffe: #303349;
-  --ui-color-400619ff02: #ffffff8c;
-  --ui-color-50b22be1c8: #202337;
-  --ui-color-5098ef653c: rgba(230, 230, 230, 0.94);
-  --ui-color-c657794965: rgb(228, 225, 234);
-  --ui-color-0da8eb434f: rgba(13, 12, 17, 0.045);
-  --ui-color-24f7b0cdbf: rgb(182, 178, 190);
-  --ui-color-58c76983e5: rgb(170, 149, 232);
-  --ui-color-8a31d0dcd7: #8d8798;
-  --ui-color-8778d86b61: #d84e61;
-  --ui-color-144783712a: rgba(216, 78, 97, 0.1);
-  --ui-color-96c42672e2: rgba(216, 78, 97, 0.16);
-  --ui-color-03492d981c: rgb(182, 178, 189);
-  --ui-color-e3419ee0b5: rgb(228, 149, 166);
-  --ui-color-df934e66ce: rgb(249, 169, 182);
-  --ui-color-7a2267963b: rgb(237, 181, 193);
-  --ui-color-092bc2f00c: rgb(13, 12, 17);
-  --ui-color-92cc660924: rgb(228, 225, 234);
-  --ui-color-787444d99a: rgb(170, 152, 225);
-  --ui-color-f4111bd9fb: rgb(182, 178, 189);
-  --ui-color-271e667bf2: #08080b;
-  --ui-color-4779e5df57: rgba(45, 39, 75, 0.1);
-  --ui-color-98b9c01d66: #898594;
-  --ui-color-ec7209e162: #858091;
-  --ui-color-8bcc91f744: rgba(142, 145, 255, 0.8);
-  --ui-color-da951ac313: rgba(194, 187, 255, 0.34);
-  --ui-color-d04678e84f: rgba(255, 255, 255, 0.16);
-  --ui-color-573c7494a1: rgba(85, 92, 210, 0.1);
-  --ui-color-9bfa24504e: rgba(4, 8, 24, 0.28);
-  --ui-color-919e39b66a: rgba(112, 103, 255, 0.18);
-  --ui-color-4f66a5c7e2: #0006;
-  --ui-color-325b8581b5: rgba(0, 0, 0, 0.28);
-  --ui-color-c17ff4a4ac: rgba(153, 151, 255, 0.55);
-  --ui-color-163cbd8104: rgba(113, 109, 226, 0.18);
-  --ui-color-578990061d: rgba(255, 255, 255, 0.38);
-  --ui-color-f1ca289efa: rgba(139, 92, 246, 0.045);
-  --ui-color-26fb22bc97: #8b5cf6;
-  --ui-color-2caded3ee3: #d8caff;
-  --ui-color-7cc3edb16c: #f1eff7;
-  --ui-color-d98a15bd98: #78d2dc;
-  --ui-color-4318147547: #898691;
-  --ui-color-3668715ed6: rgb(175, 171, 196);
-  --ui-color-d175ec58d6: rgb(12, 12, 17);
-  --ui-color-81265ad55c: rgb(155, 214, 223);
-  --ui-color-0041f59d03: rgba(177, 157, 245, 0.72);
-  --ui-color-bcf961103f: rgba(39, 32, 54, 0.96);
-  --ui-color-824dae00bd: #b7adcf;
-  --ui-color-be0e9fe9bf: rgba(177, 157, 245, 0.42);
-  --ui-color-49ff4e2096: rgba(177, 157, 245, 0.1);
-  --ui-color-498d990ea2: #ded3ff;
-  --ui-color-3723b4793d: rgba(23, 21, 31, 0.98);
-  --ui-color-9de2ed9c50: #e4dfed;
-  --ui-color-909b346e50: rgba(177, 157, 245, 0.12);
-  --ui-color-52c02f35d1: #f2edff;
-  --ui-color-965c2ea47f: #bdb1df;
-  --ui-color-f7c9bd9530: #9993a5;
-  --ui-color-2753c8968c: #ddd8e8;
-  --ui-color-2b4fb0d064: #d7d0e3;
-  --ui-color-bcfd403eff: rgba(255, 120, 120, 0.18);
-  --ui-color-abca15ee96: #888394;
-  --ui-color-c047e5843d: #b4adbf;
-  --ui-color-194613bf9e: #686373;
-  --ui-color-5edd2e45ff: #ff9a9a;
-  --ui-color-5a5b9b642c: rgba(177, 157, 245, 0.75);
-  --ui-color-02b8ab9fe7: rgba(10, 9, 15, 0.9);
-  --ui-color-6561fb7edf: #e2d9ff;
-  --ui-color-d139f111ea: rgba(13, 12, 17, 0.14);
-  --ui-color-1c9654aab0: rgba(13, 12, 17, 0.04);
-  --ui-color-a9402e23cf: rgb(180, 175, 192);
-  --ui-color-d1a8eed704: rgba(178, 171, 196, 0.4);
-  --ui-color-79e6fc6b84: rgba(178, 171, 196, 0.1);
-  --ui-color-3c04007e40: rgb(180, 171, 196);
-  --ui-color-d81378d399: rgba(13, 12, 17, 0.13);
-  --ui-color-30cb8c28d1: rgba(230, 230, 230, 0.99);
-  --ui-color-e8acf30c36: rgba(13, 12, 17, 0.18);
-  --ui-color-9041ef7c5d: rgba(178, 171, 196, 0.09);
-  --ui-color-0766d18368: rgb(13, 12, 17);
-  --ui-color-50432ede09: rgb(179, 171, 196);
-  --ui-color-bd7b780aff: rgb(182, 179, 188);
-  --ui-color-6fa375581d: rgba(13, 12, 17, 0.12);
-  --ui-color-590f5328b6: rgba(13, 12, 17, 0.045);
-  --ui-color-768c9213e6: rgb(182, 178, 189);
-  --ui-color-f84e72656e: rgba(13, 12, 17, 0.08);
-  --ui-color-01a841d939: rgb(181, 175, 192);
-  --ui-color-7ffce7eafe: rgba(228, 225, 234, 0.94);
-  --ui-color-c7275c1819: rgba(85, 200, 255, 0.035);
-  --ui-color-36a3e8005f: rgba(2, 8, 20, 0.68);
-  --ui-color-ab9267bc9a: rgba(148, 190, 230, 0.24);
-  --ui-color-dfdd26bdf8: rgba(7, 17, 36, 0.88);
-  --ui-color-77efbed66a: rgba(0, 0, 0, 0.52);
-  --ui-color-7408cbcebd: rgba(255, 255, 255, 0.07);
-  --ui-color-4548d312ca: rgba(148, 190, 230, 0.16);
-  --ui-color-84240675b8: rgba(12, 28, 53, 0.72);
-  --ui-color-14ba587ae3: #8fa4c0;
-  --ui-color-15f7b6d301: rgba(105, 157, 205, 0.34);
-  --ui-color-4255a1d787: rgba(18, 43, 72, 0.78);
-  --ui-color-14493b7567: #d8eaff;
-  --ui-color-e13b5abd81: rgba(85, 200, 255, 0.72);
-  --ui-color-0955bad2a3: rgba(28, 65, 101, 0.9);
-  --ui-color-277d30b4f5: rgba(48, 110, 164, 0.12);
-  --ui-color-c63d9d2a87: rgba(3, 10, 23, 0.62);
-  --ui-color-8ae4495234: rgba(3, 8, 18, .78);
-  --ui-color-4a3b64d113: rgba(105, 190, 240, .28);
-  --ui-color-caceb224cf: rgba(7, 17, 34, .97);
-  --ui-color-cfa90cede5: rgba(0,0,0,.62);
-  --ui-color-bdbe0baeec: rgba(255,255,255,.07);
-  --ui-color-76e75a2d0c: rgba(148,190,230,.16);
-  --ui-color-ca39a011e7: rgba(13,35,62,.98);
-  --ui-color-a390fa3091: rgba(10,24,45,.96);
-  --ui-color-6db88f56e0: #edf6ff;
-  --ui-color-1a0320fbc9: #91a9c5;
-  --ui-color-be0715a0c3: rgba(105,157,205,.36);
-  --ui-color-7ecb19daa3: rgba(18,43,72,.86);
-  --ui-color-fcea9412a8: #dceeff;
-  --ui-color-708888f4c1: rgba(28,65,101,.96);
-  --ui-color-41a7d5e0cb: rgba(105,157,205,.24);
-  --ui-color-9fc7d209d2: rgba(3,13,28,.56);
-  --ui-color-5ed76554fc: #b9d5ef;
-  --ui-color-be0ff7a5fb: rgba(48,110,164,.15);
-  --ui-color-cde124d523: #050d1b;
-  --ui-color-08cefe4ba6: rgba(148,190,230,.12);
-  --ui-color-68c704eb7b: #829ab6;
-  --ui-color-1d817622eb: rgba(7,17,34,.96);
-  --ui-color-afd28595aa: rgba(255, 255, 255, 0.11);
-  --ui-color-f415e0033d: #191919;
-  --ui-color-09e1e8d24d: rgba(255, 255, 255, 0.2);
-  --ui-color-1a99aa4d44: #1b1b1b;
-  --ui-color-41d185bdf1: rgba(0,0,0,.22);
-  --ui-color-0634c16ca5: rgba(255,255,255,.13);
-  --ui-color-53fc295c4e: rgba(255,255,255,.045);
-  --ui-color-b58688c0ba: rgba(255,255,255,.28);
-  --ui-color-661e9ea7f5: rgba(255,255,255,.10);
-  --ui-color-9e3854f184: rgba(255,255,255,.09);
-  --ui-color-df018f564c: #2563eb;
-  --ui-color-f3053a299c: rgba(37,99,235,.42);
-  --ui-color-e5c044a445: #1d4ed8;
-  --ui-color-24ed00cf2a: rgba(37,99,235,.38);
-  --ui-color-88bc87f4f8: rgba(37,99,235,0);
-  --ui-color-895780ff49: rgba(255,255,255,.12);
-  --ui-color-e65a3569e0: rgba(255,255,255,.14);
-  --ui-color-bf5dc7f6d4: rgba(31,31,33,.98);
-  --ui-color-c73f3cbe7a: rgba(13, 13, 15, 0.14);
-  --ui-color-47570700d4: rgba(13, 13, 15, 0.08);
-  --ui-color-bec10d55e0: rgba(13, 13, 15, 0.035);
-  --ui-color-b9ccfdb86a: #858592;
-  --ui-color-d9af94ed5e: #777783;
-  --ui-color-525f58dab8: rgba(255,255,255,.11);
-  --ui-color-4a6c6c2161: #d4d4dc;
-  --ui-color-b2c8bc8372: rgba(129, 151, 190, .16);
-  --ui-color-c7a43a7076: rgba(42, 43, 52, .72);
-  --ui-color-5129e2c767: #eeeeF4;
-  --ui-color-cb9d1d5578: #9ba2b1;
-  --ui-color-2bc9b2f9d8: rgba(255, 255, 255, 0.10);
-  --ui-color-603adba025: rgba(87, 74, 151, 0.10);
-  --ui-color-da0b7baac0: rgba(45, 128, 145, 0.07);
-  --ui-color-71de59b60d: rgba(13, 14, 19, 0.94);
-  --ui-color-eb101d4b56: rgba(131, 220, 232, 0.32);
-  --ui-color-fd64c076f9: rgba(8, 9, 13, 0.78);
-  --ui-color-5859e32f23: #c9c7d1;
-  --ui-color-7409a8b2ad: #aaa7b5;
-  --ui-color-e38c9ef6d7: #dedce5;
-  --ui-color-f5c03e593a: #c4c1cd;
-  --ui-color-e1a685245b: #f0edf8;
-  --ui-color-36b4868ce8: #c9c6d1;
-  --ui-color-6f4c64dfd4: rgba(131, 220, 232, 0.30);
-  --ui-color-93d420e2cb: rgba(255, 255, 255, 0.065);
-  --ui-color-ca012478e1: rgba(255, 255, 255, 0.13);
-  --ui-color-0f416d9cbc: rgba(25, 26, 31, 0.94);
-  --ui-color-e7d1bbbea9: rgba(255,255,255,0.035);
-  --ui-color-ee5a75f2d9: #f1eff5;
-  --ui-color-c57f1c4fbf: #92909d;
-  --ui-color-42ad619e5b: rgba(255,255,255,0.055);
-  --ui-color-ff484be7ff: rgba(255,255,255,0.14);
-  --ui-color-22bb5474cd: #b7a3ff;
-  --ui-color-d611d0b6d7: #82dce8;
-  --ui-color-3d148c48e3: #15131e;
-  --ui-color-d96651d9ff: rgba(12, 12, 17, 0.12);
-  --ui-color-7096038785: rgb(226, 226, 233);
-  --ui-color-ae108ee7c1: rgba(225, 225, 234, 0.96);
-  --ui-color-7b438c9050: rgba(226, 226, 233, 0.86);
-  --ui-color-e57f6521d7: rgb(13, 12, 16);
-  --ui-color-78f2335da7: rgba(230, 230, 230, 0.8);
-  --ui-color-86c9493336: rgb(13, 13, 15);
-  --ui-color-0850a7700d: rgba(230, 230, 230, 0.96);
-  --ui-color-f95b2435f0: rgba(12, 12, 17, 0.14);
-  --ui-color-5c5edf5978: rgba(0,0,0,0.58);
-  --ui-color-79f5d33f21: rgba(0,0,0,0.56);
-  --ui-color-4708464cef: #c8c6d0;
-  --ui-color-ca2d2fa731: rgba(255,255,255,.055);
-  --ui-color-628ed26e40: #83dce8;
-  --ui-color-b36273ea47: rgba(255,255,255,.035);
-  --ui-color-bf0f3b4b34: rgba(131,220,232,.25);
-  --ui-color-5ba1166072: rgba(131,220,232,.18);
-  --ui-color-6c6aa1ad5a: rgba(182,161,255,.18);
-  --ui-color-6f1c826088: #e8e4f5;
-  --ui-color-0086f382cc: #e6e4ec;
-  --ui-color-06f8cf89ac: #9695a2;
-  --ui-color-e0a119c8ba: #70d6a3;
-  --ui-color-5f0cf69fd3: rgba(112,214,163,.35);
-  --ui-color-4a63ba7e1a: #aaa8b4;
-  --ui-color-728478ba5a: rgba(131,220,232,.35);
-  --ui-color-e6c6f1059d: rgba(230, 230, 230, 0.72);
-  --ui-color-481798bf05: rgb(13, 12, 16);
-  --ui-color-bfba14c636: rgb(180, 177, 190);
-  --ui-color-5cbeb0780a: rgb(181, 179, 188);
-  --ui-color-603d53d5f4: rgba(12, 12, 17, 0.1);
-  --ui-color-7bd7dc9b3c: rgba(12, 12, 17, 0.035);
-  --ui-color-a894190f24: rgba(131,220,232,.09);
-  --ui-color-2d1adb71e0: rgba(131,220,232,.22);
-  --ui-color-270b30dac3: rgba(25,25,29,.91);
-  --ui-color-ca0b96d4c2: rgba(0,0,0,.28);
-  --ui-color-d6fe16b46e: rgba(255,255,255,.075);
-  --ui-color-40fa6473ea: rgba(255,255,255,.025);
-  --ui-color-a6f87266b2: rgba(0,0,0,.12);
-  --ui-color-00b7a0a5c4: #8d8b98;
-  --ui-color-847b7b5919: #e1dfeb;
-  --ui-color-dd5a923e1d: rgba(112,214,163,.22);
-  --ui-color-b48868825b: rgba(112,214,163,.09);
-  --ui-color-21008c94e7: #83d9ad;
-  --ui-color-24433dbf28: rgba(230, 230, 230, 0.94);
-  --ui-color-26810f8349: rgba(12, 12, 17, 0.14);
-  --ui-color-4b7be32eb9: rgba(12, 13, 17, 0.1);
-  --ui-color-9f36b219c0: rgba(230, 230, 230, 0.8);
-  --ui-color-85506f5897: rgba(12, 12, 17, 0.055);
-  --ui-color-8edab451b2: rgba(12, 12, 17, 0.02);
-  --ui-color-6e12d3c1dd: rgb(13, 13, 16);
-  --ui-color-681bef6c0b: #e9e9ee;
-  --ui-color-bb61e6704a: rgba(105, 202, 232, .16);
-  --ui-color-3cd6a1b5ee: #e5e5eb;
-  --ui-color-bed79b8fa9: rgb(12, 13, 16);
-  --ui-color-c4a96b1f53: rgba(161, 181, 216, 0.07);
-  --ui-color-4765a01e8c: rgb(12, 13, 16);
-  --ui-color-8778488745: rgba(161, 181, 216, 0.08);
-  --ui-color-a9ce64acda: rgb(176, 181, 192);
-  --ui-color-2b9e94e202: rgba(85,200,255,.38);
-  --ui-color-a9647d062d: rgba(85,200,255,.13);
-  --ui-color-bcd3ffb506: rgba(161, 181, 216, 0.035);
-  --ui-color-e9cd8c08da: rgba(161, 181, 216, 0.12);
-  --ui-color-f45bef7ce1: rgba(161, 181, 216, 0.06);
-  --ui-color-ebe42da40d: rgba(161, 181, 216, 0.16);
-  --ui-color-24b4c35d4f: rgba(161, 181, 216, 0.065);
-  --ui-color-56103238a8: rgba(161, 181, 216, 0.1);
-  --ui-color-2cd400a3ff: rgb(136, 212, 241);
-  --ui-color-2fe3285453: rgba(136, 212, 241, 0.11);
-  --ui-color-4eb70e250b: #FFFFFF;
-  --ui-color-1782936bf7: rgba(147, 197, 253, .38);
-  --ui-color-414b3197b4: rgba(0, 0, 0, .16);
-  --ui-color-2a464d4d9e: rgba(147, 197, 253, .045);
-  --ui-color-ca011249b5: rgba(147, 197, 253, .58);
-  --ui-color-68e6d026ca: rgba(0, 0, 0, .17);
-  --ui-color-c1a65fa5bc: rgba(147, 197, 253, .09);
-  --ui-color-d01f93f457: rgb(152, 197, 248);
-  --ui-color-872602fcd7: rgb(168, 241, 249);
-  --ui-color-bed57a806d: rgb(12, 13, 17);
-  --ui-color-fa191a535b: rgba(152, 197, 248, 0.2);
-  --ui-color-d5b06a13ce: rgba(0,0,0,.20);
-  --ui-color-cfc9596a2e: rgba(14, 14, 14, 0.12);
-  --ui-color-53e46f2d83: rgb(14, 14, 14);
-  --ui-color-374773b344: rgba(14, 14, 14, 0.13);
-  --ui-color-e6256ec5b9: rgb(180, 183, 187);
-  --ui-color-3054ede296: rgb(190, 205, 228);
-  --ui-color-6c0d45f2c5: rgba(14, 14, 14, 0.1);
-  --ui-color-ae7cebd483: rgb(189, 207, 229);
-  --ui-color-914c777fd2: #E3E3E3;
-  --ui-color-1841491c56: #9297A3;
-  --ui-color-205ef21302: #858B98;
-  --ui-color-bb301196fd: #C4C9D2;
-  --ui-color-dc1f4631af: rgb(178, 182, 189);
-  --ui-color-0b33a110ff: rgb(178, 182, 190);
-  --ui-color-7c94452dc5: rgb(176, 182, 191);
-  --ui-color-c29f7876c1: rgba(130, 190, 255, .58);
-  --ui-color-fd9323d03b: #e8e8e8;
-  --ui-color-3c76bcf7a9: #282A2C;
-  --ui-color-0f1c00d7e3: rgba(255,255,255,.08);
-  --ui-color-761d91cc0b: rgb(12, 13, 17);
-  --ui-color-a7a3d68d00: rgba(161, 183, 216, 0.1);
-  --ui-color-c31c0bf806: rgba(161, 181, 216, 0.055);
-  --ui-color-57b962ee7c: rgba(255, 255, 255, 0.14);
-  --ui-color-f6041d2863: #1E1F20;
-  --ui-color-d28dc1ac1d: rgba(0, 0, 0, 0.45);
-  --ui-color-d5e969967b: rgba(85, 200, 255, .8);
-  --ui-color-c0217ef6d2: #3A3835;
-  --ui-color-ebffb21079: #303030;
-  --ui-color-000dc4704a: rgba(14, 14, 14, 0.05);
-  --ui-color-6b1019b209: rgb(14, 14, 14);
-}
-
-/* Light theme color tokens; structural and image rules remain unchanged. */
-.app-shell.light-theme,
-.app-shell[data-theme="light"],
-.light-theme {
-  --ui-color-5835693a2e: rgb(35, 104, 200);
-  --ui-color-e5042cd375: rgb(32, 51, 141);
-  --ui-color-8d851f19a5: rgb(51, 77, 122);
-  --ui-color-929958b29e: rgb(30, 66, 143);
-  --ui-color-2ea340b23d: rgb(25, 56, 149);
-  --ui-color-d99fb6a0ec: rgb(28, 91, 146);
-  --ui-color-1f67123d2f: rgb(14, 154, 221);
-  --ui-color-16acd64abb: rgb(80, 93, 114);
-  --ui-color-3eb224453e: rgb(49, 77, 124);
-  --ui-color-60a46e89e0: rgb(36, 69, 137);
-  --ui-color-8c135ee6f4: rgb(79, 92, 114);
-  --ui-color-becd3d7efa: rgb(79, 93, 114);
-  --ui-color-389affed06: rgb(52, 78, 121);
-  --ui-color-2345214417: rgb(33, 69, 141);
-  --ui-color-bc2510900d: rgba(14, 154, 221, 0.125);
-  --ui-color-c2047bb66b: rgb(79, 94, 114);
-  --ui-color-0e70d494c9: rgb(49, 78, 125);
-  --ui-color-27cce96bdf: rgb(27, 66, 146);
-  --ui-color-b4169a0221: rgb(30, 73, 143);
-  --ui-color-3306964fb3: rgb(46, 79, 127);
-  --ui-color-298dd2d2e1: rgb(39, 106, 196);
-  --ui-color-e1a8e319b3: rgb(34, 75, 140);
-  --ui-color-afbc2cdf60: rgb(34, 81, 139);
-  --ui-color-da2737f39b: rgb(14, 162, 221);
-  --ui-color-54c79e0bc8: rgb(79, 95, 114);
-  --ui-color-8886e713b1: rgb(25, 66, 148);
-  --ui-color-5711538d13: rgb(79, 94, 114);
-  --ui-color-9db3c38a74: rgb(32, 76, 141);
-  --ui-color-a4c9244e00: rgb(14, 117, 221);
-  --ui-color-e3d49a1c35: rgb(50, 81, 124);
-  --ui-color-8e4bc2ab07: rgb(79, 95, 114);
-  --ui-color-3adc773869: rgb(47, 79, 126);
-  --ui-color-0d8bd26204: rgb(37, 71, 136);
-  --ui-color-0c9e0d9f9a: rgb(79, 94, 114);
-  --ui-color-44e135d473: rgb(79, 94, 114);
-  --ui-color-815a9ad009: rgb(79, 93, 114);
-  --ui-color-51d2cc52fc: rgb(49, 74, 125);
-  --ui-color-bd91ccb2dc: rgb(27, 60, 146);
-  --ui-color-45f81f838f: rgb(36, 198, 95);
-  --ui-color-383883a017: rgba(36, 198, 95, 0.333);
-  --ui-color-b957127b16: rgb(46, 78, 127);
-  --ui-color-ca8765f2b2: rgb(79, 94, 114);
-  --ui-color-a3bbd2a010: rgb(48, 76, 126);
-  --ui-color-e4bff9deb8: rgb(50, 97, 142);
-  --ui-color-38ab4cbf73: rgb(79, 95, 114);
-  --ui-color-f8e1d4d03e: rgb(39, 93, 134);
-  --ui-color-5b454e887e: rgb(36, 80, 138);
-  --ui-color-ba4edba555: rgb(14, 166, 221);
-  --ui-color-172b6efa3b: rgb(32, 90, 141);
-  --ui-color-8e749a9b77: rgb(14, 155, 221);
-  --ui-color-bb78e47f2c: rgb(72, 109, 163);
-  --ui-color-ad2fcd9203: rgb(47, 76, 126);
-  --ui-color-e86479fe88: rgb(65, 108, 170);
-  --ui-color-3fc2adb188: rgb(31, 69, 142);
-  --ui-color-120ac42110: rgb(37, 76, 136);
-  --ui-color-1f137dbd40: rgb(45, 84, 128);
-  --ui-color-07bf020ddf: rgb(14, 159, 221);
-  --ui-color-3e7731906e: rgb(37, 83, 136);
-  --ui-color-eb6e44f3c9: rgb(51, 81, 123);
-  --ui-color-0c7b677f70: rgb(14, 150, 221);
-  --ui-color-37b04c7ad7: rgb(52, 82, 121);
-  --ui-color-55b1ae50c6: rgb(28, 71, 146);
-  --ui-color-2fdc2ab289: rgb(14, 163, 221);
-  --ui-color-371b1f1962: rgb(53, 80, 121);
-  --ui-color-7bfd0c4253: rgb(30, 72, 144);
-  --ui-color-2b2f624bb0: rgb(51, 80, 123);
-  --ui-color-60c8c2a7cb: rgb(31, 68, 142);
-  --ui-color-8ff6eb1e9f: rgb(79, 95, 114);
-  --ui-color-5d3d714d94: rgb(40, 75, 133);
-  --ui-color-b480edcfb8: rgb(53, 85, 120);
-  --ui-color-deaafac4ad: rgb(36, 81, 137);
-  --ui-color-52ab678dfd: rgb(14, 110, 221);
-  --ui-color-e246bb7020: rgb(26, 104, 209);
-  --ui-color-b81a56f733: rgb(79, 94, 114);
-  --ui-color-53957204a6: rgb(48, 78, 126);
-  --ui-color-1e59be20de: rgb(29, 66, 144);
-  --ui-color-f10770bf5f: rgba(249, 249, 249, 0.333);
-  --ui-color-00d597e8cc: rgb(14, 106, 221);
-  --ui-color-ec87e494f0: rgb(79, 94, 114);
-  --ui-color-847986321e: rgb(23, 92, 150);
-  --ui-color-a227190c3e: rgb(79, 93, 114);
-  --ui-color-f290aa1d9f: rgb(79, 95, 114);
-  --ui-color-9d69ea42c2: rgb(79, 95, 114);
-  --ui-color-8a07f9fb46: rgb(31, 71, 143);
-  --ui-color-904cc4ab33: rgb(31, 67, 142);
-  --ui-color-94d71b5944: rgb(26, 61, 147);
-  --ui-color-d82ccd4102: rgb(29, 106, 205);
-  --ui-color-fe7c71a66d: rgb(51, 83, 123);
-  --ui-color-6d5747f531: rgb(29, 69, 144);
-  --ui-color-7bdc44be1f: rgba(249, 249, 249, 0.6);
-  --ui-color-00780c0716: rgba(14, 125, 221, 0.0706);
-  --ui-color-b89a09b1ac: rgb(37, 75, 136);
-  --ui-color-6b7b321647: rgb(47, 80, 127);
-  --ui-color-74f7d01f84: rgb(79, 94, 114);
-  --ui-color-100c928939: rgb(221, 14, 14);
-  --ui-color-8d926cefd7: rgb(221, 155, 14);
-  --ui-color-606a667a88: rgb(42, 193, 124);
-  --ui-color-a3eff025c1: rgb(79, 95, 114);
-  --ui-color-e71d355bd8: rgb(28, 88, 145);
-  --ui-color-40bb13c92e: rgb(43, 99, 136);
-  --ui-color-c91915a5f5: rgb(79, 94, 114);
-  --ui-color-3b742c438c: rgb(47, 78, 127);
-  --ui-color-44ecdacd15: rgb(24, 63, 150);
-  --ui-color-27ba32377e: rgb(79, 95, 114);
-  --ui-color-8b51a37486: rgb(79, 95, 114);
-  --ui-color-3260dc64e0: rgb(37, 197, 120);
-  --ui-color-90bdae8c2c: rgb(79, 95, 114);
-  --ui-color-7e5954737a: rgb(79, 94, 114);
-  --ui-color-48c60e5e2b: rgb(48, 79, 125);
-  --ui-color-5d357e22ec: rgb(35, 126, 200);
-  --ui-color-abd053d69f: rgba(14, 154, 221, 0.333);
-  --ui-color-48fd5ea06e: rgb(79, 96, 114);
-  --ui-color-2a475ba3de: rgb(50, 83, 123);
-  --ui-color-c7f8373775: rgb(33, 79, 140);
-  --ui-color-d0af700b22: rgb(48, 111, 187);
-  --ui-color-c72ff859a8: rgb(25, 69, 148);
-  --ui-color-f9b4ac0b80: rgb(14, 163, 221);
-  --ui-color-1ec427e80e: rgb(41, 78, 132);
-  --ui-color-f263faf86b: rgb(14, 159, 221);
-  --ui-color-d0c2126f5e: rgba(47, 129, 188, 0.2);
-  --ui-color-20b11b0e61: rgb(22, 65, 152);
-  --ui-color-03b58f821f: rgba(31, 102, 158, 0.24);
-  --ui-color-b8d297fd3c: rgba(30, 97, 144, 0.2);
-  --ui-color-609bf15167: rgb(24, 55, 150);
-  --ui-color-2b15f3b23d: rgb(24, 73, 149);
-  --ui-color-ec08013f87: rgba(22, 67, 151, 0.73);
-  --ui-color-99926328f5: rgba(249, 249, 249, 0.2);
-  --ui-color-05a7ad3542: rgba(41, 41, 41, 0.035);
-  --ui-color-e010d24282: rgba(18, 152, 217, 0.18);
-  --ui-color-1825b7e6a9: rgba(20, 80, 153, 0.62);
-  --ui-color-13f01deccf: rgba(14, 154, 221, 0.24);
-  --ui-color-8013a22b61: rgba(20, 153, 214, 0.12);
-  --ui-color-536e662fd2: rgba(41, 41, 41, 0.1);
-  --ui-color-6b1a3f18ae: rgb(79, 96, 114);
-  --ui-color-df087258f6: rgba(33, 87, 141, 0.62);
-  --ui-color-2988b9f260: rgba(26, 72, 147, 0.52);
-  --ui-color-27d4be2250: rgba(38, 141, 197, 0.19);
-  --ui-color-7dbe0b1af5: rgba(23, 70, 150, 0.45);
-  --ui-color-928c89d3d5: rgba(60, 123, 175, 0.16);
-  --ui-color-45eebeb4f2: rgba(29, 79, 144, 0.52);
-  --ui-color-1306393276: rgba(19, 68, 155, 0.38);
-  --ui-color-a742f8c979: rgba(32, 98, 141, 0.22);
-  --ui-color-2f37fe9740: rgba(16, 70, 157, 0.54);
-  --ui-color-73268d4449: rgba(62, 123, 172, 0.22);
-  --ui-color-1bf405bd2e: rgba(48, 128, 187, 0.18);
-  --ui-color-3b7a19b651: rgba(33, 76, 141, 0.62);
-  --ui-color-2bdc9ce22a: rgba(23, 69, 150, 0.52);
-  --ui-color-299efcc69f: rgba(249, 249, 249, 0.22);
-  --ui-color-ad25fa5ae8: rgba(25, 69, 149, 0.38);
-  --ui-color-cfe493885f: rgba(47, 129, 188, 0.12);
-  --ui-color-6032f29807: rgba(40, 195, 145, 0.45);
-  --ui-color-59a19c78f6: rgba(33, 105, 159, 0.14);
-  --ui-color-729bd00d75: rgba(49, 130, 185, 0.17);
-  --ui-color-2e577c66ff: rgba(34, 78, 139, 0.48);
-  --ui-color-4573565168: rgba(25, 71, 148, 0.3);
-  --ui-color-522cb3155b: rgba(0, 0, 0, 0.12);
-  --ui-color-e1461e2fb6: rgb(14, 156, 221);
-  --ui-color-c21b3a616a: rgba(14, 160, 221, 0.25);
-  --ui-color-348270d8e7: rgba(22, 82, 152, 0.46);
-  --ui-color-e0fe8d6896: rgba(14, 158, 221, 0.22);
-  --ui-color-831c1e22a4: rgba(32, 141, 203, 0.13);
-  --ui-color-b3a3e8cf62: rgba(41, 41, 41, 0.08);
-  --ui-color-1fecc4a489: rgb(14, 160, 221);
-  --ui-color-23dda3e38c: rgb(79, 96, 114);
-  --ui-color-96293acd2d: rgba(39, 88, 135, 0.6);
-  --ui-color-c1828f37f9: rgba(28, 73, 146, 0.48);
-  --ui-color-57329c6f3c: rgb(29, 111, 205);
-  --ui-color-d3e253816c: rgba(41, 41, 41, 0.045);
-  --ui-color-fcd59425eb: rgba(14, 160, 221, 0.55);
-  --ui-color-770b45a477: rgba(31, 98, 143, 0.7);
-  --ui-color-6a64454609: rgba(25, 77, 149, 0.62);
-  --ui-color-bacd6d4d42: rgba(249, 249, 249, 0.18);
-  --ui-color-2230745c0e: rgba(22, 152, 212, 0.08);
-  --ui-color-eae2cebff1: rgb(14, 158, 221);
-  --ui-color-f905d68141: rgb(14, 160, 221);
-  --ui-color-8b07befb73: rgba(53, 127, 182, 0.17);
-  --ui-color-c6fb9e5023: rgba(30, 74, 144, 0.72);
-  --ui-color-9da0c23e4e: rgba(26, 96, 147, 0.76);
-  --ui-color-de9fc41b12: rgba(16, 150, 219, 0.25);
-  --ui-color-8cad37e266: rgba(27, 89, 147, 0.75);
-  --ui-color-914cc2fd5c: rgba(14, 158, 221, 0.22);
-  --ui-color-a82d5dc2d9: rgb(14, 165, 221);
-  --ui-color-2e08309865: rgba(47, 129, 188, 0.24);
-  --ui-color-0f163ece93: rgba(30, 72, 144, 0.8);
-  --ui-color-33ade86742: rgba(41, 41, 41, 0.05);
-  --ui-color-47b0858fe2: rgb(14, 159, 221);
-  --ui-color-9880b6c8a3: rgb(12, 122, 194);
-  --ui-color-77835406a5: rgba(20, 151, 219, 0.2);
-  --ui-color-521651d33a: rgba(14, 154, 221, 0.32);
-  --ui-color-e666000822: rgba(35, 137, 205, 0.22);
-  --ui-color-29d37335f8: rgba(26, 92, 147, 0.12);
-  --ui-color-f8c437e5dc: rgb(14, 142, 221);
-  --ui-color-46782f4e3a: rgba(14, 154, 221, 0.7);
-  --ui-color-09c84f3bce: rgba(35, 137, 205, 0.34);
-  --ui-color-5815d78186: rgba(26, 92, 147, 0.2);
-  --ui-color-2180da2492: rgba(14, 154, 221, 0.13);
-  --ui-color-6bae7c35e4: rgba(79, 96, 114, 0.22);
-  --ui-color-cd7d1a334e: rgb(79, 95, 114);
-  --ui-color-31537e79bd: rgba(21, 69, 153, 0.28);
-  --ui-color-a036c9f74d: rgba(24, 72, 149, 0.98);
-  --ui-color-042eb69d12: rgba(26, 64, 148, 0.98);
-  --ui-color-8faa3ad1cb: rgba(14, 154, 221, 0.16);
-  --ui-color-e72a1bb7e6: rgba(14, 154, 221, 0.12);
-  --ui-color-527cc44d02: rgba(14, 154, 221, 0.14);
-  --ui-color-8541851eef: rgba(18, 127, 201, 0.12);
-  --ui-color-1dfa17091e: rgba(14, 154, 221, 0.34);
-  --ui-color-bb94417ffa: rgba(30, 92, 143, 0.9);
-  --ui-color-122b557c15: rgba(25, 79, 148, 0.96);
-  --ui-color-f0cc2e4828: rgba(30, 96, 143, 0.95);
-  --ui-color-0160ed2177: rgba(24, 83, 149, 0.98);
-  --ui-color-d70af3355e: rgba(33, 81, 140, 0.88);
-  --ui-color-86eda5e154: rgba(30, 72, 144, 0.9);
-  --ui-color-fecfb1992f: rgba(14, 154, 221, 0.18);
-  --ui-color-7ef9eb4aa9: rgba(41, 41, 41, 0.025);
-  --ui-color-ec97b85d39: rgb(14, 166, 221);
-  --ui-color-27d30768e4: rgba(14, 154, 221, 0.045);
-  --ui-color-9bff37a35f: rgba(14, 154, 221, 0.2);
-  --ui-color-9ea2cd39da: rgba(18, 72, 155, 0.72);
-  --ui-color-31d17fcf0d: rgba(69, 117, 166, 0.22);
-  --ui-color-c04db30471: rgba(14, 154, 221, 0.1);
-  --ui-color-21ea03d52a: rgba(24, 72, 149, 0.72);
-  --ui-color-6b918e47c3: rgba(69, 117, 166, 0.15);
-  --ui-color-cd380dd280: rgba(14, 154, 221, 0.28);
-  --ui-color-52d8616103: rgba(31, 77, 142, 0.72);
-  --ui-color-79a7f22cbd: rgba(30, 95, 143, 0.76);
-  --ui-color-78aeaaced9: rgba(28, 81, 146, 0.72);
-  --ui-color-6a3a0b8104: rgba(34, 97, 139, 0.42);
-  --ui-color-67117765a5: rgba(14, 154, 221, 0.08);
-  --ui-color-661a575614: rgba(21, 69, 153, 0.62);
-  --ui-color-4ce89b4720: rgba(33, 98, 141, 0.28);
-  --ui-color-f54d2572fb: rgb(14, 167, 221);
-  --ui-color-4f43380ea6: rgba(14, 154, 221, 0.22);
-  --ui-color-d0aeee2cda: rgb(14, 163, 221);
-  --ui-color-05fc1d8ba1: rgba(48, 137, 187, 0.48);
-  --ui-color-74ea0ef89b: rgba(28, 145, 207, 0.28);
-  --ui-color-60118bdeb6: rgba(38, 85, 136, 0.58);
-  --ui-color-d3eec74163: rgb(14, 123, 221);
-  --ui-color-23481ad7d5: rgba(39, 93, 135, 0.55);
-  --ui-color-aad9fd7578: rgb(79, 96, 114);
-  --ui-color-7a39ac62d7: rgba(221, 14, 14, 0.35);
-  --ui-color-3f8d82b636: rgba(137, 37, 47, 0.18);
-  --ui-color-75bc5edb27: rgb(221, 14, 14);
-  --ui-color-adab69cfa7: rgba(150, 40, 50, 0.3);
-  --ui-color-3fe211a713: rgba(221, 14, 14, 0.65);
-  --ui-color-aba24f62d6: rgba(14, 154, 221, 0.15);
-  --ui-color-1f7fde7033: rgba(28, 80, 146, 0.6);
-  --ui-color-1bb73e1fd7: rgb(14, 160, 221);
-  --ui-color-654d83c7a9: rgb(79, 95, 114);
-  --ui-color-96795c3185: rgb(79, 94, 114);
-  --ui-color-650d990f12: rgb(14, 152, 221);
-  --ui-color-bc41073e7d: rgb(14, 160, 221);
-  --ui-color-99d3e7fe59: #1c3048;
-  --ui-color-15361e2c8b: #eef6fc;
-  --ui-color-cbc1cfa6cf: #f7fbff;
-  --ui-color-99f2cb9720: #d6e4f0;
-  --ui-color-e0b617e288: #18304b;
-  --ui-color-ecd26275c4: #61758d;
-  --ui-color-c659d630ce: #ffffff;
-  --ui-color-d5e9751b85: #edf6fd;
-  --ui-color-129911b9ad: #d4e5f2;
-  --ui-color-25947a73b2: #244b6810;
-  --ui-color-18b255279a: #e0f3ff;
-  --ui-color-fb7a51c7f3: #f4faff;
-  --ui-color-7a479f5696: #b8d9ed;
-  --ui-color-cf54530d97: #183d5a;
-  --ui-color-45c790b5d5: #d8efff;
-  --ui-color-f9af91bf91: #75bfe8;
-  --ui-color-92eb384c1b: #087eb5;
-  --ui-color-687663bccc: #f0f8fd;
-  --ui-color-4eb6a9e06c: #d3e5f1;
-  --ui-color-786aecb55e: #5b7188;
-  --ui-color-d14f901611: #fff;
-  --ui-color-b6850e3c5e: #ccdeeb;
-  --ui-color-5fcb24f323: #203b56;
-  --ui-color-b396e5104c: #8193a7;
-  --ui-color-27642fe66b: #bfd5e5;
-  --ui-color-3bfff90063: #f5faff;
-  --ui-color-acd392b115: #d9e7f1;
-  --ui-color-8462c2de3e: #eaf4fb;
-  --ui-color-90be2176b6: #dcedf9;
-  --ui-color-f34ae2dfc1: #087fb6;
-  --ui-color-79f9c27aa8: #2a4965;
-  --ui-color-0cf26717f0: #d9eefb;
-  --ui-color-0a4c6473d2: #f8fbfe;
-  --ui-color-99b6b7707f: #536d86;
-  --ui-color-7a41c12a1a: #e7f3fb;
-  --ui-color-63f69dee1b: #1d4968;
-  --ui-color-3c4f4cf09c: #d8e7f1;
-  --ui-color-2ce0cd5c6f: #4c647c;
-  --ui-color-09d81a0bbb: #e3f3fd;
-  --ui-color-eeac48315d: #c7e5f6;
-  --ui-color-7725a8a3e0: #096c9b;
-  --ui-color-3fc4a8bd8d: #d5e7f2;
-  --ui-color-3ad9a03d29: #536d85;
-  --ui-color-9f59b7349b: #e0f2fc;
-  --ui-color-d046953cdf: #164d70;
-  --ui-color-72e34f3e35: #f2f8fd;
-  --ui-color-5dd0b46049: #eaf3fa;
-  --ui-color-6fe937e2a4: rgba(250, 253, 255, 0.92);
-  --ui-color-d666100d1d: #d8e5ef;
-  --ui-color-aee4ca7422: #1b3550;
-  --ui-color-7d088e8142: #71859b;
-  --ui-color-01a713bc1e: #d4e4ef;
-  --ui-color-b411edd085: #607b95;
-  --ui-color-d584424612: #cbdfea;
-  --ui-color-521547cd88: #234d6b;
-  --ui-color-a050eebfe7: #e5f4fd;
-  --ui-color-b058b16fce: #80c6e9;
-  --ui-color-4650eeeb42: rgba(255, 255, 255, 0.97);
-  --ui-color-9e35bb415f: rgba(235, 246, 253, 0.97);
-  --ui-color-67cd64a030: #d3e4ef;
-  --ui-color-01a17e9bf8: rgba(39, 82, 115, 0.08);
-  --ui-color-c2221cc906: #087fb5;
-  --ui-color-3860a0470b: #078bc2;
-  --ui-color-7bb5c1e2f7: #5c7289;
-  --ui-color-97b938d96f: #d0e2ee;
-  --ui-color-a3466fb44b: #284761;
-  --ui-color-20734c3bf4: #e7f5fd;
-  --ui-color-641bc5d1fd: #9bcfe9;
-  --ui-color-1d81e1e403: #304c66;
-  --ui-color-af8c64da42: #7188a0;
-  --ui-color-22e5f31e01: #8396a9;
-  --ui-color-0e3207a306: #2b4055;
-  --ui-color-f6b5e708cf: rgba(35, 75, 105, 0.045);
-  --ui-color-ecfd669822: #dff2fd;
-  --ui-color-18fa816669: #c2e4f5;
-  --ui-color-56968c5238: #1e4966;
-  --ui-color-48e9b61477: #edf7fd;
-  --ui-color-14025c9370: #d2e6f2;
-  --ui-color-232f604653: #075f8b;
-  --ui-color-f84c821358: #d2e3ee;
-  --ui-color-4898d698c9: #30475d;
-  --ui-color-18d78e3a93: #e2f2fc;
-  --ui-color-e0d33e86c4: #155779;
-  --ui-color-3bc779f55c: #f4f9fd;
-  --ui-color-4998d53030: #e8f5fc;
-  --ui-color-f0f83f7722: #f6faff;
-  --ui-color-36fb20643f: #e8f4fb;
-  --ui-color-431952a68f: rgba(255, 255, 255, 0.96);
-  --ui-color-737cdbcfb1: #cfdfeb;
-  --ui-color-5b8ae29b66: rgba(44, 81, 108, 0.09);
-  --ui-color-f0ad4b708a: #8194a8;
-  --ui-color-cb6448c9c4: #7c90a4;
-  --ui-color-20ada99ad3: #59758e;
-  --ui-color-3580576e0e: #7a90a5;
-  --ui-color-4b7556815c: #fff0f0;
-  --ui-color-02e9bc8aec: #a33b45;
-  --ui-color-3c35005dfb: #f1c5c8;
-  --ui-color-37286e5d47: #f9fcff;
-  --ui-color-d5dbedce60: #d0e3ef;
-  --ui-color-bd9c14e07a: #d6e6f0;
-  --ui-color-42ef9fe62a: #526c85;
-  --ui-color-f15210ee0c: #71869b;
-  --ui-color-ac3682c3d7: #294a65;
-  --ui-color-015a53fec0: #506981;
-  --ui-color-00b281f07d: #dbe9f2;
-  --ui-color-11d01062eb: #2b526d;
-  --ui-color-1b4487b882: #2276a3;
-  --ui-color-2677adad8b: #425b73;
-  --ui-color-be01e16828: #e1f2fc;
-  --ui-color-9a7d556e81: #173b56;
-  --ui-color-e0a07185fe: rgba(48, 137, 187, 0.24);
-  --ui-color-081801d399: rgba(45, 143, 195, 0.48);
-  --ui-color-2d02e49859: rgba(44, 81, 108, 0.08);
-  --ui-color-2d2b54aeb5: rgb(79, 95, 114);
-  --ui-color-8ad2be0805: rgba(221, 14, 27, 0.13);
-  --ui-color-88d19e3c6f: rgb(221, 14, 30);
-  --ui-color-6c5921e4be: #7a91a7;
-  --ui-color-def2028f63: #ffeaec;
-  --ui-color-c87cf95a97: #c83342;
-  --ui-color-d76e811b3c: rgb(247, 248, 250);
-  --ui-color-529d94084e: rgb(33, 38, 48);
-  --ui-color-4faca4e2dc: rgb(248, 248, 250);
-  --ui-color-77b9e0f277: rgb(248, 248, 249);
-  --ui-color-c091504a27: #f4f4f5;
-  --ui-color-96c44fa7c9: rgb(248, 248, 249);
-  --ui-color-e1e0c92651: #27272a;
-  --ui-color-6772fc27c0: rgb(248, 248, 249);
-  --ui-color-e8db421ba4: rgb(248, 248, 249);
-  --ui-color-512cac129f: #fafafa;
-  --ui-color-0030ed1256: #a1a1aa;
-  --ui-color-9035216f79: #3f3f46;
-  --ui-color-2cf6418764: rgb(248, 248, 249);
-  --ui-color-c6dfe13ace: rgb(92, 92, 102);
-  --ui-color-c3f056a868: rgb(248, 248, 249);
-  --ui-color-41d38cf1d9: rgb(248, 248, 249);
-  --ui-color-00844670db: #71717a;
-  --ui-color-07eefe7a8a: rgba(93, 93, 101, 0.133);
-  --ui-color-61cc8b9143: rgb(39, 39, 43);
-  --ui-color-da798da6cc: rgb(248, 248, 249);
-  --ui-color-ea5f24703c: #c4b5fd;
-  --ui-color-c3751ca174: rgba(248, 248, 249, 0.92);
-  --ui-color-45ef6295fa: rgba(36, 198, 95, 0.251);
-  --ui-color-8c7368d066: #18181b;
-  --ui-color-2b8e081b31: rgb(14, 50, 221);
-  --ui-color-b369c676ac: rgb(248, 248, 249);
-  --ui-color-26f8865d9f: #e4e4e7;
-  --ui-color-ab943601c9: rgba(93, 93, 101, 0.125);
-  --ui-color-f85b9e2633: rgba(250, 250, 250, 0.92);
-  --ui-color-f726579c90: rgb(247, 247, 250);
-  --ui-color-23b4be8f41: rgba(81, 65, 160, 0.17);
-  --ui-color-9937371103: rgba(36, 107, 137, 0.11);
-  --ui-color-8af620fd9a: rgba(75, 51, 184, 0.045);
-  --ui-color-1b18632d59: rgba(247, 247, 250, 0.94);
-  --ui-color-da78359014: rgb(248, 247, 250);
-  --ui-color-2e1bee6260: rgb(247, 248, 250);
-  --ui-color-d5e75d11e4: rgba(62, 14, 221, 0.24);
-  --ui-color-98205336a9: rgba(54, 14, 221, 0.12);
-  --ui-color-5167afccd3: rgb(37, 33, 48);
-  --ui-color-50d0e59b3d: rgb(91, 90, 104);
-  --ui-color-9d83e7c142: rgba(62, 14, 221, 0.22);
-  --ui-color-b9d96e2829: rgba(91, 61, 174, 0.19);
-  --ui-color-0c29db4ef1: rgba(48, 111, 135, 0.12);
-  --ui-color-e2adf65456: rgb(82, 51, 184);
-  --ui-color-28d300ec62: rgba(82, 47, 187, 0.2);
-  --ui-color-86a1d0070c: rgba(62, 14, 221, 0.4);
-  --ui-color-b07a0227c5: rgb(93, 90, 104);
-  --ui-color-2dcbc1ce29: rgb(92, 86, 108);
-  --ui-color-f45c89c2f0: rgb(38, 36, 46);
-  --ui-color-3a7800544d: rgba(41, 41, 41, 0.055);
-  --ui-color-284d895823: rgb(65, 14, 221);
-  --ui-color-12bd705af2: rgb(248, 248, 249);
-  --ui-color-b1534a861a: rgb(36, 33, 48);
-  --ui-color-7778ae881b: rgba(66, 14, 221, 0.65);
-  --ui-color-a173ab50cf: rgba(66, 14, 221, 0.1);
-  --ui-color-aeecd2cbb1: rgba(167, 139, 250, 0.13);
-  --ui-color-ddbd2a5e00: rgba(66, 14, 221, 0.2);
-  --ui-color-a750747323: rgb(71, 39, 196);
-  --ui-color-cd5ac6603d: rgba(71, 39, 196, 0.35);
-  --ui-color-25a25dc3db: rgba(247, 247, 250, 0.68);
-  --ui-color-a15134c07f: rgba(66, 14, 221, 0.22);
-  --ui-color-42cb3c64fe: rgba(66, 14, 221, 0.09);
-  --ui-color-565c98788c: rgb(91, 65, 169);
-  --ui-color-3e20a33cf0: rgb(93, 90, 104);
-  --ui-color-71f6c138db: rgb(93, 90, 104);
-  --ui-color-aa4f860aac: rgb(50, 184, 122);
-  --ui-color-3f4999c496: rgba(50, 184, 122, 0.5);
-  --ui-color-59c691c81f: rgb(93, 88, 105);
-  --ui-color-c9d14c31e1: rgb(248, 248, 249);
-  --ui-color-ca5d06eebe: rgb(90, 80, 113);
-  --ui-color-160644726d: rgb(66, 14, 221);
-  --ui-color-54ba0e0181: rgba(66, 14, 221, 0.7);
-  --ui-color-2ff0d4cadd: rgba(87, 44, 191, 0.2);
-  --ui-color-ff20db44c3: rgba(63, 145, 162, 0.1);
-  --ui-color-59d1b77d55: rgba(62, 14, 221, 0.2);
-  --ui-color-87b82746bd: rgba(91, 64, 171, 0.13);
-  --ui-color-60ff70cf0b: rgb(38, 33, 48);
-  --ui-color-9ec8b67aa6: rgb(74, 14, 221);
-  --ui-color-66f9b7f6e6: rgb(40, 171, 194);
-  --ui-color-8265a0b8fa: rgb(94, 90, 104);
-  --ui-color-3dbee4995c: rgba(41, 41, 41, 0.085);
-  --ui-color-c5e75b0d5b: rgba(248, 248, 250, 0.68);
-  --ui-color-6f866d2b90: rgb(39, 36, 46);
-  --ui-color-f97eb8d66f: rgba(66, 14, 221, 0.35);
-  --ui-color-7d5747458e: rgba(248, 247, 250, 0.8);
-  --ui-color-b238435436: rgb(69, 25, 210);
-  --ui-color-da80b928b5: rgba(66, 14, 221, 0.11);
-  --ui-color-141b41565d: rgb(248, 248, 250);
-  --ui-color-fc59a437d2: rgb(37, 33, 48);
-  --ui-color-767a2a2b23: rgb(94, 91, 103);
-  --ui-color-0192dacdf4: rgb(38, 34, 47);
-  --ui-color-8c3748e4ef: rgb(69, 14, 221);
-  --ui-color-8f2280d378: rgb(248, 248, 250);
-  --ui-color-9539ae3c04: rgb(248, 248, 249);
-  --ui-color-bcf86f9348: rgb(50, 170, 184);
-  --ui-color-7a9084479c: rgb(248, 247, 250);
-  --ui-color-12b6e08a87: rgb(248, 248, 250);
-  --ui-color-d8cbe27916: rgb(248, 248, 250);
-  --ui-color-e0f08d6592: rgb(248, 247, 250);
-  --ui-color-6373e04460: rgb(74, 26, 209);
-  --ui-color-e753e7feee: rgb(248, 248, 249);
-  --ui-color-accd619299: rgb(248, 248, 250);
-  --ui-color-ddaf538ba5: rgba(41, 41, 41, 0.12);
-  --ui-color-78eaec95b2: rgba(248, 248, 250, 0.88);
-  --ui-color-f427894e48: rgba(249, 249, 249, 0.38);
-  --ui-color-77c2111a4d: rgba(66, 14, 221, 0.5);
-  --ui-color-76a93bef70: rgba(66, 14, 221, 0.08);
-  --ui-color-9b7f3efc48: #f4f2f8;
-  --ui-color-0fc666b1fe: rgb(94, 91, 103);
-  --ui-color-030358371e: rgb(77, 14, 221);
-  --ui-color-8a7b366a30: rgb(45, 173, 190);
-  --ui-color-9eeeebc325: rgb(248, 247, 250);
-  --ui-color-955d6c5969: rgb(248, 248, 249);
-  --ui-color-17aafd0b3e: rgb(95, 91, 103);
-  --ui-color-a5a3e5592b: rgb(90, 79, 114);
-  --ui-color-f8d4f58f7e: rgb(70, 14, 221);
-  --ui-color-a307d9096c: #f6f5f9;
-  --ui-color-10c908102f: #201d29;
-  --ui-color-5ca6e90a0e: #e5e0ec;
-  --ui-color-7664d4c454: rgba(248, 247, 251, 0.8);
-  --ui-color-f89a3e8e6b: #777180;
-  --ui-color-923a33a994: rgba(255, 255, 255, 0.82);
-  --ui-color-4b85247bd4: #373241;
-  --ui-color-c3565a427d: #302b39;
-  --ui-color-69a5a93a90: rgba(249, 249, 249, 0.6);
-  --ui-color-1ae88974c6: rgba(249, 249, 249, 0.58);
-  --ui-color-81aacf4ad5: rgba(41, 41, 41, 0.04);
-  --ui-color-61427eaad8: rgb(38, 33, 48);
-  --ui-color-cb1b01d370: rgb(248, 247, 250);
-  --ui-color-2ce02c9a11: rgb(247, 247, 250);
-  --ui-color-d6540e7227: rgb(248, 247, 250);
-  --ui-color-0ebe65fec4: rgb(247, 247, 250);
-  --ui-color-833d76e9ad: rgba(76, 63, 151, 0.17);
-  --ui-color-559ed0f481: rgba(39, 115, 134, 0.11);
-  --ui-color-565f7bbf51: rgb(97, 69, 166);
-  --ui-color-a4f8b1849c: rgba(79, 56, 178, 0.22);
-  --ui-color-8fd3f5b912: rgba(34, 101, 140, 0.04);
-  --ui-color-45739dcdd7: rgba(34, 122, 139, 0.12);
-  --ui-color-2015c8c767: rgba(249, 249, 249, 0.65);
-  --ui-color-86730f615e: rgba(249, 249, 249, 0.62);
-  --ui-color-b3e62070da: rgba(247, 247, 250, 0.48);
-  --ui-color-68af4f543b: rgb(38, 34, 47);
-  --ui-color-4c250ed890: rgba(60, 14, 221, 0.23);
-  --ui-color-5a500ee333: rgba(57, 14, 221, 0.15);
-  --ui-color-1905fc5261: rgba(45, 171, 189, 0.07);
-  --ui-color-6d77a6eb3a: rgb(101, 67, 168);
-  --ui-color-88700896a6: rgb(94, 92, 102);
-  --ui-color-dd73173e84: #777482;
-  --ui-color-aa1eb01311: rgb(55, 180, 115);
-  --ui-color-b0a1ed61bb: rgba(55, 180, 115, 0.467);
-  --ui-color-3efb69dcf3: rgb(92, 85, 108);
-  --ui-color-ff19f9546e: rgb(248, 248, 249);
-  --ui-color-6ae3fcc1c6: rgba(88, 79, 114, 0.13);
-  --ui-color-0240064704: rgb(93, 87, 106);
-  --ui-color-e8b3051361: rgb(69, 31, 204);
-  --ui-color-b017c2567c: rgba(69, 31, 204, 0.8);
-  --ui-color-fb02e466b9: rgba(58, 14, 221, 0.19);
-  --ui-color-b9aac368e0: rgba(80, 47, 188, 0.17);
-  --ui-color-c4b14fd15d: rgba(65, 155, 166, 0.07);
-  --ui-color-bf95573419: rgba(88, 64, 171, 0.12);
-  --ui-color-94914354fe: rgba(41, 41, 41, 0.06);
-  --ui-color-64adb5ef58: rgb(38, 33, 48);
-  --ui-color-22cf187f44: rgb(63, 14, 221);
-  --ui-color-7a82a7ac37: rgb(83, 67, 168);
-  --ui-color-a163c84b6f: rgb(49, 172, 186);
-  --ui-color-6f90926afd: rgb(94, 91, 102);
-  --ui-color-48efceec8f: rgba(41, 41, 41, 0.075);
-  --ui-color-2cf286ca77: rgba(248, 248, 250, 0.62);
-  --ui-color-1a69830d15: rgb(39, 36, 45);
-  --ui-color-790255b9bb: rgba(65, 24, 211, 0.32);
-  --ui-color-ee0cafad8e: rgba(248, 247, 250, 0.74);
-  --ui-color-e81c9d850e: rgb(85, 59, 176);
-  --ui-color-0648013f00: rgb(89, 79, 114);
-  --ui-color-f296750ed8: rgba(69, 31, 204, 0.1);
-  --ui-color-e114b32329: rgba(69, 31, 204, 0.2);
-  --ui-color-e547eb0200: #24212b;
-  --ui-color-7082b00359: rgb(38, 33, 48);
-  --ui-color-41d5e4c692: rgb(95, 91, 102);
-  --ui-color-9037609634: rgb(39, 34, 48);
-  --ui-color-f300216d76: rgb(62, 14, 221);
-  --ui-color-d94342dbb8: rgb(248, 248, 250);
-  --ui-color-ce014bac6f: #383342;
-  --ui-color-bdba9066b5: rgb(52, 169, 183);
-  --ui-color-2df3d624d6: rgb(248, 247, 250);
-  --ui-color-b24656fe8f: rgb(248, 248, 249);
-  --ui-color-31ee7fd786: rgb(248, 248, 250);
-  --ui-color-378f03e2e7: rgb(248, 247, 250);
-  --ui-color-c6dd335774: rgb(73, 29, 205);
-  --ui-color-24426f8bfd: rgb(248, 248, 249);
-  --ui-color-ff3c07e6a8: rgba(41, 41, 41, 0.105);
-  --ui-color-50ae7a5140: rgba(248, 248, 250, 0.82);
-  --ui-color-89fa8ff771: rgba(65, 22, 213, 0.38);
-  --ui-color-f7b9b1e46f: rgba(65, 22, 213, 0.055);
-  --ui-color-16d1c52bc4: rgb(39, 33, 48);
-  --ui-color-759ab76848: rgb(58, 14, 221);
-  --ui-color-ff8a4c36b2: rgb(49, 174, 186);
-  --ui-color-a713fa1c00: rgb(248, 247, 250);
-  --ui-color-3303c22d84: rgba(84, 61, 174, 0.18);
-  --ui-color-e5c4e178a4: rgb(248, 248, 249);
-  --ui-color-9c36ed33d0: #77717f;
-  --ui-color-5c64228355: rgb(89, 79, 114);
-  --ui-color-8463cf1c69: rgb(68, 23, 211);
-  --ui-color-b344650015: #f6f5f8;
-  --ui-color-1293e492bd: #211f28;
-  --ui-color-fea5cc08e7: rgba(247, 246, 250, 0.78);
-  --ui-color-b346e7a674: rgba(30, 25, 45, 0.08);
-  --ui-color-1c6b4b48de: rgba(255, 255, 255, 0.68);
-  --ui-color-712992c0d3: rgba(30, 25, 45, 0.1);
-  --ui-color-9c3ca4c060: #5b5664;
-  --ui-color-97b9b30d81: rgba(255, 255, 255, 0.76);
-  --ui-color-142a92ee62: rgba(250, 249, 252, 0.97);
-  --ui-color-eaed2cd183: #e5e0eb;
-  --ui-color-9f7d692024: rgba(14, 38, 221, 0.13);
-  --ui-color-d0ee922904: rgba(66, 62, 172, 0.16);
-  --ui-color-1b5fe47e4e: rgba(24, 145, 153, 0.09);
-  --ui-color-0bf69ddf17: rgb(247, 248, 250);
-  --ui-color-67703559ff: rgb(247, 247, 250);
-  --ui-color-3aa4fbb802: rgba(34, 14, 220, 0.42);
-  --ui-color-965b29e1ec: rgba(30, 54, 205, 0.16);
-  --ui-color-e5c2d7be0c: rgba(45, 193, 184, 0.3);
-  --ui-color-3710c8829a: rgba(36, 96, 199, 0.12);
-  --ui-color-5af1cecdd8: rgba(20, 14, 221, 0.15);
-  --ui-color-aced7201c3: rgba(34, 14, 221, 0.09);
-  --ui-color-a151734c62: rgba(28, 62, 207, 0.045);
-  --ui-color-747d1c8336: rgba(51, 181, 183, 0.035);
-  --ui-color-f29e0a8f0b: rgba(67, 77, 168, 0.035);
-  --ui-color-934cf2fd8b: rgba(39, 48, 135, 0.16);
-  --ui-color-56d89d6fe1: rgba(41, 41, 41, 0.18);
-  --ui-color-47fd7b5755: rgba(49, 172, 186, 0.16);
-  --ui-color-0cd5fb352b: rgba(61, 165, 174, 0.09);
-  --ui-color-64c4a005be: rgba(37, 101, 197, 0.045);
-  --ui-color-2c787b2047: rgba(36, 20, 215, 0.035);
-  --ui-color-9c09638159: rgba(44, 14, 221, 0.1);
-  --ui-color-ecbcee3978: rgba(37, 71, 197, 0.045);
-  --ui-color-2eda4b7194: rgba(61, 172, 173, 0.04);
-  --ui-color-7a2742e251: rgb(65, 54, 181);
-  --ui-color-2a23ce8809: rgb(10, 153, 163);
-  --ui-color-eb07cc067b: rgba(41, 41, 41, 0.018);
-  --ui-color-08e65743d4: rgba(41, 41, 41, 0.09);
-  --ui-color-eb22a8aca6: rgba(249, 249, 249, 0.24);
-  --ui-color-eebee7db00: rgba(247, 248, 250, 0.76);
-  --ui-color-1cded02370: rgba(14, 38, 221, 0.23);
-  --ui-color-487cf26cde: rgba(249, 249, 249, 0.32);
-  --ui-color-c4f7233891: rgba(48, 42, 192, 0.08);
-  --ui-color-387bb94d35: rgba(14, 47, 221, 0.22);
-  --ui-color-b045071efc: rgba(27, 14, 221, 0.2);
-  --ui-color-6c565b02f7: rgba(45, 187, 190, 0.08);
-  --ui-color-10cee0ee59: rgb(89, 91, 105);
-  --ui-color-84020fb7c9: rgb(88, 88, 105);
-  --ui-color-d969f29f04: rgb(36, 36, 46);
-  --ui-color-bb8474cf47: rgba(41, 41, 41, 0.7);
-  --ui-color-69371f70cc: rgba(27, 14, 221, 0.3);
-  --ui-color-26207e15ea: rgb(35, 17, 217);
-  --ui-color-2cf03f0b95: rgb(30, 110, 204);
-  --ui-color-c5f15dcd2f: rgb(59, 175, 174);
-  --ui-color-ca583c9352: rgb(53, 60, 120);
-  --ui-color-0929332008: rgba(32, 38, 203, 0.2);
-  --ui-color-1f5fe10656: rgba(32, 38, 203, 0.32);
-  --ui-color-b82c3baef7: rgb(84, 84, 109);
-  --ui-color-dd9c4523a4: rgb(14, 60, 221);
-  --ui-color-32c17e69aa: rgb(37, 14, 221);
-  --ui-color-399e1f7e0b: rgb(14, 62, 221);
-  --ui-color-8716690a3c: rgb(45, 190, 184);
-  --ui-color-6c7c45a480: rgb(86, 86, 108);
-  --ui-color-f26d673b92: rgb(14, 20, 221);
-  --ui-color-e48e614c2b: rgb(89, 91, 105);
-  --ui-color-88bd9d6e97: rgb(25, 14, 221);
-  --ui-color-a6ba219f9e: rgb(247, 247, 250);
-  --ui-color-3e2cbcab38: rgb(247, 248, 250);
-  --ui-color-740056bff3: rgb(247, 248, 250);
-  --ui-color-a91c157472: rgb(14, 24, 221);
-  --ui-color-16a5b5facb: rgba(23, 14, 221, 0.14);
-  --ui-color-448828db19: rgba(28, 24, 211, 0.07);
-  --ui-color-a553b51f65: rgba(28, 24, 211, 0.035);
-  --ui-color-664fa086fc: rgba(49, 186, 180, 0.11);
-  --ui-color-767bbefb50: rgba(28, 14, 221, 0.22);
-  --ui-color-c099b1c9d1: rgba(247, 248, 250, 0.86);
-  --ui-color-2f4acd9289: rgba(53, 67, 120, 0.96);
-  --ui-color-102d2518af: rgba(14, 14, 221, 0.27);
-  --ui-color-3a26393390: rgba(41, 41, 41, 0.133);
-  --ui-color-9218879d48: rgba(22, 22, 213, 0.19);
-  --ui-color-2c1b480ad5: rgb(86, 88, 108);
-  --ui-color-0b37594207: rgba(14, 19, 221, 0.35);
-  --ui-color-80315a95d3: rgba(247, 247, 250, 0.76);
-  --ui-color-216af4d370: rgb(87, 89, 107);
-  --ui-color-24a871b273: rgba(17, 14, 221, 0.14);
-  --ui-color-00b093212d: rgb(19, 14, 221);
-  --ui-color-3e01376a62: rgb(14, 18, 221);
-  --ui-color-ad7e52602f: rgb(86, 89, 108);
-  --ui-color-eea2ce4dfc: rgb(41, 194, 162);
-  --ui-color-84a8ec51ba: rgb(88, 90, 105);
-  --ui-color-9680c47189: rgb(19, 14, 221);
-  --ui-color-24ea6c2c3d: rgba(14, 17, 221, 0.3);
-  --ui-color-2ff8ddf3b5: rgba(41, 41, 41, 0.0941);
-  --ui-color-f4a476b70a: rgba(249, 249, 249, 0.467);
-  --ui-color-f38e36ddcc: rgba(28, 24, 211, 0.08);
-  --ui-color-a96e58f86e: rgb(87, 89, 107);
-  --ui-color-706c0c4c69: rgb(79, 81, 114);
-  --ui-color-1db69f2773: rgb(88, 90, 106);
-  --ui-color-71dcdefced: rgba(14, 18, 221, 0.17);
-  --ui-color-222254a174: rgba(247, 248, 250, 0.9);
-  --ui-color-531ed0ab4e: rgba(247, 248, 250, 0.5);
-  --ui-color-95cb85efb2: rgba(41, 41, 41, 0.0706);
-  --ui-color-fa1f6a3625: rgb(87, 90, 107);
-  --ui-color-15ddc6bfc2: rgb(53, 37, 198);
-  --ui-color-daf178cd60: rgb(68, 167, 161);
-  --ui-color-ba2f468d11: rgb(175, 141, 60);
-  --ui-color-19e58546db: rgb(33, 35, 48);
-  --ui-color-84b1559cb8: rgb(18, 14, 221);
-  --ui-color-965ce310aa: rgb(87, 90, 106);
-  --ui-color-fc63acf223: rgb(55, 180, 145);
-  --ui-color-bd15999380: rgba(14, 14, 221, 0.25);
-  --ui-color-dc544edc52: rgba(58, 177, 173, 0.18);
-  --ui-color-b120c0edf6: rgba(22, 14, 221, 0.333);
-  --ui-color-a457cfac7c: rgb(82, 79, 114);
-  --ui-color-2d73f4154e: rgb(247, 248, 250);
-  --ui-color-d1039385d2: rgba(21, 14, 221, 0.231);
-  --ui-color-9d7750a6a0: rgba(22, 14, 221, 0.208);
-  --ui-color-887f2ea7d1: rgb(247, 248, 250);
-  --ui-color-74b5e7024f: rgb(80, 79, 114);
-  --ui-color-cfa9fcc0d1: rgba(16, 14, 221, 0.208);
-  --ui-color-20fefdbf17: rgb(247, 248, 250);
-  --ui-color-a99c11075f: rgb(33, 33, 48);
-  --ui-color-db247700d9: rgb(54, 62, 180);
-  --ui-color-b0342a480a: rgba(18, 14, 221, 0.3);
-  --ui-color-1661da2953: rgba(44, 39, 196, 0.1);
-  --ui-color-f48aa2f0fc: rgb(89, 90, 105);
-  --ui-color-3839c10dac: rgba(44, 38, 196, 0.667);
-  --ui-color-f26168f0ec: rgba(22, 14, 221, 0.15);
-  --ui-color-6821a3210f: rgba(248, 247, 250, 0.32);
-  --ui-color-c022692c3a: rgba(53, 77, 120, 0.25);
-  --ui-color-e6952d4c0c: rgba(46, 121, 127, 0.22);
-  --ui-color-cc2fcda8f1: rgb(35, 21, 214);
-  --ui-color-fe77b648f2: rgb(88, 89, 106);
-  --ui-color-0dfb8e17e2: rgba(32, 14, 221, 0.55);
-  --ui-color-a9df26714c: rgba(79, 83, 114, 0.17);
-  --ui-color-87e1a0d948: rgb(65, 78, 169);
-  --ui-color-a64e489388: rgb(247, 248, 250);
-  --ui-color-c5ba6b6137: rgba(40, 28, 206, 0.19);
-  --ui-color-ec27ee484e: rgba(24, 145, 153, 0.1);
-  --ui-color-80751746fd: rgb(14, 40, 221);
-  --ui-color-1286ec3ef0: rgb(68, 88, 166);
-  --ui-color-16f60ad90e: rgba(79, 83, 114, 0.18);
-  --ui-color-e85e3e09e0: rgba(41, 41, 41, 0.56);
-  --ui-color-1432e135b4: rgba(49, 38, 197, 0.075);
-  --ui-color-9621486d8c: rgba(24, 145, 153, 0.055);
-  --ui-color-ac1145550c: rgba(41, 41, 41, 0.88);
-  --ui-color-0a065515e1: rgba(75, 72, 163, 0.035);
-  --ui-color-e2b4033e5b: rgba(79, 84, 114, 0.1);
-  --ui-color-09fa70dc1e: rgba(41, 41, 41, 0.78);
-  --ui-color-85f43c1c72: rgba(41, 41, 41, 0.46);
-  --ui-color-e0d5a73015: rgba(53, 60, 120, 0.08);
-  --ui-color-4cc9dbd481: rgb(84, 89, 110);
-  --ui-color-0bec3b84a5: rgb(87, 91, 107);
-  --ui-color-a8965228dc: rgb(247, 248, 250);
-  --ui-color-f4f02922ec: rgb(87, 91, 107);
-  --ui-color-6443e47a91: rgba(79, 83, 114, 0.14);
-  --ui-color-2a146ef77a: rgb(247, 248, 250);
-  --ui-color-0c22ef1ffe: rgb(247, 248, 250);
-  --ui-color-400619ff02: rgba(41, 41, 41, 0.549);
-  --ui-color-50b22be1c8: rgb(247, 248, 250);
-  --ui-color-5098ef653c: rgba(255, 255, 255, 0.94);
-  --ui-color-c657794965: #ded9e8;
-  --ui-color-0da8eb434f: rgba(45, 35, 70, 0.045);
-  --ui-color-24f7b0cdbf: #918b9d;
-  --ui-color-58c76983e5: #aa95e8;
-  --ui-color-8a31d0dcd7: rgb(95, 90, 104);
-  --ui-color-8778d86b61: rgb(192, 42, 63);
-  --ui-color-144783712a: rgba(192, 42, 63, 0.1);
-  --ui-color-96c42672e2: rgba(192, 42, 63, 0.16);
-  --ui-color-03492d981c: #81798d;
-  --ui-color-e3419ee0b5: #c83352;
-  --ui-color-df934e66ce: #ffedf0;
-  --ui-color-7a2267963b: #f4d2d9;
-  --ui-color-092bc2f00c: #171421;
-  --ui-color-92cc660924: #e9e5f0;
-  --ui-color-787444d99a: #8b72d6;
-  --ui-color-f4111bd9fb: #716a7d;
-  --ui-color-271e667bf2: rgb(248, 248, 250);
-  --ui-color-4779e5df57: rgba(248, 247, 250, 0.1);
-  --ui-color-98b9c01d66: rgb(94, 91, 103);
-  --ui-color-ec7209e162: #858091;
-  --ui-color-8bcc91f744: rgba(14, 20, 221, 0.8);
-  --ui-color-da951ac313: rgba(35, 14, 221, 0.34);
-  --ui-color-d04678e84f: rgba(41, 41, 41, 0.16);
-  --ui-color-573c7494a1: rgba(49, 57, 185, 0.1);
-  --ui-color-9bfa24504e: rgba(25, 50, 149, 0.28);
-  --ui-color-919e39b66a: rgba(26, 14, 221, 0.18);
-  --ui-color-4f66a5c7e2: rgba(249, 249, 249, 0.4);
-  --ui-color-325b8581b5: rgba(249, 249, 249, 0.28);
-  --ui-color-c17ff4a4ac: rgba(18, 14, 221, 0.55);
-  --ui-color-163cbd8104: rgba(44, 39, 196, 0.18);
-  --ui-color-578990061d: rgba(41, 41, 41, 0.38);
-  --ui-color-f1ca289efa: rgba(77, 14, 221, 0.045);
-  --ui-color-26fb22bc97: rgb(77, 14, 221);
-  --ui-color-2caded3ee3: rgb(69, 14, 221);
-  --ui-color-7cc3edb16c: rgb(37, 33, 48);
-  --ui-color-d98a15bd98: rgb(48, 172, 186);
-  --ui-color-4318147547: rgb(95, 92, 102);
-  --ui-color-3668715ed6: #5f50a8;
-  --ui-color-d175ec58d6: #2f3147;
-  --ui-color-81265ad55c: #328d9a;
-  --ui-color-0041f59d03: rgba(65, 22, 213, 0.72);
-  --ui-color-bcf961103f: rgba(248, 247, 250, 0.96);
-  --ui-color-824dae00bd: rgb(90, 79, 114);
-  --ui-color-be0e9fe9bf: rgba(65, 22, 213, 0.42);
-  --ui-color-49ff4e2096: rgba(65, 22, 213, 0.1);
-  --ui-color-498d990ea2: rgb(66, 14, 221);
-  --ui-color-3723b4793d: rgba(248, 247, 250, 0.98);
-  --ui-color-9de2ed9c50: rgb(39, 33, 48);
-  --ui-color-909b346e50: rgba(65, 22, 213, 0.12);
-  --ui-color-52c02f35d1: rgb(71, 14, 221);
-  --ui-color-965c2ea47f: rgb(94, 68, 166);
-  --ui-color-f7c9bd9530: rgb(94, 88, 106);
-  --ui-color-2753c8968c: rgb(38, 33, 48);
-  --ui-color-2b4fb0d064: rgb(39, 33, 48);
-  --ui-color-bcfd403eff: rgba(221, 14, 14, 0.18);
-  --ui-color-abca15ee96: rgb(94, 90, 104);
-  --ui-color-c047e5843d: rgb(94, 85, 109);
-  --ui-color-194613bf9e: rgb(94, 90, 104);
-  --ui-color-5edd2e45ff: rgb(221, 14, 14);
-  --ui-color-5a5b9b642c: rgba(65, 22, 213, 0.75);
-  --ui-color-02b8ab9fe7: rgba(248, 247, 250, 0.9);
-  --ui-color-6561fb7edf: rgb(63, 14, 221);
-  --ui-color-d139f111ea: rgba(52, 45, 70, 0.14);
-  --ui-color-1c9654aab0: rgba(52, 45, 70, 0.04);
-  --ui-color-a9402e23cf: #625a73;
-  --ui-color-d1a8eed704: rgba(123, 103, 176, 0.4);
-  --ui-color-79e6fc6b84: rgba(123, 103, 176, 0.1);
-  --ui-color-3c04007e40: #51416f;
-  --ui-color-d81378d399: rgba(52, 45, 70, 0.13);
-  --ui-color-30cb8c28d1: rgba(255, 255, 255, 0.99);
-  --ui-color-e8acf30c36: rgba(40, 35, 54, 0.18);
-  --ui-color-9041ef7c5d: rgba(123, 103, 176, 0.09);
-  --ui-color-0766d18368: #322747;
-  --ui-color-50432ede09: #675a82;
-  --ui-color-bd7b780aff: #777181;
-  --ui-color-6fa375581d: rgba(52, 45, 70, 0.12);
-  --ui-color-590f5328b6: rgba(52, 45, 70, 0.045);
-  --ui-color-768c9213e6: #716a7c;
-  --ui-color-f84e72656e: rgba(52, 45, 70, 0.08);
-  --ui-color-01a841d939: #514a5e;
-  --ui-color-7ffce7eafe: rgba(250, 249, 252, 0.94);
-  --ui-color-c7275c1819: rgba(14, 154, 221, 0.035);
-  --ui-color-36a3e8005f: rgba(16, 63, 158, 0.68);
-  --ui-color-ab9267bc9a: rgba(44, 119, 190, 0.24);
-  --ui-color-dfdd26bdf8: rgba(28, 69, 145, 0.88);
-  --ui-color-77efbed66a: rgba(249, 249, 249, 0.52);
-  --ui-color-7408cbcebd: rgba(41, 41, 41, 0.07);
-  --ui-color-4548d312ca: rgba(44, 119, 190, 0.16);
-  --ui-color-84240675b8: rgba(32, 75, 141, 0.72);
-  --ui-color-14ba587ae3: rgb(79, 94, 114);
-  --ui-color-15f7b6d301: rgba(59, 120, 176, 0.34);
-  --ui-color-4255a1d787: rgba(35, 83, 139, 0.78);
-  --ui-color-14493b7567: rgb(14, 109, 221);
-  --ui-color-e13b5abd81: rgba(14, 154, 221, 0.72);
-  --ui-color-0955bad2a3: rgba(38, 87, 136, 0.9);
-  --ui-color-277d30b4f5: rgba(48, 110, 164, 0.12);
-  --ui-color-c63d9d2a87: rgba(20, 67, 153, 0.62);
-  --ui-color-8ae4495234: rgba(25, 66, 149, 0.78);
-  --ui-color-4a3b64d113: rgba(21, 142, 213, 0.28);
-  --ui-color-caceb224cf: rgba(30, 72, 144, 0.97);
-  --ui-color-cfa90cede5: rgba(249, 249, 249, 0.62);
-  --ui-color-bdbe0baeec: rgba(41, 41, 41, 0.07);
-  --ui-color-76e75a2d0c: rgba(44, 119, 190, 0.16);
-  --ui-color-ca39a011e7: rgba(30, 81, 143, 0.98);
-  --ui-color-a390fa3091: rgba(32, 76, 142, 0.96);
-  --ui-color-6db88f56e0: rgb(14, 117, 221);
-  --ui-color-1a0320fbc9: rgb(79, 96, 114);
-  --ui-color-be0715a0c3: rgba(59, 120, 176, 0.36);
-  --ui-color-7ecb19daa3: rgba(35, 83, 139, 0.86);
-  --ui-color-fcea9412a8: rgb(14, 120, 221);
-  --ui-color-708888f4c1: rgba(38, 87, 136, 0.96);
-  --ui-color-41a7d5e0cb: rgba(59, 120, 176, 0.24);
-  --ui-color-9fc7d209d2: rgba(17, 73, 157, 0.56);
-  --ui-color-5ed76554fc: rgb(44, 120, 191);
-  --ui-color-be0ff7a5fb: rgba(48, 110, 164, 0.15);
-  --ui-color-cde124d523: rgb(27, 70, 146);
-  --ui-color-08cefe4ba6: rgba(44, 119, 190, 0.12);
-  --ui-color-68c704eb7b: rgb(79, 96, 114);
-  --ui-color-1d817622eb: rgba(30, 72, 144, 0.96);
-  --ui-color-afd28595aa: rgba(41, 41, 41, 0.11);
-  --ui-color-f415e0033d: rgb(249, 249, 249);
-  --ui-color-09e1e8d24d: rgba(41, 41, 41, 0.2);
-  --ui-color-1a99aa4d44: rgb(249, 249, 249);
-  --ui-color-41d185bdf1: rgba(249, 249, 249, 0.22);
-  --ui-color-0634c16ca5: rgba(41, 41, 41, 0.13);
-  --ui-color-53fc295c4e: rgba(41, 41, 41, 0.045);
-  --ui-color-b58688c0ba: rgba(41, 41, 41, 0.28);
-  --ui-color-661e9ea7f5: rgba(41, 41, 41, 0.1);
-  --ui-color-9e3854f184: rgba(41, 41, 41, 0.09);
-  --ui-color-df018f564c: rgb(20, 81, 215);
-  --ui-color-f3053a299c: rgba(20, 81, 215, 0.42);
-  --ui-color-e5c044a445: rgb(28, 75, 207);
-  --ui-color-24ed00cf2a: rgba(20, 81, 215, 0.38);
-  --ui-color-88bc87f4f8: rgba(20, 81, 215, 0);
-  --ui-color-895780ff49: rgba(41, 41, 41, 0.12);
-  --ui-color-e65a3569e0: rgba(41, 41, 41, 0.14);
-  --ui-color-bf5dc7f6d4: rgba(248, 248, 249, 0.98);
-  --ui-color-c73f3cbe7a: rgba(24,24,27,.14);
-  --ui-color-47570700d4: rgba(24,24,27,.08);
-  --ui-color-bec10d55e0: rgba(24,24,27,.035);
-  --ui-color-b9ccfdb86a: rgb(91, 91, 102);
-  --ui-color-d9af94ed5e: rgb(92, 92, 102);
-  --ui-color-525f58dab8: rgba(41, 41, 41, 0.11);
-  --ui-color-4a6c6c2161: rgb(37, 37, 45);
-  --ui-color-b2c8bc8372: rgba(79, 92, 114, 0.16);
-  --ui-color-c7a43a7076: rgba(248, 248, 249, 0.72);
-  --ui-color-5129e2c767: rgb(33, 33, 48);
-  --ui-color-cb9d1d5578: rgb(85, 93, 109);
-  --ui-color-2bc9b2f9d8: rgba(41, 41, 41, 0.1);
-  --ui-color-603adba025: rgba(85, 79, 114, 0.1);
-  --ui-color-da0b7baac0: rgba(45, 128, 145, 0.07);
-  --ui-color-71de59b60d: rgba(247, 248, 250, 0.94);
-  --ui-color-eb101d4b56: rgba(37, 179, 198, 0.32);
-  --ui-color-fd64c076f9: rgba(247, 248, 250, 0.78);
-  --ui-color-5859e32f23: rgb(38, 37, 45);
-  --ui-color-7409a8b2ad: rgb(92, 89, 105);
-  --ui-color-e38c9ef6d7: rgb(37, 35, 47);
-  --ui-color-f5c03e593a: rgb(39, 36, 45);
-  --ui-color-e1a685245b: rgb(94, 66, 169);
-  --ui-color-36b4868ce8: rgb(39, 36, 45);
-  --ui-color-6f4c64dfd4: rgba(37, 179, 198, 0.3);
-  --ui-color-93d420e2cb: rgba(41, 41, 41, 0.065);
-  --ui-color-ca012478e1: rgba(41, 41, 41, 0.13);
-  --ui-color-0f416d9cbc: rgba(248, 248, 249, 0.94);
-  --ui-color-e7d1bbbea9: rgba(41, 41, 41, 0.035);
-  --ui-color-ee5a75f2d9: rgb(38, 33, 48);
-  --ui-color-c57f1c4fbf: rgb(93, 91, 103);
-  --ui-color-42ad619e5b: rgba(41, 41, 41, 0.055);
-  --ui-color-ff484be7ff: rgba(41, 41, 41, 0.14);
-  --ui-color-22bb5474cd: rgb(59, 14, 221);
-  --ui-color-d611d0b6d7: rgb(36, 179, 198);
-  --ui-color-3d148c48e3: rgb(248, 247, 250);
-  --ui-color-d96651d9ff: rgba(25, 24, 35, 0.12);
-  --ui-color-7096038785: #f7f7f9;
-  --ui-color-ae108ee7c1: rgba(243, 243, 247, 0.96);
-  --ui-color-7b438c9050: rgba(247, 247, 249, 0.86);
-  --ui-color-e57f6521d7: #25232d;
-  --ui-color-78f2335da7: rgba(255,255,255,0.8);
-  --ui-color-86c9493336: #393642;
-  --ui-color-0850a7700d: rgba(255,255,255,0.96);
-  --ui-color-f95b2435f0: rgba(25,24,35,0.14);
-  --ui-color-5c5edf5978: rgba(249, 249, 249, 0.58);
-  --ui-color-79f5d33f21: rgba(249, 249, 249, 0.56);
-  --ui-color-4708464cef: rgb(38, 37, 45);
-  --ui-color-ca2d2fa731: rgba(41, 41, 41, 0.055);
-  --ui-color-628ed26e40: rgb(37, 179, 198);
-  --ui-color-b36273ea47: rgba(41, 41, 41, 0.035);
-  --ui-color-bf0f3b4b34: rgba(37, 179, 198, 0.25);
-  --ui-color-5ba1166072: rgba(37, 179, 198, 0.18);
-  --ui-color-6c6aa1ad5a: rgba(60, 14, 221, 0.18);
-  --ui-color-6f1c826088: rgb(89, 63, 171);
-  --ui-color-0086f382cc: rgb(37, 34, 48);
-  --ui-color-06f8cf89ac: rgb(92, 91, 103);
-  --ui-color-e0a119c8ba: rgb(52, 182, 117);
-  --ui-color-5f0cf69fd3: rgba(52, 182, 117, 0.35);
-  --ui-color-4a63ba7e1a: rgb(92, 90, 104);
-  --ui-color-728478ba5a: rgba(37, 179, 198, 0.35);
-  --ui-color-e6c6f1059d: rgba(255,255,255,.72);
-  --ui-color-481798bf05: #292733;
-  --ui-color-bfba14c636: #45424f;
-  --ui-color-5cbeb0780a: #666371;
-  --ui-color-603d53d5f4: rgba(25,24,35,.10);
-  --ui-color-7bd7dc9b3c: rgba(25,24,35,.035);
-  --ui-color-a894190f24: rgba(37, 179, 198, 0.09);
-  --ui-color-2d1adb71e0: rgba(37, 179, 198, 0.22);
-  --ui-color-270b30dac3: rgba(248, 248, 249, 0.91);
-  --ui-color-ca0b96d4c2: rgba(249, 249, 249, 0.28);
-  --ui-color-d6fe16b46e: rgba(41, 41, 41, 0.075);
-  --ui-color-40fa6473ea: rgba(41, 41, 41, 0.025);
-  --ui-color-a6f87266b2: rgba(249, 249, 249, 0.12);
-  --ui-color-00b7a0a5c4: rgb(93, 91, 103);
-  --ui-color-847b7b5919: rgb(36, 33, 48);
-  --ui-color-dd5a923e1d: rgba(52, 182, 117, 0.22);
-  --ui-color-b48868825b: rgba(52, 182, 117, 0.09);
-  --ui-color-21008c94e7: rgb(55, 180, 116);
-  --ui-color-24433dbf28: rgba(255,255,255,.94);
-  --ui-color-26810f8349: rgba(25,24,35,.14);
-  --ui-color-4b7be32eb9: rgba(30,35,50,.10);
-  --ui-color-9f36b219c0: rgba(255,255,255,.8);
-  --ui-color-85506f5897: rgba(25,24,35,.055);
-  --ui-color-8edab451b2: rgba(25,24,35,.02);
-  --ui-color-6e12d3c1dd: #393744;
-  --ui-color-681bef6c0b: rgb(36, 36, 46);
-  --ui-color-bb61e6704a: rgba(31, 163, 203, 0.16);
-  --ui-color-3cd6a1b5ee: rgb(35, 35, 46);
-  --ui-color-bed79b8fa9: #20232b;
-  --ui-color-c4a96b1f53: rgba(20, 30, 48, .07);
-  --ui-color-4765a01e8c: #343b48;
-  --ui-color-8778488745: rgba(20, 30, 48, .08);
-  --ui-color-a9ce64acda: #626b7b;
-  --ui-color-2b9e94e202: rgba(14, 154, 221, 0.38);
-  --ui-color-a9647d062d: rgba(14, 154, 221, 0.13);
-  --ui-color-bcd3ffb506: rgba(20,30,48,.035);
-  --ui-color-e9cd8c08da: rgba(20,30,48,.12);
-  --ui-color-f45bef7ce1: rgba(20,30,48,.06);
-  --ui-color-ebe42da40d: rgba(20,30,48,.16);
-  --ui-color-24b4c35d4f: rgba(20,30,48,.065);
-  --ui-color-56103238a8: rgba(20,30,48,.10);
-  --ui-color-2cd400a3ff: #168fbd;
-  --ui-color-2fe3285453: rgba(22,143,189,.11);
-  --ui-color-4eb70e250b: #FFFFFF;
-  --ui-color-1782936bf7: rgba(14, 111, 221, 0.38);
-  --ui-color-414b3197b4: rgba(249, 249, 249, 0.16);
-  --ui-color-2a464d4d9e: rgba(14, 111, 221, 0.045);
-  --ui-color-ca011249b5: rgba(14, 111, 221, 0.58);
-  --ui-color-68e6d026ca: rgba(249, 249, 249, 0.17);
-  --ui-color-c1a65fa5bc: rgba(14, 111, 221, 0.09);
-  --ui-color-d01f93f457: #93c5fd;
-  --ui-color-872602fcd7: #a5f3fc;
-  --ui-color-bed57a806d: #172033;
-  --ui-color-fa191a535b: rgba(147, 197, 253, .20);
-  --ui-color-d5b06a13ce: rgba(249, 249, 249, 0.2);
-  --ui-color-cfc9596a2e: rgba(0, 0, 0, .12);
-  --ui-color-53e46f2d83: #1F1F1F;
-  --ui-color-374773b344: rgba(31, 31, 31, .13);
-  --ui-color-e6256ec5b9: #5F6368;
-  --ui-color-3054ede296: #E9EEF6;
-  --ui-color-6c0d45f2c5: rgba(0, 0, 0, .10);
-  --ui-color-ae7cebd483: #F0F4F9;
-  --ui-color-914c777fd2: rgb(41, 41, 41);
-  --ui-color-1841491c56: rgb(89, 94, 105);
-  --ui-color-205ef21302: rgb(89, 94, 105);
-  --ui-color-bb301196fd: rgb(35, 39, 46);
-  --ui-color-dc1f4631af: #858B96;
-  --ui-color-0b33a110ff: #9298A3;
-  --ui-color-7c94452dc5: #555D69;
-  --ui-color-c29f7876c1: rgba(14, 113, 221, 0.58);
-  --ui-color-fd9323d03b: rgb(41, 41, 41);
-  --ui-color-3c76bcf7a9: rgb(248, 249, 249);
-  --ui-color-0f1c00d7e3: rgba(41, 41, 41, 0.08);
-  --ui-color-761d91cc0b: #283142;
-  --ui-color-a7a3d68d00: rgba(35,55,85,.10);
-  --ui-color-c31c0bf806: rgba(20, 30, 48, .055);
-  --ui-color-57b962ee7c: rgba(41, 41, 41, 0.14);
-  --ui-color-f6041d2863: rgb(248, 249, 249);
-  --ui-color-d28dc1ac1d: rgba(249, 249, 249, 0.45);
-  --ui-color-d5e969967b: rgba(14, 154, 221, 0.8);
-  --ui-color-c0217ef6d2: #3A3835;
-  --ui-color-ebffb21079: rgb(249, 249, 249);
-  --ui-color-000dc4704a: rgba(0, 0, 0, 0.05);
-  --ui-color-6b1019b209: #242424;
-}
-
-
-* {
-  box-sizing: border-box;
-}
-html,
-body,
-#root {
-  height: 100%;
-  min-height: 100%;
-  margin: 0;
-}
-body {
-  min-width: 320px;
-  background: radial-gradient(circle at 70% 0, var(--ui-color-929958b29e) 0, var(--ui-color-e5042cd375) 42%);
-}
-button,
-input,
-textarea {
-  font: inherit;
-}
-button {
-  cursor: pointer;
-}
-
-.app-shell {
-  height: 100dvh;
-  min-height: 520px;
-  display: grid;
-  grid-template-columns: 270px minmax(0, 1fr);
-  overflow: hidden;
-  background: transparent;
-}
-
-.sidebar {
-  height: 100%;
-  min-height: 0;
-  min-width: 0;
-  padding: 22px 16px 14px;
-  border-right: 1px solid var(--ui-color-8d851f19a5);
-  background: var(--ui-color-2ea340b23d);
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-}
-
-.brand {
-  display: flex;
-  gap: 12px;
-  align-items: center;
-  margin-bottom: 22px;
-  flex: 0 0 auto;
-}
-.brand-mark {
-  width: 42px;
-  height: 42px;
-  border-radius: 12px;
-  display: grid;
-  place-items: center;
-  flex: 0 0 auto;
-  background: var(--ui-color-d99fb6a0ec);
-  color: var(--ui-color-1f67123d2f);
-  font-size: 22px;
-}
-.brand-copy {
-  min-width: 0;
-}
-.brand-copy strong {
-  display: block;
-  color: var(--ui-color-5835693a2e);
-  font-size: 15px;
-}
-.brand-copy span {
-  display: block;
-  margin-top: 4px;
-  color: var(--ui-color-16acd64abb);
-  font-size: 10px;
-}
-
-
-
-
-
-
-
-.topic-count {
-  display: grid;
-  place-items: center;
-  min-width: 23px;
-  height: 20px;
-  padding: 0 5px;
-  border: 1px solid var(--ui-color-3eb224453e);
-  border-radius: 6px;
-  color: var(--ui-color-becd3d7efa);
-  letter-spacing: 0;
-  font-size: 10px;
-}
-
-.topic-search {
-  display: block;
-  width: 100%;
-  height: 37px;
-  min-height: 37px;
-  flex: 0 0 37px;
-  margin: 0 0 9px;
-  border: 1px solid var(--ui-color-389affed06);
-  border-radius: 9px;
-  padding: 0 11px;
-  color: var(--ui-color-5835693a2e);
-  background: var(--ui-color-2345214417);
-  font-size: 11px;
-  outline: none;
-}
-.topic-search::placeholder {
-  color: var(--ui-color-16acd64abb);
-}
-.topic-search:focus {
-  border-color: var(--ui-color-1f67123d2f);
-  box-shadow: 0 0 0 2px var(--ui-color-bc2510900d);
-}
-
-.topics-scroll {
-  display: block;
-  flex: 1 1 auto;
-  min-height: 0;
-  overflow-y: auto;
-  overflow-x: hidden;
-  padding: 0 4px 12px 0;
-  overscroll-behavior: contain;
-  scrollbar-width: thin;
-  scrollbar-color: var(--ui-color-c2047bb66b) transparent;
-}
-.topics-scroll::-webkit-scrollbar {
-  width: 6px;
-}
-.topics-scroll::-webkit-scrollbar-thumb {
-  background: var(--ui-color-c2047bb66b);
-  border-radius: 10px;
-}
-
-.stack-group {
-  display: block;
-  margin: 0 0 7px;
-  border: 1px solid var(--ui-color-0e70d494c9);
-  border-radius: 10px;
-  background: var(--ui-color-27cce96bdf);
-  overflow: hidden;
-  flex: 0 0 auto;
-}
-.stack-heading {
-  background: var(--ui-color-b4169a0221);
-  border-bottom: 1px solid transparent;
-}
-.stack-heading.expanded {
-  border-bottom-color: var(--ui-color-3306964fb3);
-}
-.stack-toggle {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  width: 100%;
-  min-height: 39px;
-  padding: 8px 9px;
-  border: 0;
-  background: transparent;
-  color: var(--ui-color-298dd2d2e1);
-  text-align: left;
-}
-.stack-toggle:hover,
-.stack-heading.expanded .stack-toggle {
-  background: var(--ui-color-e1a8e319b3);
-  color: var(--ui-color-1f67123d2f);
-}
-.stack-icon {
-  display: grid;
-  place-items: center;
-  width: 21px;
-  height: 21px;
-  flex: 0 0 21px;
-  border-radius: 6px;
-  background: var(--ui-color-afbc2cdf60);
-  color: var(--ui-color-da2737f39b);
-  font-size: 13px;
-  font-weight: 700;
-}
-.stack-name {
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.2px;
-  flex: 1;
-  min-width: 0;
-}
-.stack-chevron {
-  color: var(--ui-color-54c79e0bc8);
-  font-size: 15px;
-  line-height: 1;
-  flex: 0 0 auto;
-}
-.stack-children {
-  padding: 3px 5px 7px;
-  background: var(--ui-color-8886e713b1);
-}
-.library-category {
-  margin-top: 3px;
-}
-.category-toggle {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  width: 100%;
-  min-height: 30px;
-  padding: 6px 6px 6px 8px;
-  border: 0;
-  border-radius: 6px;
-  background: transparent;
-  color: var(--ui-color-5711538d13);
-  text-align: left;
-  font-size: 10px;
-  line-height: 1.35;
-  font-weight: 700;
-}
-.category-toggle:hover {
-  background: var(--ui-color-9db3c38a74);
-  color: var(--ui-color-a4c9244e00);
-}
-.category-chevron {
-  width: 10px;
-  flex: 0 0 10px;
-  color: var(--ui-color-1f67123d2f);
-  font-size: 12px;
-}
-.category-toggle > span:nth-child(2) {
-  flex: 1;
-  min-width: 0;
-}
-.category-count {
-  display: grid;
-  place-items: center;
-  min-width: 18px;
-  height: 17px;
-  padding: 0 4px;
-  border: 1px solid var(--ui-color-e3d49a1c35);
-  border-radius: 5px;
-  color: var(--ui-color-8e4bc2ab07);
-  font-size: 9px;
-  font-weight: 500;
-}
-.resource-list {
-  padding: 1px 0 4px 10px;
-  border-left: 1px solid var(--ui-color-3adc773869);
-  margin-left: 12px;
-}
-.topic-button {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  width: 100%;
-  min-height: 30px;
-  padding: 6px;
-  border: 1px solid transparent;
-  border-radius: 8px;
-  background: transparent;
-  color: var(--ui-color-becd3d7efa);
-  text-align: left;
-  font-size: 10px;
-  line-height: 1.4;
-  white-space: normal;
-  overflow-wrap: anywhere;
-}
-.topic-button:hover,
-.topic-button.active {
-  background: var(--ui-color-0d8bd26204);
-  border-color: var(--ui-color-3eb224453e);
-  color: var(--ui-color-1f67123d2f);
-}
-.topic-dot {
-  width: 5px;
-  height: 5px;
-  flex: 0 0 5px;
-  border-radius: 50%;
-  background: var(--ui-color-0c9e0d9f9a);
-}
-.topic-button.active .topic-dot,
-.topic-button:hover .topic-dot {
-  background: var(--ui-color-1f67123d2f);
-}
-.resource-name {
-  flex: 1;
-  min-width: 0;
-  overflow-wrap: anywhere;
-}
-.topic-arrow {
-  margin-left: auto;
-  color: var(--ui-color-44e135d473);
-  flex: 0 0 auto;
-}
-.no-topics {
-  padding: 10px;
-  color: var(--ui-color-815a9ad009);
-  font-size: 11px;
-}
-
-.chat-main {
-  height: 100%;
-  min-width: 0;
-  min-height: 0;
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-}
-.topbar {
-  height: 70px;
-  min-height: 70px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 15px;
-  padding: 10px 28px;
-  border-bottom: 1px solid var(--ui-color-51d2cc52fc);
-  background: var(--ui-color-bd91ccb2dc);
-}
-.connection-status {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  min-width: 0;
-}
-.status-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--ui-color-45f81f838f);
-  box-shadow: 0 0 10px var(--ui-color-383883a017);
-  flex: 0 0 auto;
-}
-.connection-status strong {
-  display: block;
-  color: var(--ui-color-5835693a2e);
-  font-size: 12px;
-}
-.connection-status small {
-  display: block;
-  color: var(--ui-color-16acd64abb);
-  font-size: 10px;
-  margin-top: 4px;
-}
-
-
-
-.chat-scroll {
-  flex: 1 1 auto;
-  min-height: 0;
-  overflow-y: auto;
-  overflow-x: hidden;
-  scrollbar-width: thin;
-  scrollbar-color: var(--ui-color-c2047bb66b) transparent;
-  overscroll-behavior: contain;
-}
-.chat-scroll::-webkit-scrollbar {
-  width: 7px;
-}
-.chat-scroll::-webkit-scrollbar-thumb {
-  background: var(--ui-color-c2047bb66b);
-  border-radius: 10px;
-}
-.welcome-panel,
-.messages,
-.composer {
-  width: min(1120px, calc(100% - 36px));
-  margin-left: auto;
-  margin-right: auto;
-}
-.welcome-panel {
-  padding: 30px 0 20px;
-}
-
-
-.welcome-panel h1 {
-  font-size: clamp(34px, 4vw, 55px);
-  line-height: 1.06;
-  letter-spacing: -2px;
-  margin: 15px 0;
-  color: var(--ui-color-5835693a2e);
-}
-.welcome-panel h1 em {
-  font-style: normal;
-  color: var(--ui-color-1f67123d2f);
-}
-.welcome-panel p {
-  max-width: 650px;
-  color: var(--ui-color-815a9ad009);
-  font-size: 14px;
-  line-height: 1.8;
-  margin: 0;
-}
-
-
-
-
-
-
-.messages {
-  display: grid;
-  gap: 20px;
-  padding: 4px 0 28px;
-}
-.message-row {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  min-width: 0;
-}
-.message-row.user {
-  flex-direction: row-reverse;
-}
-
-
-
-.message-content {
-  min-width: 0;
-  max-width: min(1000px, calc(100% - 42px));
-  flex: 1;
-}
-
-
-
-.message-bubble {
-  overflow-wrap: anywhere;
-  padding: 17px 19px;
-  border: 1px solid var(--ui-color-ad2fcd9203);
-  border-radius: 0 12px 12px 12px;
-  color: var(--ui-color-e86479fe88);
-  background: var(--ui-color-3fc2adb188);
-  font-size: 15px;
-  line-height: 1.8;
-  min-width: 0;
-}
-.message-row.user .message-bubble {
-  background: var(--ui-color-120ac42110);
-  border-color: var(--ui-color-1f137dbd40);
-  border-radius: 12px 0 12px 12px;
-  white-space: pre-wrap;
-}
-.formatted-answer {
-  display: block;
-  min-width: 0;
-}
-.answer-section {
-  margin: 0 0 18px;
-}
-.answer-heading {
-  color: var(--ui-color-07bf020ddf);
-  font-size: 1.12em;
-  font-weight: 750;
-  margin: 0 0 10px;
-  line-height: 1.4;
-}
-.answer-paragraph {
-  margin: 0 0 13px;
-  line-height: 1.85;
-}
-.answer-list {
-  margin: 5px 0 16px;
-  padding-left: 25px;
-}
-.answer-list li {
-  padding: 3px 0 3px 4px;
-  line-height: 1.75;
-}
-.answer-list li::marker {
-  color: var(--ui-color-1f67123d2f);
-}
-.inline-code {
-  font:
-    0.9em Consolas,
-    "Courier New",
-    monospace;
-  background: var(--ui-color-3e7731906e);
-  border: 1px solid var(--ui-color-eb6e44f3c9);
-  border-radius: 5px;
-  padding: 2px 5px;
-  color: var(--ui-color-0c7b677f70);
-  overflow-wrap: anywhere;
-}
-.table-scroll {
-  display: block;
-  width: 100%;
-  max-width: 100%;
-  overflow-x: auto;
-  margin: 12px 0 18px;
-  border: 1px solid var(--ui-color-37b04c7ad7);
-  border-radius: 10px;
-  overscroll-behavior-x: contain;
-}
-.answer-table {
-  width: 100%;
-  min-width: 540px;
-  border-collapse: separate;
-  border-spacing: 0;
-  background: var(--ui-color-55b1ae50c6);
-  font-size: 13px;
-  line-height: 1.6;
-}
-.answer-table th {
-  background: var(--ui-color-120ac42110);
-  color: var(--ui-color-2fdc2ab289);
-  font-weight: 750;
-  text-align: left;
-  white-space: normal;
-}
-.answer-table th,
-.answer-table td {
-  padding: 12px 14px;
-  vertical-align: top;
-  border-right: 1px solid var(--ui-color-371b1f1962);
-  border-bottom: 1px solid var(--ui-color-371b1f1962);
-  overflow-wrap: anywhere;
-}
-.answer-table th:last-child,
-.answer-table td:last-child {
-  border-right: 0;
-}
-.answer-table tbody tr:last-child td {
-  border-bottom: 0;
-}
-.answer-table tbody tr:nth-child(even) {
-  background: var(--ui-color-7bfd0c4253);
-}
-.answer-table tbody tr:hover {
-  background: var(--ui-color-120ac42110);
-}
-.code-card {
-  margin: 10px 0 16px;
-  border: 1px solid var(--ui-color-2b2f624bb0);
-  border-radius: 10px;
-  overflow: hidden;
-  background: var(--ui-color-60c8c2a7cb);
-  max-width: 100%;
-}
-.code-card-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 9px 13px;
-  color: var(--ui-color-8ff6eb1e9f);
-  background: var(--ui-color-5d3d714d94);
-  border-bottom: 1px solid var(--ui-color-2b2f624bb0);
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 0.8px;
-}
-.code-card-header button {
-  border: 1px solid var(--ui-color-b480edcfb8);
-  border-radius: 6px;
-  padding: 5px 9px;
-  background: var(--ui-color-deaafac4ad);
-  color: var(--ui-color-52ab678dfd);
-  cursor: pointer;
-  font-size: 12px;
-  text-transform: none;
-  letter-spacing: 0;
-}
-.code-card pre {
-  margin: 0;
-  padding: 15px;
-  overflow-x: auto;
-  color: var(--ui-color-e246bb7020);
-  font:
-    13px/1.7 Consolas,
-    "Courier New",
-    monospace;
-  tab-size: 2;
-  white-space: pre;
-}
-.mermaid-diagram {
-  max-width: 100%;
-  overflow: auto;
-  padding: 14px;
-}
-.mermaid-diagram svg {
-  display: block;
-  max-width: 100%;
-  height: auto;
-  margin: 0 auto;
-}
-.mermaid-status,
-.mermaid-error {
-  padding: 14px;
-  color: var(--ui-color-b81a56f733);
-  font-size: 13px;
-}
-
-
-
-
-@keyframes pulse {
-  0%,
-  80%,
-  100% {
-    opacity: 0.3;
-    transform: translateY(0);
-  }
-  40% {
-    opacity: 1;
-    transform: translateY(-3px);
-  }
-}
-
-.composer {
-  position: relative;
-  flex: 0 0 auto;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 39px;
-  gap: 10px;
-  margin-top: 12px;
-  margin-bottom: 18px;
-  padding: 12px 12px 30px;
-  border: 1px solid var(--ui-color-53957204a6);
-  border-radius: 14px;
-  background: var(--ui-color-1e59be20de);
-  box-shadow: 0 20px 50px var(--ui-color-f10770bf5f);
-}
-.composer textarea {
-  width: 100%;
-  min-height: 35px;
-  max-height: 140px;
-  resize: vertical;
-  border: 0;
-  outline: 0;
-  color: var(--ui-color-00d597e8cc);
-  background: transparent;
-  font-size: 12px;
-  line-height: 1.6;
-}
-.composer textarea::placeholder {
-  color: var(--ui-color-ec87e494f0);
-}
-.send-button {
-  align-self: start;
-  width: 36px;
-  height: 36px;
-  border: 0;
-  border-radius: 10px;
-  background: var(--ui-color-1f67123d2f);
-  color: var(--ui-color-847986321e);
-  font-size: 22px;
-  font-weight: 700;
-}
-.send-button:disabled {
-  opacity: 0.35;
-  cursor: not-allowed;
-}
-
-
-
-
-
-.boot-screen {
-  position: fixed;
-  inset: 0;
-  z-index: 9999;
-  display: grid;
-  place-items: center;
-  padding: 22px;
-  background: radial-gradient(
-    ellipse at 50% 35%,
-    var(--ui-color-8a07f9fb46) 0%,
-    var(--ui-color-904cc4ab33) 48%,
-    var(--ui-color-94d71b5944) 100%
-  );
-  color: var(--ui-color-d82ccd4102);
-  animation: boot-fade-in 0.35s ease-out;
-}
-.boot-window {
-  width: min(760px, 100%);
-  border: 1px solid var(--ui-color-fe7c71a66d);
-  border-radius: 16px;
-  overflow: hidden;
-  background: var(--ui-color-6d5747f531);
-  box-shadow:
-    0 28px 100px var(--ui-color-7bdc44be1f),
-    0 0 55px var(--ui-color-00780c0716);
-}
-.boot-titlebar {
-  height: 42px;
-  display: flex;
-  align-items: center;
-  gap: 13px;
-  padding: 0 15px;
-  background: var(--ui-color-b89a09b1ac);
-  border-bottom: 1px solid var(--ui-color-6b7b321647);
-  color: var(--ui-color-74f7d01f84);
-  font:
-    11px Consolas,
-    monospace;
-}
-.boot-lights {
-  display: flex;
-  gap: 5px;
-}
-.boot-lights i {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--ui-color-100c928939);
-}
-.boot-lights i:nth-child(2) {
-  background: var(--ui-color-8d926cefd7);
-}
-.boot-lights i:nth-child(3) {
-  background: var(--ui-color-606a667a88);
-}
-.boot-version {
-  margin-left: auto;
-  color: var(--ui-color-a3eff025c1);
-}
-.boot-brand {
-  display: flex;
-  align-items: center;
-  gap: 13px;
-  padding: 26px 28px 20px;
-}
-.boot-logo {
-  display: grid;
-  place-items: center;
-  width: 48px;
-  height: 48px;
-  border-radius: 13px;
-  background: var(--ui-color-e71d355bd8);
-  color: var(--ui-color-1f67123d2f);
-  font-size: 25px;
-  box-shadow: inset 0 0 0 1px var(--ui-color-40bb13c92e);
-}
-.boot-brand h1 {
-  margin: 0;
-  color: var(--ui-color-00d597e8cc);
-  font-size: 22px;
-  letter-spacing: -0.5px;
-}
-.boot-brand p {
-  margin: 5px 0 0;
-  color: var(--ui-color-c91915a5f5);
-  font-size: 12px;
-}
-.boot-terminal {
-  margin: 0 20px;
-  padding: 18px 17px;
-  min-height: 210px;
-  border: 1px solid var(--ui-color-3b742c438c);
-  border-radius: 10px;
-  background: var(--ui-color-44ecdacd15);
-  font:
-    12px/1.8 Consolas,
-    "Courier New",
-    monospace;
-}
-.boot-command {
-  margin-bottom: 13px;
-  color: var(--ui-color-d82ccd4102);
-}
-.boot-command span {
-  color: var(--ui-color-1f67123d2f);
-  margin-right: 8px;
-}
-.boot-line {
-  display: grid;
-  grid-template-columns: 36px 55px minmax(0, 1fr);
-  gap: 9px;
-  align-items: start;
-  animation: boot-line-in 0.22s ease-out;
-}
-.boot-time {
-  color: var(--ui-color-27ba32377e);
-}
-.boot-status {
-  color: var(--ui-color-1f67123d2f);
-  font-size: 10px;
-  font-weight: 700;
-}
-.boot-line-text {
-  color: var(--ui-color-8b51a37486);
-  overflow-wrap: anywhere;
-}
-.boot-line.is-ready .boot-status,
-.boot-line.is-ready .boot-line-text {
-  color: var(--ui-color-3260dc64e0);
-}
-.boot-cursor-line {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin-top: 7px;
-  color: var(--ui-color-90bdae8c2c);
-}
-.boot-cursor {
-  width: 6px;
-  height: 13px;
-  background: var(--ui-color-1f67123d2f);
-  animation: boot-blink 0.8s steps(2, start) infinite;
-}
-.boot-progress-meta {
-  display: flex;
-  justify-content: space-between;
-  padding: 18px 22px 8px;
-  color: var(--ui-color-7e5954737a);
-  font:
-    10px Consolas,
-    monospace;
-  letter-spacing: 1px;
-}
-.boot-progress {
-  height: 4px;
-  margin: 0 22px;
-  background: var(--ui-color-48c60e5e2b);
-  border-radius: 99px;
-  overflow: hidden;
-}
-.boot-progress > div {
-  height: 100%;
-  border-radius: 99px;
-  background: linear-gradient(90deg, var(--ui-color-5d357e22ec), var(--ui-color-1f67123d2f));
-  transition: width 0.35s ease;
-  box-shadow: 0 0 15px var(--ui-color-abd053d69f);
-}
-.boot-footer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 18px 22px 20px;
-  color: var(--ui-color-48fd5ea06e);
-  font-size: 10px;
-}
-.boot-footer > span {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-}
-.boot-footer > span i {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--ui-color-1f67123d2f);
-}
-.boot-footer button {
-  border: 1px solid var(--ui-color-2a475ba3de);
-  border-radius: 7px;
-  background: var(--ui-color-c7f8373775);
-  padding: 7px 10px;
-  color: var(--ui-color-d0af700b22);
-  font-size: 11px;
-  cursor: pointer;
-}
-
-@keyframes boot-line-in {
-  from {
-    opacity: 0;
-    transform: translateY(4px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-@keyframes boot-blink {
-  to {
-    visibility: hidden;
-  }
-}
-@keyframes boot-fade-in {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
-}
-
-@media (max-width: 850px) {
-  .app-shell {
-    grid-template-columns: 235px minmax(0, 1fr);
-  }
-  .sidebar {
-    padding: 16px 11px;
-  }
-  .topbar {
-    padding: 10px 16px;
-  }
-  
-  .stack-toggle {
-    min-height: 37px;
-  }
-  .stack-name {
-    font-size: 10px;
-  }
-  .category-toggle,
-  .topic-button {
-    font-size: 9px;
-  }
-}
-
-@media (max-width: 700px) {
-  .welcome-panel,
-  .messages,
-  .composer {
-    width: calc(100% - 24px);
-  }
-  .message-bubble {
-    font-size: 14px;
-    padding: 13px;
-  }
-  .answer-table {
-    font-size: 12px;
-  }
-  .answer-table th,
-  .answer-table td {
-    padding: 9px 10px;
-  }
-  .code-card pre {
-    font-size: 12px;
-  }
-}
-
-@media (max-width: 620px) {
-  .app-shell {
-    grid-template-columns: minmax(0, 1fr);
-  }
-  .sidebar {
-    display: none;
-  }
-  .topbar {
-    height: 60px;
-    min-height: 60px;
-  }
-  
-  .welcome-panel {
-    padding-top: 28px;
-  }
-  .welcome-panel h1 {
-    font-size: 36px;
-    letter-spacing: -1.4px;
-  }
-  
-  .composer {
-    margin-bottom: 10px;
-  }
-  
-}
-
-@media (max-width: 520px) {
-  .boot-screen {
-    padding: 12px;
-  }
-  .boot-brand {
-    padding: 20px 17px 16px;
-  }
-  .boot-terminal {
-    margin: 0 12px;
-    padding: 14px 10px;
-    font-size: 10px;
-    min-height: 220px;
-  }
-  .boot-line {
-    grid-template-columns: 27px 43px minmax(0, 1fr);
-    gap: 6px;
-  }
-  .boot-progress-meta {
-    padding-left: 14px;
-    padding-right: 14px;
-  }
-  .boot-progress {
-    margin: 0 14px;
-  }
-  .boot-footer {
-    padding: 15px 14px;
-    align-items: flex-start;
-  }
-  .boot-brand h1 {
-    font-size: 19px;
-  }
-}
-
-/* Composer spacing fix: compact input bar while keeping long answers readable */
-
-.composer {
-  grid-template-columns: minmax(0, 1fr) 40px;
-
-  gap: 8px;
-
-  padding: 10px 11px 27px;
-
-  margin-top: 8px;
-
-  margin-bottom: 12px;
-
-  min-height: 76px;
-
-  align-content: start;
-}
-
-.composer textarea {
-  display: block;
-
-  height: 34px;
-
-  min-height: 34px;
-
-  max-height: 120px;
-
-  padding: 7px 3px;
-
-  resize: none;
-
-  overflow-y: auto;
-
-  line-height: 1.5;
-}
-
-
-
-.send-button {
-  width: 36px;
-  height: 36px;
-}
-
-@media (max-width: 700px) {
-  .composer {
-    min-height: 72px;
-    padding: 8px 9px 25px;
-    margin-bottom: 8px;
-  }
-
-  .composer textarea {
-    height: 32px;
-    min-height: 32px;
-    padding: 6px 2px;
-  }
-
-  
-}
-
-/* FINAL OVERRIDE: compact composer and column-aligned comparison tables */
-
-.chat-main > .composer {
-  box-sizing: border-box !important;
-
-  flex: 0 0 60px !important;
-
-  height: 60px !important;
-
-  min-height: 60px !important;
-
-  max-height: 60px !important;
-
-  margin: 5px auto 7px !important;
-
-  padding: 4px 9px 21px !important;
-
-  align-content: start !important;
-
-  grid-template-columns: minmax(0, 1fr) 34px !important;
-
-  gap: 7px !important;
-}
-
-.chat-main > .composer textarea {
-  box-sizing: border-box !important;
-
-  display: block !important;
-
-  height: 27px !important;
-
-  min-height: 27px !important;
-
-  max-height: 27px !important;
-
-  padding: 4px 3px !important;
-
-  margin: 0 !important;
-
-  resize: none !important;
-
-  overflow-y: auto !important;
-
-  line-height: 1.4 !important;
-}
-
-.chat-main > .composer .send-button {
-  width: 32px !important;
-
-  height: 31px !important;
-
-  min-height: 31px !important;
-
-  padding: 0 !important;
-
-  line-height: 1 !important;
-}
-
-
-
-.table-scroll {
-  display: block !important;
-
-  width: 100% !important;
-
-  max-width: 100% !important;
-
-  overflow-x: auto !important;
-
-  margin: 12px 0 18px !important;
-}
-
-.answer-table {
-  width: 100% !important;
-
-  min-width: 560px !important;
-
-  table-layout: fixed !important;
-
-  border-collapse: collapse !important;
-}
-
-.answer-table th,
-.answer-table td {
-  width: auto;
-
-  vertical-align: top !important;
-
-  text-align: left !important;
-
-  white-space: normal !important;
-
-  overflow-wrap: anywhere !important;
-
-  word-break: normal !important;
-}
-
-.answer-table th:first-child,
-.answer-table td:first-child {
-  width: 22% !important;
-}
-
-.answer-table th:not(:first-child),
-.answer-table td:not(:first-child) {
-  width: 39% !important;
-}
-
-@media (max-width: 700px) {
-  .chat-main > .composer {
-    flex-basis: 58px !important;
-
-    height: 58px !important;
-
-    min-height: 58px !important;
-
-    max-height: 58px !important;
-
-    margin-bottom: 5px !important;
-  }
-
-  
-}
-
-/* Final layout fixes: compact composer and aligned Markdown comparison tables */
-
-.composer {
-  grid-template-columns: minmax(0, 1fr) 40px;
-
-  min-height: 76px;
-
-  padding: 12px 12px 28px;
-
-  align-items: start;
-}
-
-.composer textarea {
-  display: block;
-
-  height: 36px;
-
-  min-height: 36px;
-
-  max-height: 120px;
-
-  resize: vertical;
-
-  overflow-y: auto;
-}
-
-.table-scroll {
-  width: 100%;
-
-  max-width: 100%;
-
-  overflow-x: auto;
-
-  margin: 12px 0 18px;
-
-  border: 1px solid var(--ui-color-2b2f624bb0);
-
-  border-radius: 10px;
-}
-
-.answer-table {
-  width: 100%;
-
-  min-width: 560px;
-
-  border-collapse: collapse;
-
-  table-layout: fixed;
-
-  background: var(--ui-color-c72ff859a8);
-}
-
-.answer-table th,
-.answer-table td {
-  width: auto;
-
-  padding: 12px 14px;
-
-  text-align: left;
-
-  vertical-align: top;
-
-  overflow-wrap: anywhere;
-
-  border-right: 1px solid var(--ui-color-2b2f624bb0);
-
-  border-bottom: 1px solid var(--ui-color-2b2f624bb0);
-
-  line-height: 1.65;
-}
-
-.answer-table th {
-  color: var(--ui-color-f9b4ac0b80);
-
-  background: var(--ui-color-120ac42110);
-
-  font-weight: 700;
-}
-
-.answer-table tr:last-child td {
-  border-bottom: 0;
-}
-
-.answer-table th:last-child,
-.answer-table td:last-child {
-  border-right: 0;
-}
-
-.inline-code {
-  padding: 2px 5px;
-
-  border-radius: 4px;
-
-  background: var(--ui-color-1ec427e80e);
-
-  color: var(--ui-color-f263faf86b);
-
-  font-family: Consolas, monospace;
-}
-
-/* Targeted fix: learner messages should size to their text, not stretch across the chat. */
-
-.message-row.user .message-content {
-  flex: 0 1 auto;
-
-  width: fit-content;
-
-  max-width: min(78%, 760px);
-
-  min-width: 0;
-}
-
-
-
-.message-row.user .message-bubble {
-  display: inline-block;
-
-  width: fit-content;
-
-  max-width: 100%;
-
-  white-space: pre-wrap;
-
-  overflow-wrap: anywhere;
-}
-
-@media (max-width: 700px) {
-  .message-row.user .message-content {
-    max-width: 84%;
-  }
-}
-
-/* CloudSaathi glass workspace refresh — preserves the original navy/cyan palette */
-
-:root {
-  --glass-panel: rgba(7, 18, 38, 0.7);
-
-  --glass-panel-strong: rgba(5, 14, 30, 0.84);
-
-  --glass-border: var(--ui-color-d0c2126f5e);
-}
-
-html,
-body,
-#root {
-  background: var(--ui-color-20b11b0e61);
-}
-
-body {
-  background:
-    radial-gradient(
-      ellipse at 72% 16%,
-      var(--ui-color-03b58f821f),
-      transparent 42%
-    ),
-    radial-gradient(
-      ellipse at 20% 88%,
-      var(--ui-color-b8d297fd3c),
-      transparent 38%
-    ),
-    linear-gradient(135deg, var(--ui-color-609bf15167) 0%, var(--ui-color-2b15f3b23d) 52%, var(--ui-color-20b11b0e61) 100%);
-}
-
-.app-shell {
-  background: transparent;
-
-  grid-template-columns: 258px minmax(0, 1fr);
-
-  gap: 12px;
-
-  padding: 12px;
-}
-
-.sidebar {
-  border: 1px solid var(--glass-border);
-
-  border-radius: 22px;
-
-  background: var(--ui-color-ec08013f87);
-
-  backdrop-filter: blur(24px);
-
-  -webkit-backdrop-filter: blur(24px);
-
-  box-shadow:
-    0 18px 60px var(--ui-color-99926328f5),
-    inset 0 1px 0 var(--ui-color-05a7ad3542);
-
-  padding: 22px 14px 14px;
-}
-
-.brand {
-  gap: 11px;
-  margin-bottom: 24px;
-  padding: 0 4px;
-}
-
-.brand-mark {
-  display: grid;
-  place-items: center;
-
-  width: 44px;
-  height: 44px;
-  border-radius: 14px;
-
-  background: linear-gradient(
-    145deg,
-    var(--ui-color-e010d24282),
-    var(--ui-color-1825b7e6a9)
-  );
-
-  border: 1px solid var(--ui-color-13f01deccf);
-
-  box-shadow:
-    0 0 24px var(--ui-color-8013a22b61),
-    inset 0 1px 0 var(--ui-color-536e662fd2);
-}
-
-
-
-
-
-.brand-copy strong {
-  letter-spacing: 0.1px;
-  font-size: 15px;
-}
-
-.brand-copy span {
-  color: var(--ui-color-6b1a3f18ae);
-}
-
-
-
-.stack-group {
-  background: var(--ui-color-7dbe0b1af5);
-  border-color: var(--ui-color-928c89d3d5);
-}
-
-.stack-heading {
-  background: var(--ui-color-45eebeb4f2);
-}
-
-.stack-children {
-  background: var(--ui-color-1306393276);
-}
-
-.stack-toggle:hover,
-.stack-heading.expanded .stack-toggle {
-  background: var(--ui-color-a742f8c979);
-}
-
-.topic-search {
-  background: var(--ui-color-2f37fe9740);
-  border-color: var(--ui-color-73268d4449);
-}
-
-.chat-main {
-  border: 1px solid var(--ui-color-1bf405bd2e);
-
-  border-radius: 24px;
-
-  background: linear-gradient(
-    155deg,
-    var(--ui-color-3b7a19b651),
-    var(--ui-color-2bdc9ce22a)
-  );
-
-  backdrop-filter: blur(24px);
-
-  -webkit-backdrop-filter: blur(24px);
-
-  box-shadow:
-    0 20px 70px var(--ui-color-299efcc69f),
-    inset 0 1px 0 var(--ui-color-05a7ad3542);
-}
-
-.topbar {
-  background: var(--ui-color-ad25fa5ae8);
-
-  border-bottom: 1px solid var(--ui-color-cfe493885f);
-
-  padding-left: 24px;
-  padding-right: 24px;
-}
-
-.connection-status .status-dot {
-  box-shadow: 0 0 12px var(--ui-color-6032f29807);
-}
-
-.chat-scroll {
-  background:
-    radial-gradient(
-      ellipse at 52% 8%,
-      var(--ui-color-59a19c78f6),
-      transparent 48%
-    ),
-    transparent;
-}
-
-.welcome-panel {
-  position: relative;
-
-  margin: 22px auto 30px;
-
-  width: min(100%, 900px);
-
-  padding: 26px 28px 30px;
-
-  border: 1px solid var(--ui-color-729bd00d75);
-
-  border-radius: 24px;
-
-  background: linear-gradient(
-    145deg,
-    var(--ui-color-2e577c66ff),
-    var(--ui-color-4573565168)
-  );
-
-  box-shadow:
-    0 18px 60px var(--ui-color-522cb3155b),
-    inset 0 1px 0 var(--ui-color-05a7ad3542);
-
-  backdrop-filter: blur(20px);
-
-  -webkit-backdrop-filter: blur(20px);
-
-  text-align: center;
-}
-
-
-
-
-
-
-
-.welcome-panel h1 {
-  font-size: clamp(26px, 2.8vw, 36px);
-  line-height: 1.15;
-  letter-spacing: -1px;
-  margin: 6px 0 10px;
-}
-
-.welcome-panel h1 em {
-  color: var(--ui-color-1fecc4a489);
-  font-style: normal;
-}
-
-.welcome-panel > p {
-  max-width: 650px;
-  margin: 0 auto 26px;
-  line-height: 1.8;
-  color: var(--ui-color-23dda3e38c);
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-.messages {
-  max-width: 1000px;
-  width: 100%;
-  margin: 0 auto;
-}
-
-.message-bubble {
-  border: 1px solid var(--ui-color-8b07befb73);
-
-  background: var(--ui-color-c6fb9e5023);
-
-  backdrop-filter: blur(16px);
-}
-
-.message-row.user .message-bubble {
-  background: var(--ui-color-9da0c23e4e);
-  border-color: var(--ui-color-de9fc41b12);
-}
-
-
-
-.composer {
-  border: 1px solid var(--ui-color-2e08309865);
-
-  background: var(--ui-color-0f163ece93);
-
-  box-shadow:
-    0 18px 50px var(--ui-color-299efcc69f),
-    inset 0 1px 0 var(--ui-color-33ade86742);
-
-  backdrop-filter: blur(24px);
-  -webkit-backdrop-filter: blur(24px);
-}
-
-.composer textarea {
-  background: transparent;
-}
-
-.send-button {
-  background: linear-gradient(145deg, var(--ui-color-47b0858fe2), var(--ui-color-9880b6c8a3));
-
-  box-shadow: 0 5px 18px var(--ui-color-77835406a5);
-}
-
-.boot-logo {
-  display: grid;
-  place-items: center;
-}
-
-
-
-@media (max-width: 1050px) {
-  .app-shell {
-    grid-template-columns: 235px minmax(0, 1fr);
-    gap: 8px;
-    padding: 8px;
-  }
-
-  
-}
-
-@media (max-width: 720px) {
-  .app-shell {
-    display: flex;
-    padding: 0;
-    gap: 0;
-  }
-
-  .sidebar {
-    width: 100%;
-    height: auto;
-    max-height: 42dvh;
-    border-radius: 0 0 18px 18px;
-    border: 0;
-    border-bottom: 1px solid var(--glass-border);
-  }
-
-  .chat-main {
-    flex: 1;
-    min-height: 0;
-    border-radius: 0;
-    border: 0;
-  }
-
-  .topbar {
-    padding: 12px 16px;
-  }
-
-  .welcome-panel {
-    margin: 14px 12px 22px;
-    width: auto;
-    padding: 22px 16px;
-  }
-
-  .welcome-panel h1 {
-    letter-spacing: -0.8px;
-  }
-
-  
-
-  
-}
-
-@media (prefers-reduced-motion: reduce) {
-  
-}
-
-/* New conversation action */
-
-.new-chat-button {
-  width: 100%;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 11px 12px;
-  margin: 0 0 17px;
-  border: 1px solid var(--ui-color-521651d33a);
-  border-radius: 12px;
-  background: linear-gradient(
-    115deg,
-    var(--ui-color-e666000822),
-    var(--ui-color-29d37335f8)
-  );
-  color: var(--ui-color-f8c437e5dc);
-  font: inherit;
-  font-size: 12px;
-  font-weight: 600;
-  line-height: 1.2;
-  text-align: left;
-  cursor: pointer;
-  transition:
-    border-color 0.18s ease,
-    background 0.18s ease,
-    transform 0.18s ease;
-  box-shadow: inset 0 1px 0 var(--ui-color-05a7ad3542);
-}
-
-.new-chat-button:hover {
-  border-color: var(--ui-color-46782f4e3a);
-  background: linear-gradient(
-    115deg,
-    var(--ui-color-09c84f3bce),
-    var(--ui-color-5815d78186)
-  );
-  transform: translateY(-1px);
-}
-
-.new-chat-button:focus-visible {
-  outline: 2px solid var(--ui-color-1f67123d2f);
-  outline-offset: 3px;
-}
-
-
-
-.new-chat-button kbd {
-  margin-left: auto;
-  padding: 3px 5px;
-  border: 1px solid var(--ui-color-6bae7c35e4);
-  border-radius: 5px;
-  color: var(--ui-color-cd7d1a334e);
-  background: var(--ui-color-31537e79bd);
-  font-size: 9px;
-  font-family: inherit;
-}
-
-@media (max-width: 520px) {
-  .new-chat-button {
-    margin-bottom: 12px;
-    padding: 10px;
-  }
-}
-
-/* CloudSaathi sidebar refinement: calmer surfaces, clearer hierarchy and focus. */
-
-.sidebar {
-  background: linear-gradient(
-    180deg,
-    var(--ui-color-a036c9f74d),
-    var(--ui-color-042eb69d12)
-  );
-
-  border-right-color: var(--ui-color-8faa3ad1cb);
-}
-
-.brand {
-  padding: 2px 2px 14px;
-  border-bottom: 1px solid var(--ui-color-e72a1bb7e6);
-}
-
-.brand-mark {
-  box-shadow:
-    0 0 0 1px var(--ui-color-527cc44d02),
-    0 8px 24px var(--ui-color-8541851eef);
-}
-
-.new-chat-button {
-  border: 1px solid var(--ui-color-1dfa17091e);
-
-  background: linear-gradient(
-    110deg,
-    var(--ui-color-bb94417ffa),
-    var(--ui-color-122b557c15)
-  );
-
-  box-shadow: inset 0 1px 0 var(--ui-color-05a7ad3542);
-
-  transition:
-    border-color 0.18s ease,
-    background 0.18s ease,
-    transform 0.18s ease;
-}
-
-.new-chat-button:hover {
-  border-color: var(--ui-color-46782f4e3a);
-  background: linear-gradient(
-    110deg,
-    var(--ui-color-f0cc2e4828),
-    var(--ui-color-0160ed2177)
-  );
-  transform: translateY(-1px);
-}
-
-
-
-
-
-.topic-count {
-  background: var(--ui-color-27d30768e4);
-  border-color: var(--ui-color-9bff37a35f);
-}
-
-.topic-search {
-  background: var(--ui-color-9ea2cd39da);
-  border-color: var(--ui-color-31d17fcf0d);
-  transition:
-    border-color 0.18s ease,
-    box-shadow 0.18s ease;
-}
-
-.topic-search:focus {
-  border-color: var(--ui-color-1f67123d2f);
-  box-shadow: 0 0 0 3px var(--ui-color-c04db30471);
-}
-
-.stack-group {
-  background: var(--ui-color-21ea03d52a);
-  border-color: var(--ui-color-6b918e47c3);
-  transition:
-    border-color 0.18s ease,
-    background 0.18s ease;
-}
-
-.stack-group:hover {
-  border-color: var(--ui-color-cd380dd280);
-}
-
-.stack-heading {
-  background: var(--ui-color-52d8616103);
-}
-
-.stack-heading.expanded .stack-toggle {
-  background: linear-gradient(
-    90deg,
-    var(--ui-color-79a7f22cbd),
-    var(--ui-color-78aeaaced9)
+import { useEffect, useId, useRef, useState } from "react";
+import { createPortal } from "react-dom";
+import { topics as libraryTopics } from "./data/libraryData.js";
+import helmoraLogo from "./assets/logos/helmora.svg";
+import awsLogo from "./assets/logos/aws.svg";
+import dockerLogo from "./assets/logos/docker.svg";
+import kubernetesLogo from "./assets/logos/kubernetes.svg";
+import terraformLogo from "./assets/logos/terraform.svg";
+import jenkinsLogo from "./assets/logos/jenkins.svg";
+import gitLogo from "./assets/logos/git.svg";
+import githubActionsLogo from "./assets/logos/githubactions.svg";
+import linuxLogo from "./assets/logos/linux.svg";
+import ansibleLogo from "./assets/logos/ansible.svg";
+import prometheusLogo from "./assets/logos/prometheus.svg";
+import snykLogo from "./assets/logos/snyk.svg";
+import gitlabLogo from "./assets/logos/gitlab.svg";
+import grafanaLogo from "./assets/logos/grafana.svg";
+import argocdLogo from "./assets/logos/argocd.svg";
+function HelmoraLogo({ small = false }) {
+  return (
+    <img
+      src={helmoraLogo}
+      className={`helmora-logo ${small ? "small" : ""}`}
+      alt="Helmora"
+      aria-label="Helmora"
+      draggable="false"
+    />
   );
 }
 
-.stack-icon {
-  background: var(--ui-color-6a3a0b8104);
-  box-shadow: inset 0 0 0 1px var(--ui-color-67117765a5);
-}
-
-.stack-children {
-  background: var(--ui-color-661a575614);
-}
-
-.category-toggle {
-  border-radius: 7px;
-  transition:
-    background 0.16s ease,
-    color 0.16s ease;
-}
-
-.resource-list {
-  border-left-color: var(--ui-color-8faa3ad1cb);
-}
-
-.topic-button {
-  transition:
-    background 0.16s ease,
-    border-color 0.16s ease,
-    color 0.16s ease;
-}
-
-.topic-button:hover,
-.topic-button.active {
-  background: var(--ui-color-4ce89b4720);
-  border-color: var(--ui-color-8faa3ad1cb);
-}
-
-.topic-button.active .topic-dot {
-  box-shadow: 0 0 0 3px var(--ui-color-e72a1bb7e6);
-}
-
-/* Keep the welcome panel at the top on reload; animate only the chat pane, not the page. */
-
-.chat-scroll {
-  scroll-behavior: smooth;
-  overflow-anchor: none;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    scroll-behavior: auto !important;
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-  }
-}
-
-/* Compact welcome panel so the first CloudSaathi greeting is visible without scrolling. */
-
-.welcome-panel {
-  margin: 12px auto 14px;
-  padding: 16px 22px 18px;
-  border-radius: 20px;
-}
-
-
-
-
-
-.welcome-panel h1 {
-  font-size: clamp(27px, 2.8vw, 36px);
-  line-height: 1.08;
-  letter-spacing: -1.1px;
-  margin: 6px 0 8px;
-}
-
-.welcome-panel > p {
-  font-size: 13px;
-  line-height: 1.55;
-  margin: 0 auto 14px;
-}
-
-
+const API_URL = (import.meta.env.VITE_API_URL || "").replace(/\/+$/, "");
+
+const DEFAULT_MODEL_ID = "global.amazon.nova-2-lite-v1:0";
+
+const MODEL_OPTIONS = [
+  {
+    id: "apac.amazon.nova-lite-v1:0",
+    name: "Amazon Nova Lite",
+    tag: "FAST",
+  },
+  {
+    id: "global.amazon.nova-2-lite-v1:0",
+    name: "Amazon Nova 2 Lite",
+    tag: "REASONING",
+  },
+  {
+    id: "apac.amazon.nova-pro-v1:0",
+    name: "Amazon Nova Pro",
+    tag: "PRO",
+  },
+  {
+    id: "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+    name: "Claude Haiku 4.5",
+    tag: "CODE & SECURITY",
+  },
+];
+
+const MODEL_STORAGE_KEY = "helmora-selected-model";
+const getSavedModel = () => {
+  try {
+    const saved = localStorage.getItem(MODEL_STORAGE_KEY);
+    return MODEL_OPTIONS.some((model) => model.id === saved) ? saved : DEFAULT_MODEL_ID;
+  } catch {
+    return DEFAULT_MODEL_ID;
+  }
+};
+
+const MAX_ATTACHMENTS = 5;
+const MAX_ATTACHMENT_BYTES = 4 * 1024 * 1024;
+const MAX_ATTACHMENT_TEXT_CHARS = 30000;
+const IMAGE_TYPES_BY_EXTENSION = {
+  png: "image/png",
+  jpg: "image/jpeg",
+  jpeg: "image/jpeg",
+  webp: "image/webp",
+};
+const TEXT_FILE_EXTENSIONS = new Set([
+  "txt",
+  "md",
+  "csv",
+  "json",
+  "yaml",
+  "yml",
+  "log",
+  "tf",
+  "tfvars",
+  "py",
+  "sh",
+  "xml",
+  "conf",
+  "ini",
+  "properties",
+]);
+
+function readFileAsDataUrl(file) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => resolve(reader.result);
+    reader.onerror = () => reject(new Error("Could not read this image."));
+    reader.readAsDataURL(file);
+  });
+}
+
+function formatFileSize(size) {
+  if (size < 1024) return `${size} B`;
+  if (size < 1024 * 1024) return `${(size / 1024).toFixed(0)} KB`;
+  return `${(size / (1024 * 1024)).toFixed(1)} MB`;
+}
+
+function getTimeGreeting(date = new Date()) {
+  const hour = date.getHours();
+
+  if (hour < 12) return "Good morning";
+  if (hour < 17) return "Good afternoon";
+  return "Good evening";
+}
+
+function getInputQuickReply(question) {
+  const value = question.trim();
+
+  if (
+    /^(hi+|hello+|hey+|hii+|good morning|good afternoon|good evening|how are you|haow are u |thanks|thank you|ok+|okay+)[!.\s😊👋]*$/iu.test(
+      value,
+    )
+  ) {
+    if (/^(hi+|hello+|hey+|hii+)/i.test(value))
+      return "Hello!👋 What cloud or DevOps topic can I help you learn?";
+
+    if (/^good morning/i.test(value))
+      return "Good morning! ☀️ What would you like to learn today?";
+
+    if (/^good afternoon/i.test(value))
+      return "Good afternoon! What cloud or DevOps question can I help with?";
 
+    if (/^good evening/i.test(value))
+      return "Good evening! What would you like to explore?";
 
+    if (/^how are you/i.test(value))
+      return "I'm ready to help! What cloud or DevOps question do you have?";
 
-
-
-.new-chat-button {
-  gap: 0;
-}
-
-.new-chat-label {
-  display: block;
-}
-
-.new-chat-button kbd {
-  margin-left: auto;
-}
-
-@media (max-width: 900px) {
-  .welcome-panel {
-    padding: 15px 16px 16px;
+    return "You're welcome! 😊 Ask whenever you're ready to learn.";
   }
-  
-}
 
-@media (max-width: 620px) {
-  .welcome-panel {
-    margin: 10px auto 14px;
-    padding: 16px 12px;
-  }
-  .welcome-panel h1 {
-    font-size: 30px;
+  if (!/[a-z0-9]/i.test(value) || /^[\W_]+$/.test(value)) {
+    return "I couldn't identify a question. Please ask about AWS, cloud computing, DevOps, DevSecOps,  CI/CD, Linux, containers, infrastructure, or security.";
   }
-  
-  
-}
-
-/* Practical sidebar refinement: clearer New Chat action and denser learning navigation. */
-
-.new-chat-button {
-  gap: 10px;
-  min-height: 44px;
-  padding: 8px 11px;
-  margin-bottom: 13px;
-  border-radius: 11px;
-}
-
-.new-chat-plus {
-  display: grid;
-  place-items: center;
-  flex: 0 0 25px;
-  width: 25px;
-  height: 25px;
-  border-radius: 8px;
-  background: var(--ui-color-527cc44d02);
-  color: var(--ui-color-f54d2572fb);
-  font-size: 22px;
-  font-weight: 500;
-  line-height: 1;
-  transition:
-    transform 0.18s ease,
-    background 0.18s ease;
-}
-
-.new-chat-button:hover .new-chat-plus {
-  background: var(--ui-color-4f43380ea6);
-  transform: rotate(90deg);
-}
-
-.new-chat-label {
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.05px;
-}
-
-
-
-
-
-
-
-
-
-.topic-search {
-  height: 40px;
-  min-height: 40px;
-  flex-basis: 40px;
-  margin-bottom: 10px;
-  border-radius: 10px;
-  font-size: 12px;
-}
-
-.topics-scroll {
-  padding-right: 3px;
-}
 
-.stack-group {
-  margin-bottom: 8px;
-  border-radius: 11px;
+  return null;
 }
 
-.stack-toggle {
-  min-height: 42px;
-  padding: 8px 10px;
-  gap: 10px;
-}
-
-.stack-icon {
-  width: 24px;
-  height: 24px;
-  flex-basis: 24px;
-  border-radius: 7px;
-}
-
-.stack-name {
-  font-size: 12px;
-}
-
-.stack-children {
-  padding: 5px 6px 8px;
-}
-
-.category-toggle {
-  min-height: 33px;
-  padding: 7px 7px 7px 8px;
-  font-size: 11px;
-}
-
-.category-count {
-  min-width: 20px;
-  height: 19px;
-  font-size: 10px;
-}
+function cleanMentorAnswer(answer) {
+  return String(answer || "")
+    .replace(
+      /^\s\*(?:Certainly!?\s\*)?(?:Here(?:'s| is) a mentor-style response to your question:?|User question:.\*|Answer as (?:Helmora|CloudSaathi):?)/gim,
+      "",
+    )
 
-.resource-list {
-  padding: 2px 0 5px 9px;
-  margin-left: 12px;
-}
+    .replace(/^\s\*(?:As (?:Helmora|CloudSaathi),?\s\*)?(?:the answer is:?)/gim, "")
 
-.topic-button {
-  min-height: 34px;
-  padding: 7px 6px;
-  font-size: 11px;
-  gap: 8px;
-}
+    .replace(/\n{3,}/g, "\n\n")
 
-.topic-dot {
-  width: 6px;
-  height: 6px;
-  flex-basis: 6px;
+    .trim();
 }
 
-.topic-arrow {
-  font-size: 11px;
-  opacity: 0.72;
-}
+function getIntroReply(question) {
+  const q = question
+    .toLowerCase()
+    .trim()
+    .replace(/[^a-z0-9\s]/g, " ")
+    .replace(/\s+/g, " ");
 
-@media (max-width: 850px) {
-  .sidebar {
-    padding: 16px 11px;
+  if (
+    /\b(who are you|who r u|who r you|what are you|introduce yourself|tell me about yourself|about you|about (?:helmora|cloudsaathi)|who built you|who built u|who created you|who created u|who made you|who made u|who developed you|who developed u|who is your creator|who is your developer|who owns you)\b/.test(
+      q,
+    )
+  ) {
+    return "I'm Helmora, an AI mentor for cloud and DevOps created by Asish Sarangi as a learning project. I help explain concepts, plan architectures, troubleshoot deployments, and provide practical examples.";
   }
-  
-  .topic-button,
-  .category-toggle {
-    font-size: 10px;
-  }
-}
 
-@media (prefers-reduced-motion: reduce) {
-  .new-chat-plus {
-    transition: none;
+  if (
+    /\b(what can you do|how can you help|how do you help|what do you help with|your capabilities|what can i ask|how to use you)\b/.test(
+      q,
+    )
+  ) {
+    return "I can teach cloud and DevOps concepts step by step, compare technologies, plan architectures, explain commands, and troubleshoot errors. Ask a specific question and we'll work through it together.";
   }
-}
-
-/* CloudSaathi usability features: keyboard focus, recent prompts, tags, timestamps, stop action, themes. */
-
-button:focus-visible,
-[role="button"]:focus-visible,
-input:focus-visible {
-  outline: 2px solid var(--ui-color-d0aeee2cda);
-  outline-offset: 2px;
-}
-
-/* Keep the composer calm while typing; keyboard focus remains accessible on controls. */
-
-.composer:focus-within {
-  border-color: var(--ui-color-05fc1d8ba1);
-
-  box-shadow: 0 12px 35px var(--ui-color-299efcc69f);
-}
-
-.composer textarea:focus,
-.composer textarea:focus-visible {
-  outline: none !important;
-
-  box-shadow: none !important;
-}
-
-.topbar {
-  gap: 12px;
-}
-
-.topbar-actions {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  min-width: 0;
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-.recently-asked {
-  flex: 0 0 auto;
-  margin: 0 0 13px;
-  padding: 10px 10px 8px;
-  border: 1px solid var(--ui-color-aba24f62d6);
-  border-radius: 11px;
-  background: var(--ui-color-1f7fde7033);
-}
-
-
-
-
-
-.recent-item {
-  display: flex;
-  align-items: flex-start;
-  gap: 7px;
-  width: 100%;
-  padding: 6px 3px;
-  border: 0;
-  border-radius: 6px;
-  background: transparent;
-  color: var(--ui-color-96795c3185);
-  text-align: left;
-  font-size: 10px;
-  line-height: 1.4;
-}
-
-.recent-item:hover {
-  background: var(--ui-color-67117765a5);
-  color: var(--ui-color-650d990f12);
-}
-
-.recent-item span:last-child {
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-  overflow-wrap: anywhere;
-}
-
-.recent-dot {
-  width: 5px;
-  height: 5px;
-  flex: 0 0 5px;
-  margin-top: 4px;
-  border-radius: 50%;
-  background: var(--ui-color-bc41073e7d);
-  opacity: 0.8;
-}
-
-/* Light sky theme: preserve the same layout while switching surfaces and text contrast. */
-
-.app-shell.light-theme {
-  color: var(--ui-color-99d3e7fe59);
-  background: var(--ui-color-15361e2c8b);
-  color-scheme: light;
-}
 
-.light-theme .sidebar {
-  background: var(--ui-color-cbc1cfa6cf);
-  border-right-color: var(--ui-color-99f2cb9720);
+  return null;
 }
 
-.light-theme .brand-copy strong {
-  color: var(--ui-color-e0b617e288);
-}
-
-.light-theme .brand-copy span {
-  color: var(--ui-color-ecd26275c4);
-}
-
-
-
-.light-theme .new-chat-button {
-  background: linear-gradient(110deg, var(--ui-color-18b255279a), var(--ui-color-fb7a51c7f3));
-  border-color: var(--ui-color-7a479f5696);
-  color: var(--ui-color-cf54530d97);
-}
-
-.light-theme .new-chat-button:hover {
-  background: var(--ui-color-45c790b5d5);
-  border-color: var(--ui-color-f9af91bf91);
-}
-
-
-
-.light-theme .topic-count,
-.light-theme .category-count {
-  background: var(--ui-color-687663bccc);
-  border-color: var(--ui-color-4eb6a9e06c);
-  color: var(--ui-color-786aecb55e);
-}
-
-.light-theme .topic-search {
-  background: var(--ui-color-d14f901611);
-  border-color: var(--ui-color-b6850e3c5e);
-  color: var(--ui-color-5fcb24f323);
-}
-
-.light-theme .topic-search::placeholder {
-  color: var(--ui-color-b396e5104c);
-}
-
-.light-theme .topics-scroll {
-  scrollbar-color: var(--ui-color-27642fe66b) transparent;
-}
-
-.light-theme .stack-group {
-  background: var(--ui-color-3bfff90063);
-  border-color: var(--ui-color-acd392b115);
-}
-
-.light-theme .stack-heading {
-  background: var(--ui-color-8462c2de3e);
-}
-
-.light-theme .stack-heading.expanded .stack-toggle,
-.light-theme .stack-toggle:hover {
-  background: var(--ui-color-90be2176b6);
-  color: var(--ui-color-f34ae2dfc1);
-}
-
-.light-theme .stack-toggle {
-  color: var(--ui-color-79f9c27aa8);
-}
-
-.light-theme .stack-icon {
-  background: var(--ui-color-0cf26717f0);
-  color: var(--ui-color-f34ae2dfc1);
-}
-
-.light-theme .stack-children {
-  background: var(--ui-color-0a4c6473d2);
-}
-
-.light-theme .category-toggle {
-  color: var(--ui-color-99b6b7707f);
-}
-
-.light-theme .category-toggle:hover {
-  background: var(--ui-color-7a41c12a1a);
-  color: var(--ui-color-63f69dee1b);
-}
-
-.light-theme .resource-list {
-  border-left-color: var(--ui-color-3c4f4cf09c);
-}
-
-.light-theme .topic-button {
-  color: var(--ui-color-2ce0cd5c6f);
-}
-
-.light-theme .topic-button:hover,
-.light-theme .topic-button.active {
-  background: var(--ui-color-09d81a0bbb);
-  border-color: var(--ui-color-eeac48315d);
-  color: var(--ui-color-7725a8a3e0);
-}
-
-.light-theme .recently-asked {
-  background: var(--ui-color-687663bccc);
-  border-color: var(--ui-color-3fc4a8bd8d);
-}
-
-
-
-.light-theme .recent-item {
-  color: var(--ui-color-3ad9a03d29);
-}
-
-.light-theme .recent-item:hover {
-  background: var(--ui-color-9f59b7349b);
-  color: var(--ui-color-d046953cdf);
-}
-
-.light-theme .chat-main {
-  background: linear-gradient(180deg, var(--ui-color-72e34f3e35), var(--ui-color-5dd0b46049));
-}
-
-.light-theme .topbar {
-  background: var(--ui-color-6fe937e2a4);
-  border-bottom-color: var(--ui-color-d666100d1d);
-}
-
-.light-theme .connection-status strong {
-  color: var(--ui-color-aee4ca7422);
-}
-
-.light-theme .connection-status small {
-  color: var(--ui-color-7d088e8142);
-}
-
-
-
-
-
-
-
-.light-theme .welcome-panel {
-  background: linear-gradient(
-    145deg,
-    var(--ui-color-4650eeeb42),
-    var(--ui-color-9e35bb415f)
-  );
-  border-color: var(--ui-color-67cd64a030);
-  box-shadow: 0 18px 45px var(--ui-color-01a17e9bf8);
-}
-
-
-
-.light-theme .welcome-panel h1 {
-  color: var(--ui-color-aee4ca7422);
-}
-
-.light-theme .welcome-panel h1 em {
-  color: var(--ui-color-3860a0470b);
-}
-
-.light-theme .welcome-panel > p {
-  color: var(--ui-color-7bb5c1e2f7);
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-.light-theme .message-bubble {
-  background: var(--ui-color-d14f901611);
-  border-color: var(--ui-color-d666100d1d);
-  color: var(--ui-color-0e3207a306);
-  box-shadow: 0 5px 18px var(--ui-color-f6b5e708cf);
-}
-
-.light-theme .message-row.user .message-bubble {
-  background: var(--ui-color-ecfd669822);
-  border-color: var(--ui-color-18fa816669);
-  color: var(--ui-color-56968c5238);
-}
-
-.light-theme .answer-heading {
-  color: var(--ui-color-92eb384c1b);
-}
-
-.light-theme .inline-code {
-  background: var(--ui-color-48e9b61477);
-  border-color: var(--ui-color-14025c9370);
-  color: var(--ui-color-232f604653);
-}
-
-.light-theme .table-scroll {
-  border-color: var(--ui-color-f84c821358);
-}
-
-.light-theme .answer-table {
-  background: var(--ui-color-d14f901611);
-  color: var(--ui-color-4898d698c9);
-}
-
-.light-theme .answer-table th {
-  background: var(--ui-color-18d78e3a93);
-  color: var(--ui-color-e0d33e86c4);
-}
-
-.light-theme .answer-table th,
-.light-theme .answer-table td {
-  border-color: var(--ui-color-d666100d1d);
-}
-
-.light-theme .answer-table tbody tr:nth-child(even) {
-  background: var(--ui-color-3bc779f55c);
-}
-
-.light-theme .answer-table tbody tr:hover {
-  background: var(--ui-color-4998d53030);
-}
-
-.light-theme .code-card {
-  background: var(--ui-color-f0f83f7722);
-  border-color: var(--ui-color-01a713bc1e);
-}
-
-.light-theme .code-card-header {
-  background: var(--ui-color-36fb20643f);
-  border-color: var(--ui-color-01a713bc1e);
-  color: var(--ui-color-3ad9a03d29);
-}
-
-.light-theme .code-card pre {
-  color: var(--ui-color-5fcb24f323);
-}
-
-.light-theme .composer {
-  background: var(--ui-color-431952a68f);
-  border-color: var(--ui-color-737cdbcfb1);
-  box-shadow: 0 12px 35px var(--ui-color-5b8ae29b66);
-}
-
-.light-theme .composer textarea {
-  color: var(--ui-color-5fcb24f323);
-}
-
-.light-theme .composer textarea::placeholder {
-  color: var(--ui-color-f0ad4b708a);
-}
-
-
-
+const stackBrandAssets = {
+  AWS: awsLogo,
+  Docker: dockerLogo,
+  Kubernetes: kubernetesLogo,
+  Terraform: terraformLogo,
+  Jenkins: jenkinsLogo,
+  "Git & GitHub": gitLogo,
+  "CI/CD & GitOps": githubActionsLogo,
+  "Linux & Shell": linuxLogo,
+  Ansible: ansibleLogo,
+  "Monitoring & Observability": prometheusLogo,
+  DevSecOps: snykLogo,
+  "GitLab CI/CD": gitlabLogo,
+  "Argo CD & GitOps": argocdLogo,
+  "Grafana & Dashboards": grafanaLogo,
+};
 
+function StackBrandIcon({ name, fallback }) {
+  const logo = stackBrandAssets[name];
 
-
-
-
-
-.light-theme .boot-screen {
-  color: var(--ui-color-aee4ca7422);
-}
-
-.light-theme .boot-window {
-  background: var(--ui-color-37286e5d47);
-  border-color: var(--ui-color-d5dbedce60);
-}
+  if (!logo) {
+    return (
+      <span className="stack-icon" aria-hidden="true">
+        {fallback}
+      </span>
+    );
+  }
 
-.light-theme .boot-titlebar {
-  background: var(--ui-color-8462c2de3e);
-  border-color: var(--ui-color-bd9c14e07a);
-  color: var(--ui-color-42ef9fe62a);
-}
-
-.light-theme .boot-brand h1 {
-  color: var(--ui-color-aee4ca7422);
-}
-
-.light-theme .boot-brand p,
-.light-theme .boot-footer {
-  color: var(--ui-color-f15210ee0c);
-}
-
-.light-theme .boot-terminal {
-  background: var(--ui-color-d14f901611);
-  border-color: var(--ui-color-bd9c14e07a);
-}
-
-.light-theme .boot-command {
-  color: var(--ui-color-ac3682c3d7);
-}
-
-.light-theme .boot-line-text {
-  color: var(--ui-color-015a53fec0);
-}
-
-.light-theme .boot-progress {
-  background: var(--ui-color-00b281f07d);
-}
-
-.light-theme .boot-footer button {
-  background: var(--ui-color-48e9b61477);
-  color: var(--ui-color-11d01062eb);
-  border-color: var(--ui-color-d584424612);
-}
-
-@media (max-width: 850px) {
-  .topbar-actions {
-    gap: 7px;
-  }
-  
-}
-
-@media (max-width: 620px) {
-  .topbar-actions {
-    margin-left: auto;
-  }
-  
-  .recently-asked {
-    display: none;
-  }
-}
-
-/* Independent Recently Asked scrolling; the technology library keeps its own scroll container. */
-
-.recently-asked {
-  flex: 0 0 auto;
-  min-height: 0;
-}
-
-.recent-list {
-  max-height: 112px;
-  overflow-y: auto;
-  overflow-x: hidden;
-  overscroll-behavior: contain;
-  scrollbar-width: thin;
-  scrollbar-color: var(--ui-color-c2047bb66b) transparent;
-  padding-right: 3px;
-}
-
-.recent-list::-webkit-scrollbar {
-  width: 5px;
-}
-
-.recent-list::-webkit-scrollbar-thumb {
-  background: var(--ui-color-c2047bb66b);
-  border-radius: 8px;
-}
-
-.light-theme .recently-asked {
-  background: var(--ui-color-687663bccc);
-  border-color: var(--ui-color-129911b9ad);
-}
-
-
-
-.light-theme .recent-item {
-  color: var(--ui-color-2677adad8b);
-}
-
-.light-theme .recent-item:hover {
-  background: var(--ui-color-be01e16828);
-  color: var(--ui-color-9a7d556e81);
-}
-
-.light-theme .recent-list {
-  scrollbar-color: var(--ui-color-27642fe66b) transparent;
-}
-
-/* Readable composer: more room for typing without a harsh focus highlight. */
-
-.chat-main > .composer {
-  flex: 0 0 88px !important;
-
-  height: 88px !important;
-
-  min-height: 88px !important;
-
-  max-height: 88px !important;
-
-  grid-template-columns: minmax(0, 1fr) 40px !important;
-
-  gap: 10px !important;
-
-  padding: 10px 12px 28px !important;
-
-  margin: 8px auto 10px !important;
-
-  border: 1px solid var(--ui-color-e0a07185fe);
-
-  border-radius: 15px;
-
-  transition:
-    border-color 0.18s ease,
-    box-shadow 0.18s ease;
-}
-
-.chat-main > .composer textarea {
-  height: 48px !important;
-
-  min-height: 48px !important;
-
-  max-height: 48px !important;
-
-  padding: 7px 4px !important;
-
-  font-size: 14px !important;
-
-  line-height: 1.55 !important;
-
-  resize: none !important;
-
-  outline: none !important;
-}
-
-.chat-main > .composer .send-button {
-  width: 38px !important;
-
-  height: 38px !important;
-
-  min-height: 38px !important;
-}
-
-
-
-.light-theme .composer:focus-within {
-  border-color: var(--ui-color-081801d399);
-
-  box-shadow: 0 10px 28px var(--ui-color-2d02e49859);
-}
-
-@media (max-width: 700px) {
-  .chat-main > .composer {
-    flex-basis: 82px !important;
-
-    height: 82px !important;
-
-    min-height: 82px !important;
-
-    max-height: 82px !important;
-
-    padding: 8px 9px 26px !important;
-  }
-
-  .chat-main > .composer textarea {
-    height: 44px !important;
-
-    min-height: 44px !important;
-
-    max-height: 44px !important;
-
-    font-size: 14px !important;
-  }
-}
-
-/* Recently asked: show an individual remove control only on hover/focus. */
-
-.recent-row {
-  display: flex;
-  align-items: center;
-  gap: 2px;
-  width: 100%;
-  min-width: 0;
-  border-radius: 7px;
-}
-
-.recent-row .recent-item {
-  flex: 1;
-  min-width: 0;
-  width: auto;
-}
-
-.recent-delete {
-  flex: 0 0 24px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 24px;
-  height: 25px;
-  padding: 0;
-  border: 0;
-  border-radius: 6px;
-  background: transparent;
-  color: var(--ui-color-2d2b54aeb5);
-  opacity: 0;
-  pointer-events: none;
-  transition:
-    opacity 0.14s ease,
-    background 0.14s ease,
-    color 0.14s ease;
-  cursor: pointer;
-}
-
-.recent-delete svg {
-  width: 13px;
-  height: 13px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.7;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.recent-row:hover .recent-delete,
-.recent-row:focus-within .recent-delete {
-  opacity: 1;
-  pointer-events: auto;
-}
-
-.recent-delete:hover {
-  background: var(--ui-color-8ad2be0805);
-  color: var(--ui-color-88d19e3c6f);
-}
-
-.recent-delete:focus-visible {
-  opacity: 1;
-  pointer-events: auto;
-  outline: 2px solid var(--ui-color-1f67123d2f);
-  outline-offset: 1px;
-}
-
-.light-theme .recent-delete {
-  color: var(--ui-color-6c5921e4be);
-}
-
-.light-theme .recent-delete:hover {
-  background: var(--ui-color-def2028f63);
-  color: var(--ui-color-c87cf95a97);
-}
-
-@media (hover: none) {
-  .recent-delete {
-    opacity: 1;
-    pointer-events: auto;
-  }
-}
-
-/* Official technology logo assets */
-.stack-icon.brand-stack-icon {
-  display: grid;
-  place-items: center;
-  overflow: hidden;
-  background: var(--ui-color-d76e811b3c);
-}
-
-.brand-stack-icon img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
-
-.brand-stack-icon img {
-  width: 18px;
-  height: 18px;
-}
-.stack-icon.brand-stack-icon.aws-brand-icon {
-  background: var(--ui-color-d14f901611);
-}
-.brand-stack-icon.aws-brand-icon img {
-  width: 100%;
-  height: auto;
-}
-.light-theme .stack-icon.brand-stack-icon.aws-brand-icon {
-  background: var(--ui-color-0cf26717f0);
-}
-
-
-
-
-
-
-
-
-
-
-/* Hide message timestamps while preserving the rest of the message layout. */
-
-
-/* CloudSaathi UI refresh: preserve the original app structure and all topic data. */
-:root {
-  color-scheme: dark;
-}
-.app-shell {
-  background: var(--ui-color-77b9e0f277) !important;
-  color: var(--ui-color-c091504a27) !important;
-  grid-template-columns: 260px minmax(0, 1fr) !important;
-}
-.sidebar {
-  background: var(--ui-color-96c44fa7c9) !important;
-  border-right: 1px solid var(--ui-color-e1e0c92651) !important;
-  padding: 20px 14px 14px !important;
-}
-.brand {
-  gap: 10px !important;
-  margin-bottom: 22px !important;
-}
-.brand-mark {
-  width: 38px !important;
-  height: 38px !important;
-  border-radius: 12px !important;
-  background: var(--ui-color-6772fc27c0) !important;
-  border: 1px solid var(--ui-color-e8db421ba4) !important;
-  box-shadow: none !important;
-}
-
-
-.brand-copy strong {
-  color: var(--ui-color-512cac129f) !important;
-  font-size: 15px !important;
-  letter-spacing: -0.35px !important;
-}
-.brand-copy span {
-  color: var(--ui-color-0030ed1256) !important;
-  font-size: 10px !important;
-}
-.new-chat-button {
-  background: var(--ui-color-6772fc27c0) !important;
-  border: 1px solid var(--ui-color-9035216f79) !important;
-  color: var(--ui-color-c091504a27) !important;
-  border-radius: 10px !important;
-  box-shadow: none !important;
-}
-.new-chat-button:hover {
-  background: var(--ui-color-2cf6418764) !important;
-  border-color: var(--ui-color-c6dfe13ace) !important;
-}
-.recently-asked {
-  background: transparent !important;
-  border-color: var(--ui-color-e1e0c92651) !important;
-}
-
-.topic-search {
-  background: var(--ui-color-c3f056a868) !important;
-  color: var(--ui-color-c091504a27) !important;
-  border: 1px solid var(--ui-color-41d38cf1d9) !important;
-  border-radius: 9px !important;
-}
-.topic-search:focus {
-  border-color: var(--ui-color-00844670db) !important;
-  box-shadow: 0 0 0 3px var(--ui-color-07eefe7a8a) !important;
-  outline: none !important;
-}
-.topics-scroll {
-  scrollbar-color: var(--ui-color-c6dfe13ace) transparent !important;
-}
-.stack-toggle,
-.category-toggle,
-.topic-button,
-.recent-item {
-  color: var(--ui-color-61cc8b9143) !important;
-}
-.stack-toggle:hover,
-.category-toggle:hover,
-.topic-button:hover,
-.recent-item:hover {
-  background: var(--ui-color-da798da6cc) !important;
-  color: var(--ui-color-d14f901611) !important;
-}
-.stack-icon {
-  color: var(--ui-color-ea5f24703c) !important;
-}
-.topic-button.active {
-  background: var(--ui-color-e1e0c92651) !important;
-  color: var(--ui-color-d14f901611) !important;
-  border-color: var(--ui-color-9035216f79) !important;
-}
-.topic-dot,
-.recent-dot {
-  background: var(--ui-color-00844670db) !important;
-  box-shadow: none !important;
-}
-.chat-main {
-  background: var(--ui-color-77b9e0f277) !important;
-}
-.topbar {
-  background: var(--ui-color-c3751ca174) !important;
-  border-bottom: 1px solid var(--ui-color-e1e0c92651) !important;
-  backdrop-filter: blur(14px);
-}
-.status-dot {
-  background: var(--ui-color-45f81f838f) !important;
-  box-shadow: 0 0 8px var(--ui-color-45ef6295fa) !important;
-}
-
-.chat-scroll {
-  background: var(--ui-color-77b9e0f277) !important;
-}
-
-
-
-.welcome-panel h1 {
-  color: var(--ui-color-512cac129f) !important;
-  letter-spacing: -1.5px !important;
-}
-.welcome-panel h1 em {
-  color: var(--ui-color-2b8e081b31) !important;
-}
-.welcome-panel > p {
-  color: var(--ui-color-0030ed1256) !important;
-}
-
-
-
-.messages {
-  max-width: 850px !important;
-}
-.message-row {
-  gap: 14px !important;
-}
-
-
-
-
-
-.message-bubble {
-  background: transparent !important;
-  border: 0 !important;
-  color: var(--ui-color-26f8865d9f) !important;
-  padding: 0 !important;
-  box-shadow: none !important;
-}
-.message-row.user .message-bubble {
-  background: transparent !important;
-  border: 0 !important;
-}
-.answer-heading {
-  color: var(--ui-color-512cac129f) !important;
-}
-.inline-code {
-  background: var(--ui-color-e1e0c92651) !important;
-  color: var(--ui-color-26f8865d9f) !important;
-}
-.code-card {
-  background: var(--ui-color-96c44fa7c9) !important;
-  border: 1px solid var(--ui-color-41d38cf1d9) !important;
-  border-radius: 12px !important;
-  overflow: hidden;
-}
-.code-card-header {
-  background: var(--ui-color-c3f056a868) !important;
-  border-bottom: 1px solid var(--ui-color-41d38cf1d9) !important;
-}
-.code-card-header button {
-  color: var(--ui-color-61cc8b9143) !important;
-}
-.answer-table th {
-  background: var(--ui-color-6772fc27c0) !important;
-}
-.answer-table th,
-.answer-table td {
-  border-color: var(--ui-color-41d38cf1d9) !important;
-}
-.composer {
-  background: var(--ui-color-8c7368d066) !important;
-  border: 1px solid var(--ui-color-9035216f79) !important;
-  border-radius: 20px !important;
-  box-shadow: 0 12px 40px var(--ui-color-f10770bf5f) !important;
-}
-.composer:focus-within {
-  border-color: var(--ui-color-00844670db) !important;
-  box-shadow:
-    0 0 0 3px var(--ui-color-ab943601c9),
-    0 12px 40px var(--ui-color-f10770bf5f) !important;
-}
-.composer textarea {
-  color: var(--ui-color-512cac129f) !important;
-  font-size: 14px !important;
-}
-.composer textarea::placeholder {
-  color: var(--ui-color-00844670db) !important;
-}
-.send-button {
-  background: var(--ui-color-26f8865d9f) !important;
-  color: var(--ui-color-8c7368d066) !important;
-  border-radius: 50% !important;
-}
-.send-button:disabled {
-  background: var(--ui-color-9035216f79) !important;
-  color: var(--ui-color-0030ed1256) !important;
-}
-
-button:focus-visible {
-  outline: 2px solid var(--ui-color-2b8e081b31) !important;
-  outline-offset: 2px !important;
-}
-.light-theme {
-  color-scheme: light;
-  background: var(--ui-color-512cac129f) !important;
-  color: var(--ui-color-8c7368d066) !important;
-}
-.light-theme .sidebar {
-  background: var(--ui-color-c091504a27) !important;
-  border-color: var(--ui-color-26f8865d9f) !important;
-}
-.light-theme .brand-copy strong {
-  color: var(--ui-color-8c7368d066) !important;
-}
-.light-theme .brand-copy span,
-.light-theme .welcome-panel > p {
-  color: var(--ui-color-00844670db) !important;
-}
-.light-theme .chat-main,
-.light-theme .chat-scroll {
-  background: var(--ui-color-512cac129f) !important;
-}
-.light-theme .topbar {
-  background: var(--ui-color-f85b9e2633) !important;
-  border-color: var(--ui-color-26f8865d9f) !important;
-}
-.light-theme .welcome-panel h1 {
-  color: var(--ui-color-8c7368d066) !important;
-}
-.light-theme .composer {
-  background: var(--ui-color-d14f901611) !important;
-  border-color: var(--ui-color-26f8865d9f) !important;
-  color: var(--ui-color-e1e0c92651) !important;
-}
-.light-theme .composer textarea {
-  color: var(--ui-color-8c7368d066) !important;
-}
-.light-theme .message-bubble {
-  color: var(--ui-color-e1e0c92651) !important;
-}
-@media (max-width: 760px) {
-  .app-shell {
-    grid-template-columns: minmax(0, 1fr) !important;
-  }
-  .sidebar {
-    box-shadow: 12px 0 40px var(--ui-color-f10770bf5f);
-  }
-  .topbar {
-    padding-inline: 14px !important;
-  }
-  
-  
-  .messages {
-    padding-inline: 16px !important;
-  }
-  .composer {
-    margin-inline: 12px !important;
-  }
-}
-
-/* CloudSaathi Aurora UI — new visual language, original learning library and chat logic retained. */
-:root {
-  font-family:
-    Inter,
-    ui-sans-serif,
-    system-ui,
-    -apple-system,
-    BlinkMacSystemFont,
-    "Segoe UI",
-    sans-serif;
-  color-scheme: dark;
-  --ink: #f4f3f8;
-  --muted: #92909f;
-  --line: rgba(255, 255, 255, 0.09);
-  --panel: #0b0b10;
-  --accent: #a78bfa;
-  --accent2: #67d8e8;
-}
-html,
-body,
-#root {
-  background: var(--ui-color-f726579c90);
-}
-body {
-  background:
-    radial-gradient(
-      ellipse at 76% 14%,
-      var(--ui-color-23b4be8f41),
-      transparent 36%
-    ),
-    radial-gradient(
-      ellipse at 20% 88%,
-      var(--ui-color-9937371103),
-      transparent 34%
-    ),
-    var(--ui-color-f726579c90);
-}
-.app-shell {
-  position: relative;
-  isolation: isolate;
-  grid-template-columns: 286px minmax(0, 1fr) !important;
-  background: transparent !important;
-  color: var(--ink) !important;
-}
-.app-shell:after {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  pointer-events: none;
-  inset: 0;
-  background: linear-gradient(
-    116deg,
-    transparent 46%,
-    var(--ui-color-8af620fd9a) 54%,
-    transparent 65%
-  );
-  opacity: 0.8;
-}
-.sidebar {
-  background: var(--ui-color-1b18632d59) !important;
-  border-right: 1px solid var(--line) !important;
-  padding: 23px 16px 16px !important;
-  backdrop-filter: blur(24px);
-}
-.brand {
-  gap: 11px !important;
-  margin: 0 3px 24px !important;
-}
-.brand-mark {
-  width: 39px !important;
-  height: 39px !important;
-  border-radius: 13px !important;
-  background: linear-gradient(145deg, var(--ui-color-da78359014), var(--ui-color-2e1bee6260)) !important;
-  border: 1px solid var(--ui-color-d5e75d11e4) !important;
-  box-shadow: 0 0 25px var(--ui-color-98205336a9) !important;
-}
-
-
-.brand-copy strong {
-  font-size: 15px !important;
-  letter-spacing: -0.5px;
-  color: var(--ui-color-5167afccd3) !important;
-}
-.brand-copy span {
-  font-size: 10px !important;
-  color: var(--ui-color-50d0e59b3d) !important;
-}
-.new-chat-button {
-  min-height: 43px !important;
-  border: 1px solid var(--ui-color-9d83e7c142) !important;
-  border-radius: 12px !important;
-  background: linear-gradient(
-    110deg,
-    var(--ui-color-b9d96e2829),
-    var(--ui-color-0c29db4ef1)
-  ) !important;
-  color: var(--ui-color-e2adf65456) !important;
-  box-shadow: none !important;
-}
-.new-chat-button:hover {
-  background: var(--ui-color-28d300ec62) !important;
-  border-color: var(--ui-color-86a1d0070c) !important;
-}
-.recently-asked {
-  background: transparent !important;
-  border-color: var(--line) !important;
-}
-
-
-.recent-item,
-.stack-toggle,
-.category-toggle,
-.topic-button {
-  color: var(--ui-color-f45c89c2f0) !important;
-}
-.recent-item:hover,
-.stack-toggle:hover,
-.category-toggle:hover,
-.topic-button:hover {
-  background: var(--ui-color-3a7800544d) !important;
-  color: var(--ui-color-d14f901611) !important;
-}
-.stack-icon {
-  color: var(--ui-color-284d895823) !important;
-}
-.topic-search {
-  height: 39px !important;
-  background: var(--ui-color-12bd705af2) !important;
-  border: 1px solid var(--line) !important;
-  border-radius: 10px !important;
-  color: var(--ui-color-b1534a861a) !important;
-}
-.topic-search:focus {
-  border-color: var(--ui-color-7778ae881b) !important;
-  box-shadow: 0 0 0 3px var(--ui-color-a173ab50cf) !important;
-}
-.topic-count,
-.category-count {
-  background: var(--ui-color-d3e253816c) !important;
-  border-color: var(--line) !important;
-  color: var(--ui-color-2dcbc1ce29) !important;
-}
-.topic-button.active {
-  background: var(--ui-color-aeecd2cbb1) !important;
-  border-color: var(--ui-color-ddbd2a5e00) !important;
-  color: var(--ui-color-d14f901611) !important;
-}
-.topic-dot,
-.recent-dot {
-  background: var(--ui-color-a750747323) !important;
-  box-shadow: 0 0 9px var(--ui-color-cd5ac6603d) !important;
-}
-.chat-main {
-  position: relative;
-  background: transparent !important;
-}
-.topbar {
-  height: 72px !important;
-  min-height: 72px !important;
-  padding: 0 30px !important;
-  background: var(--ui-color-25a25dc3db) !important;
-  border-bottom: 1px solid var(--line) !important;
-  backdrop-filter: blur(22px);
-}
-.topbar-leading {
-  display: flex;
-  align-items: center;
-  gap: 17px;
-  min-width: 0;
-}
-
-
-
-
-
-.connection-status {
-  font-size: 10px;
-  color: var(--ui-color-71f6c138db);
-  gap: 8px;
-}
-.status-dot {
-  width: 6px;
-  height: 6px;
-  background: var(--ui-color-aa4f860aac) !important;
-  box-shadow: 0 0 10px var(--ui-color-3f4999c496) !important;
-}
-
-
-
-.chat-scroll {
-  position: relative;
-  scrollbar-color: var(--ui-color-c9d14c31e1) transparent !important;
-}
-.welcome-panel {
-  min-height: auto !important;
-  height: auto !important;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 20px 0 16px !important;
-  margin-top: 0 !important;
-  margin-bottom: 0 !important;
-  border: 0 !important;
-  border-radius: 0 !important;
-  background: transparent !important;
-  box-shadow: none !important;
-}
-
-
-
-
-.welcome-panel h1 {
-  font-size: clamp(35px, 4.2vw, 57px) !important;
-  line-height: 1.12 !important;
-  letter-spacing: -2.2px !important;
-  margin: 3px 0 15px !important;
-  color: var(--ui-color-60ff70cf0b) !important;
-  font-weight: 600 !important;
-}
-.welcome-panel h1 em {
-  background: linear-gradient(100deg, var(--ui-color-9ec8b67aa6), var(--ui-color-66f9b7f6e6)) !important;
-  -webkit-background-clip: text !important;
-  background-clip: text !important;
-  color: transparent !important;
-  font-style: normal;
-}
-.welcome-panel > p {
-  color: var(--ui-color-8265a0b8fa) !important;
-  font-size: 13px !important;
-  line-height: 1.8 !important;
-  margin: 0 auto 12px !important;
-}
-
-
-
-
-.messages {
-  width: min(900px, calc(100% - 44px)) !important;
-  padding-top: 22px !important;
-}
-.message-row {
-  gap: 13px !important;
-}
-
-
-
-
-
-.message-bubble {
-  color: var(--ui-color-0192dacdf4) !important;
-}
-.answer-heading {
-  color: var(--ui-color-8c3748e4ef) !important;
-}
-.inline-code {
-  background: var(--ui-color-8f2280d378) !important;
-  border-color: var(--ui-color-9539ae3c04) !important;
-  color: var(--ui-color-bcf86f9348) !important;
-}
-.code-card {
-  background: var(--ui-color-7a9084479c) !important;
-  border-color: var(--ui-color-12b6e08a87) !important;
-}
-.code-card-header {
-  background: var(--ui-color-d8cbe27916) !important;
-  border-color: var(--ui-color-12b6e08a87) !important;
-}
-.answer-table th {
-  background: var(--ui-color-e0f08d6592) !important;
-  color: var(--ui-color-6373e04460) !important;
-}
-.answer-table th,
-.answer-table td {
-  border-color: var(--ui-color-e753e7feee) !important;
-}
-.answer-table tbody tr:nth-child(even) {
-  background: var(--ui-color-accd619299) !important;
-}
-.chat-main > .composer {
-  width: min(850px, calc(100% - 42px)) !important;
-  min-height: 66px !important;
-  height: auto !important;
-  max-height: none !important;
-  flex: 0 0 auto !important;
-  margin: 7px auto 20px !important;
-  padding: 12px 13px 27px !important;
-  border: 1px solid var(--ui-color-ddaf538ba5) !important;
-  border-radius: 18px !important;
-  background: var(--ui-color-78eaec95b2) !important;
-  box-shadow:
-    0 16px 55px var(--ui-color-f427894e48),
-    inset 0 1px var(--ui-color-05a7ad3542) !important;
-  backdrop-filter: blur(22px);
-}
-.chat-main > .composer:focus-within {
-  border-color: var(--ui-color-77c2111a4d) !important;
-  box-shadow:
-    0 0 0 3px var(--ui-color-76a93bef70),
-    0 16px 55px var(--ui-color-f427894e48) !important;
-}
-.chat-main > .composer textarea {
-  min-height: 34px !important;
-  height: 34px !important;
-  color: var(--ui-color-9b7f3efc48) !important;
-  font-size: 13px !important;
-  padding: 7px 5px !important;
-}
-.chat-main > .composer textarea::placeholder {
-  color: var(--ui-color-0fc666b1fe) !important;
-}
-.chat-main > .composer .send-button {
-  width: 35px !important;
-  height: 35px !important;
-  border-radius: 11px !important;
-  background: linear-gradient(145deg, var(--ui-color-030358371e), var(--ui-color-8a7b366a30)) !important;
-  color: var(--ui-color-9eeeebc325) !important;
-  font-size: 19px !important;
-}
-.chat-main > .composer .send-button:disabled {
-  background: var(--ui-color-955d6c5969) !important;
-  color: var(--ui-color-17aafd0b3e) !important;
-}
-
-
-
-button:focus-visible {
-  outline: 2px solid var(--ui-color-f8d4f58f7e) !important;
-  outline-offset: 3px !important;
-}
-.library-menu-toggle {
-  display: none;
-}
-.light-theme {
-  color-scheme: light;
-  background: var(--ui-color-a307d9096c) !important;
-  color: var(--ui-color-10c908102f) !important;
-}
-.light-theme .sidebar {
-  background: var(--ui-color-9b7f3efc48) !important;
-  border-color: var(--ui-color-5ca6e90a0e) !important;
-}
-.light-theme .chat-main,
-.light-theme .chat-scroll {
-  background: transparent !important;
-}
-.light-theme .topbar {
-  background: var(--ui-color-7664d4c454) !important;
-  border-color: var(--ui-color-5ca6e90a0e) !important;
-}
-.light-theme .brand-copy strong,
-.light-theme .welcome-panel h1 {
-  color: var(--ui-color-10c908102f) !important;
-}
-.light-theme .brand-copy span,
-.light-theme .welcome-panel > p {
-  color: var(--ui-color-f89a3e8e6b) !important;
-}
-.light-theme .chat-main > .composer {
-  background: var(--ui-color-923a33a994) !important;
-  border-color: var(--ui-color-5ca6e90a0e) !important;
-  color: var(--ui-color-4b85247bd4) !important;
-}
-.light-theme .chat-main > .composer textarea {
-  color: var(--ui-color-10c908102f) !important;
-}
-.light-theme .message-bubble {
-  color: var(--ui-color-c3565a427d) !important;
-}
-@media (max-width: 760px) {
-  .app-shell {
-    grid-template-columns: minmax(0, 1fr) !important;
-  }
-  .sidebar {
-    position: fixed !important;
-    z-index: 50;
-    inset: 0 auto 0 0;
-    width: min(320px, 86vw) !important;
-    transform: translateX(-105%);
-    transition: transform 0.25s ease;
-    box-shadow: none !important;
-  }
-  .sidebar.library-open {
-    transform: translateX(0);
-    box-shadow: 22px 0 70px var(--ui-color-69a5a93a90) !important;
-  }
-  .library-backdrop {
-    position: fixed;
-    z-index: 40;
-    inset: 0;
-    border: 0;
-    background: var(--ui-color-1ae88974c6);
-    backdrop-filter: blur(3px);
-  }
-  .library-menu-toggle {
-    display: grid;
-    place-items: center;
-    width: 35px;
-    height: 35px;
-    border: 1px solid var(--line);
-    border-radius: 10px;
-    background: var(--ui-color-81aacf4ad5);
-    color: var(--ui-color-61427eaad8);
-    font-size: 17px;
-  }
-  .topbar {
-    height: 62px !important;
-    min-height: 62px !important;
-    padding: 0 14px !important;
-  }
-  .topbar-leading {
-    gap: 10px;
-  }
-  
-  
-  
-  
-  .connection-status {
-    display: none;
-  }
-  .topbar-actions {
-    gap: 7px;
-  }
-  
-  .welcome-panel {
-    min-height: calc(100% - 4px);
-    padding: 32px 0 26px !important;
-  }
-  
-  
-  .welcome-panel h1 {
-    font-size: clamp(30px, 8vw, 42px) !important;
-    letter-spacing: -1.55px !important;
-    margin-bottom: 12px !important;
-  }
-  .welcome-panel > p {
-    font-size: 11px !important;
-    line-height: 1.7 !important;
-    padding: 0 8px;
-  }
-  
-  
-  
-  .chat-main > .composer {
-    width: calc(100% - 24px) !important;
-    margin: 6px 12px max(12px, env(safe-area-inset-bottom)) !important;
-    border-radius: 16px !important;
-  }
-  
-  
-  .messages {
-    width: calc(100% - 26px) !important;
-    padding-top: 18px !important;
-  }
-  .message-bubble {
-    font-size: 13px !important;
-  }
-  .boot-screen {
-    background: radial-gradient(
-      ellipse at 50% 35%,
-      var(--ui-color-cb1b01d370),
-      var(--ui-color-2ce02c9a11) 65%
-    ) !important;
-  }
-  .boot-window {
-    background: var(--ui-color-d6540e7227) !important;
-    border-color: var(--ui-color-9d83e7c142) !important;
-  }
-}
-@media (max-width: 390px) {
-  
-  .topbar {
-    padding-inline: 10px !important;
-  }
-  
-  .welcome-panel h1 {
-    font-size: 29px !important;
-  }
-  
-}
-
-/* CLOUDSAATHI — AURORA AGENT EXPERIENCE (inspired by the supplied reference, not a clone) */
-:root {
-  --aurora-line: rgba(255, 255, 255, 0.09);
-  --aurora-muted: #898795;
-  --aurora-lilac: #b6a1ff;
-  --aurora-cyan: #83dce8;
-}
-html,
-body,
-#root {
-  min-height: 100%;
-  background: var(--ui-color-0ebe65fec4) !important;
-}
-body {
-  background:
-    radial-gradient(
-      ellipse 42% 58% at 78% 18%,
-      var(--ui-color-833d76e9ad),
-      transparent 72%
-    ),
-    radial-gradient(
-      ellipse 38% 48% at 13% 82%,
-      var(--ui-color-559ed0f481),
-      transparent 72%
-    ),
-    var(--ui-color-0ebe65fec4) !important;
-  color: var(--ui-color-565f7bbf51);
-}
-.app-shell {
-  position: relative;
-  display: block !important;
-  height: 100dvh;
-  min-height: 560px;
-  padding: 0 !important;
-  overflow: hidden;
-  background: transparent !important;
-}
-.app-shell:before,
-.app-shell:after {
-  content: "";
-  position: fixed;
-  pointer-events: none;
-  z-index: 0;
-  filter: blur(48px);
-  opacity: 0.28;
-  border-radius: 50%;
-}
-.app-shell:before {
-  width: 36vw;
-  height: 56vh;
-  right: 3vw;
-  top: 5vh;
-  background: linear-gradient(
-    145deg,
-    var(--ui-color-a4f8b1849c),
-    var(--ui-color-8fd3f5b912)
-  );
-  transform: rotate(-22deg);
-}
-.app-shell:after {
-  width: 28vw;
-  height: 42vh;
-  left: 5vw;
-  bottom: -15vh;
-  background: var(--ui-color-45739dcdd7);
-}
-.sidebar {
-  position: fixed !important;
-  z-index: 80;
-  inset: 14px auto 14px 14px;
-  width: min(340px, calc(100vw - 28px)) !important;
-  transform: translateX(calc(-100% - 24px));
-  transition:
-    transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1),
-    box-shadow 0.28s;
-  border: 1px solid var(--ui-color-ddaf538ba5) !important;
-  border-radius: 22px !important;
-  background: var(--ui-color-1b18632d59) !important;
-  backdrop-filter: blur(28px) !important;
-  -webkit-backdrop-filter: blur(28px) !important;
-  box-shadow: 0 24px 90px var(--ui-color-2015c8c767) !important;
-  padding: 22px 16px 16px !important;
-  overflow: hidden;
-}
-.sidebar.library-open {
-  transform: translateX(0);
-  box-shadow: 0 24px 90px var(--ui-color-2015c8c767) !important;
-}
-.library-backdrop {
-  position: fixed !important;
-  z-index: 70;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  border: 0;
-  background: var(--ui-color-86730f615e) !important;
-  backdrop-filter: blur(5px);
-}
-.chat-main {
-  position: relative;
-  z-index: 1;
-  width: 100%;
-  height: 100dvh;
-  min-height: 560px;
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-  background: transparent !important;
-}
-.topbar {
-  position: relative;
-  z-index: 2;
-  height: 72px !important;
-  min-height: 72px !important;
-  padding: 0 26px !important;
-  border: 0 !important;
-  border-bottom: 1px solid var(--ui-color-3a7800544d) !important;
-  background: var(--ui-color-b3e62070da) !important;
-  backdrop-filter: blur(24px) !important;
-  -webkit-backdrop-filter: blur(24px) !important;
-}
-.topbar-leading {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  min-width: 0;
-}
-.library-menu-toggle {
-  display: flex !important;
-  align-items: center;
-  justify-content: center;
-  gap: 9px;
-  height: 34px;
-  padding: 0 13px !important;
-  border: 1px solid var(--aurora-line) !important;
-  border-radius: 999px !important;
-  background: var(--ui-color-05a7ad3542) !important;
-  color: var(--ui-color-68af4f543b) !important;
-  font-size: 10px !important;
-  letter-spacing: 0.1px;
-  cursor: pointer;
-}
-.library-menu-toggle span {
-  font-size: 10px;
-}
-
-
-
-
-.connection-status {
-  display: none !important;
-}
-.topbar-actions {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
-
-
-
-.chat-scroll {
-  position: relative;
-  z-index: 1;
-  display: flex;
-  flex: 1 1 auto;
-  flex-direction: column;
-  min-height: 0;
-  overflow-y: auto;
-  overflow-x: hidden;
-  scrollbar-color: var(--ui-color-ff19f9546e) transparent !important;
-}
-.welcome-panel {
-  position: relative;
-  isolation: isolate;
-  display: flex !important;
-  flex: 1 0 auto;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  width: min(860px, calc(100% - 42px)) !important;
-  min-height: 500px !important;
-  margin: 0 auto !important;
-  padding: 55px 0 40px !important;
-  text-align: center;
-  border: 0 !important;
-  border-radius: 0 !important;
-  background: transparent !important;
-  box-shadow: none !important;
-}
-.welcome-panel:before {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  width: min(540px, 80vw);
-  height: 300px;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -45%);
-  background: radial-gradient(
-    ellipse,
-    var(--ui-color-6ae3fcc1c6),
-    transparent 68%
-  );
-  filter: blur(22px);
-  pointer-events: none;
-}
-
-
-
-
-.welcome-panel h1 {
-  margin: 0 0 17px !important;
-  color: var(--ui-color-64adb5ef58) !important;
-  font-size: clamp(42px, 5.2vw, 68px) !important;
-  line-height: 1.04 !important;
-  letter-spacing: -3.2px !important;
-  font-weight: 570 !important;
-}
-.welcome-panel h1 em {
-  font-style: normal !important;
-  color: transparent !important;
-  background: linear-gradient(
-    105deg,
-    var(--ui-color-22cf187f44) 8%,
-    var(--ui-color-7a82a7ac37) 50%,
-    var(--ui-color-a163c84b6f) 95%
-  ) !important;
-  background-clip: text !important;
-  -webkit-background-clip: text !important;
-}
-.welcome-panel > p {
-  max-width: 600px !important;
-  margin: 0 auto !important;
-  color: var(--ui-color-6f90926afd) !important;
-  font-size: 13px !important;
-  line-height: 1.85 !important;
-  font-weight: 400 !important;
-}
-
-
-
-
-
-.messages {
-  width: min(900px, calc(100% - 42px)) !important;
-  padding: 20px 0 28px !important;
-}
-.message-row {
-  gap: 13px !important;
-}
-
-
-
-
-
-.message-bubble {
-  color: var(--ui-color-9037609634) !important;
-}
-.answer-heading {
-  color: var(--ui-color-f300216d76) !important;
-}
-.inline-code {
-  background: var(--ui-color-d94342dbb8) !important;
-  border-color: var(--ui-color-ce014bac6f) !important;
-  color: var(--ui-color-bdba9066b5) !important;
-}
-.code-card {
-  background: var(--ui-color-2df3d624d6) !important;
-  border-color: var(--ui-color-b24656fe8f) !important;
-}
-.code-card-header {
-  background: var(--ui-color-31ee7fd786) !important;
-  border-color: var(--ui-color-b24656fe8f) !important;
-}
-.answer-table th {
-  background: var(--ui-color-378f03e2e7) !important;
-  color: var(--ui-color-c6dd335774) !important;
-}
-.answer-table th,
-.answer-table td {
-  border-color: var(--ui-color-e753e7feee) !important;
-}
-.answer-table tbody tr:nth-child(even) {
-  background: var(--ui-color-24426f8bfd) !important;
-}
-.chat-main > .composer {
-  position: relative;
-  z-index: 2;
-  display: grid !important;
-  grid-template-columns: minmax(0, 1fr) 40px !important;
-  gap: 10px !important;
-  width: min(880px, calc(100% - 48px)) !important;
-  min-height: 72px !important;
-  flex: 0 0 auto !important;
-  margin: 0 auto max(25px, env(safe-area-inset-bottom)) !important;
-  padding: 13px 14px 28px !important;
-  border: 1px solid var(--ui-color-ff3c07e6a8) !important;
-  border-radius: 17px !important;
-  background: var(--ui-color-50ae7a5140) !important;
-  box-shadow:
-    0 18px 70px var(--ui-color-f427894e48),
-    inset 0 1px var(--ui-color-05a7ad3542) !important;
-  backdrop-filter: blur(26px) !important;
-  -webkit-backdrop-filter: blur(26px) !important;
-}
-.chat-main > .composer:focus-within {
-  border-color: var(--ui-color-89fa8ff771) !important;
-  box-shadow:
-    0 0 0 3px var(--ui-color-f7b9b1e46f),
-    0 18px 70px var(--ui-color-f427894e48) !important;
-}
-.chat-main > .composer textarea {
-  min-height: 34px !important;
-  height: 34px !important;
-  padding: 7px 5px !important;
-  color: var(--ui-color-16d1c52bc4) !important;
-  font-size: 12px !important;
-  line-height: 1.6 !important;
-}
-.chat-main > .composer textarea::placeholder {
-  color: var(--ui-color-41d5e4c692) !important;
-}
-.chat-main > .composer .send-button {
-  width: 36px !important;
-  height: 36px !important;
-  border-radius: 11px !important;
-  background: linear-gradient(145deg, var(--ui-color-759ab76848), var(--ui-color-ff8a4c36b2)) !important;
-  color: var(--ui-color-a713fa1c00) !important;
-  font-size: 20px !important;
-  box-shadow: 0 4px 16px var(--ui-color-3303c22d84);
-}
-.chat-main > .composer .send-button:disabled {
-  background: var(--ui-color-e5c4e178a4) !important;
-  color: var(--ui-color-9c36ed33d0) !important;
-  box-shadow: none !important;
-}
-
-
-
-button:focus-visible {
-  outline: 2px solid var(--ui-color-8463cf1c69) !important;
-  outline-offset: 3px !important;
-}
-.light-theme {
-  background: var(--ui-color-b344650015) !important;
-  color: var(--ui-color-1293e492bd) !important;
-}
-.light-theme body,
-.light-theme .chat-main {
-  background: transparent !important;
-}
-.light-theme .topbar {
-  background: var(--ui-color-fea5cc08e7) !important;
-  border-color: var(--ui-color-b346e7a674) !important;
-}
-.light-theme .welcome-panel h1 {
-  color: var(--ui-color-e547eb0200) !important;
-}
-.light-theme .welcome-panel > p {
-  color: var(--ui-color-9c36ed33d0) !important;
-}
-.light-theme .library-menu-toggle {
-  background: var(--ui-color-1c6b4b48de) !important;
-  border-color: var(--ui-color-712992c0d3) !important;
-  color: var(--ui-color-9c3ca4c060) !important;
-}
-.light-theme .chat-main > .composer {
-  background: var(--ui-color-97b9b30d81) !important;
-  border-color: var(--ui-color-712992c0d3) !important;
-  color: var(--ui-color-ce014bac6f) !important;
-}
-.light-theme .chat-main > .composer textarea {
-  color: var(--ui-color-e547eb0200) !important;
-}
-.light-theme .message-bubble {
-  color: var(--ui-color-c3565a427d) !important;
-}
-.light-theme .sidebar {
-  background: var(--ui-color-142a92ee62) !important;
-  border-color: var(--ui-color-eaed2cd183) !important;
-}
-.light-theme .brand-copy strong,
-.light-theme .stack-name,
-.light-theme .stack-toggle,
-.light-theme .category-toggle,
-.light-theme .topic-button {
-  color: var(--ui-color-c3565a427d) !important;
-}
-@media (max-width: 760px) {
-  .app-shell,
-  .chat-main {
-    min-height: 100dvh !important;
-    height: 100dvh !important;
-  }
-  .topbar {
-    height: 62px !important;
-    min-height: 62px !important;
-    padding: 0 13px !important;
-  }
-  .topbar-leading {
-    gap: 0;
-  }
-  .library-menu-toggle {
-    width: 34px;
-    height: 34px;
-    padding: 0 10px !important;
-  }
-  .library-menu-toggle span {
-    display: none;
-  }
-  
-  
-  
-  
-  .topbar-actions {
-    gap: 6px;
-  }
-  
-  
-  
-  .welcome-panel {
-    width: calc(100% - 30px) !important;
-    min-height: 440px !important;
-    padding: 30px 0 28px !important;
-  }
-  
-  
-  
-  .welcome-panel h1 {
-    font-size: clamp(34px, 9vw, 48px) !important;
-    letter-spacing: -2px !important;
-    line-height: 1.06 !important;
-    margin-bottom: 13px !important;
-  }
-  .welcome-panel > p {
-    max-width: 440px !important;
-    padding: 0 7px !important;
-    font-size: 11px !important;
-    line-height: 1.75 !important;
-  }
-  
-  
-  
-  .chat-main > .composer {
-    width: calc(100% - 22px) !important;
-    min-height: 65px !important;
-    margin: 0 auto max(12px, env(safe-area-inset-bottom)) !important;
-    padding: 10px 10px 25px !important;
-    border-radius: 15px !important;
-  }
-  .chat-main > .composer textarea {
-    font-size: 11px !important;
-  }
-  
-  
-  .messages {
-    width: calc(100% - 24px) !important;
-    padding-top: 16px !important;
-  }
-  .message-bubble {
-    font-size: 13px !important;
-  }
-  .sidebar {
-    inset: 8px auto 8px 8px !important;
-    width: min(320px, calc(100vw - 16px)) !important;
-    border-radius: 18px !important;
-  }
-}
-@media (max-width: 390px) {
-  
-  
-  .welcome-panel h1 {
-    font-size: 33px !important;
-  }
-  .welcome-panel {
-    min-height: 400px !important;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *:before,
-  *:after {
-    scroll-behavior: auto !important;
-    transition: none !important;
-    animation: none !important;
-  }
-}
-
-/* ==========================================================
-   CLOUDSAATHI LANDING EXPERIENCE — glass, motion & scroll reveal
-   ========================================================== */
-.landing-page {
-  --land-bg: #050609;
-  --land-panel: rgba(19, 20, 29, 0.56);
-  --land-border: var(--ui-color-9f7d692024);
-  --land-text: #f1f1f6;
-  --land-muted: #9293a3;
-  position: relative;
-  isolation: isolate;
-  min-height: 100vh;
-  overflow: hidden;
-  background: var(--land-bg);
-  color: var(--land-text);
-  font-family: Inter, system-ui, sans-serif;
-  scroll-behavior: smooth;
-}
-.landing-page * {
-  box-sizing: border-box;
-}
-.landing-page a {
-  color: inherit;
-  text-decoration: none;
-}
-.landing-page button {
-  font: inherit;
-}
-.landing-page main {
-  position: relative;
-  z-index: 1;
-  min-height: 100vh;
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  pointer-events: none;
-}
-
-.landing-page::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: -2;
-  pointer-events: none;
-  background:
-    radial-gradient(
-      ellipse at 76% 12%,
-      var(--ui-color-d0ee922904),
-      transparent 34%
-    ),
-    radial-gradient(
-      ellipse at 13% 52%,
-      var(--ui-color-1b5fe47e4e),
-      transparent 32%
-    ),
-    linear-gradient(145deg, var(--ui-color-0bf69ddf17) 0%, var(--ui-color-67703559ff) 52%, var(--ui-color-0bf69ddf17) 100%);
-}
-.landing-grid {
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  opacity: 0.16;
-  background-image:
-    linear-gradient(var(--ui-color-05a7ad3542) 1px, transparent 1px),
-    linear-gradient(90deg, var(--ui-color-05a7ad3542) 1px, transparent 1px);
-  background-size: 76px 76px;
-  mask-image: linear-gradient(to bottom, black, transparent 82%);
-}
-.landing-motion-field {
-  position: fixed;
-  inset: 0;
-  z-index: 0;
-  overflow: hidden;
-  perspective: 1200px;
-  pointer-events: none;
-}
-.landing-motion-field::before,
-.landing-motion-field::after {
-  content: "";
-  position: absolute;
-  width: min(72vw, 900px);
-  aspect-ratio: 1.3;
-  border-radius: 50%;
-  filter: blur(110px);
-  opacity: 0.3;
-  background: radial-gradient(
-    ellipse,
-    var(--ui-color-3aa4fbb802),
-    var(--ui-color-965b29e1ec) 38%,
-    transparent 72%
-  );
-  animation: landing-glow-drift 32s ease-in-out infinite alternate;
-  will-change: transform;
-}
-.landing-motion-field::before {
-  top: -48%;
-  left: -22%;
-}
-.landing-motion-field::after {
-  right: -26%;
-  bottom: -52%;
-  background: radial-gradient(
-    ellipse,
-    var(--ui-color-e5c2d7be0c),
-    var(--ui-color-3710c8829a) 40%,
-    transparent 72%
-  );
-  animation-delay: -16s;
-}
-.landing-float-shape {
-  position: absolute;
-  display: block;
-  overflow: hidden;
-  border: 1px solid var(--ui-color-5af1cecdd8);
-  border-radius: 999px;
-  background: linear-gradient(
-    125deg,
-    var(--ui-color-aced7201c3),
-    var(--ui-color-a151734c62) 52%,
-    var(--ui-color-747d1c8336)
-  );
-  box-shadow:
-    inset 0 1px 0 var(--ui-color-b3a3e8cf62),
-    inset 0 -12px 24px var(--ui-color-f29e0a8f0b),
-    0 18px 46px var(--ui-color-934cf2fd8b);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  pointer-events: auto;
-  transform-style: preserve-3d;
-  opacity: 0;
-  will-change: translate, rotate, opacity;
-  animation:
-    landing-shape-enter 1.1s cubic-bezier(0.22, 1, 0.36, 1) var(--shape-entry-delay, 0s) forwards,
-    landing-shape-drift var(--shape-duration, 24s) ease-in-out infinite;
-  animation-delay:
-    var(--shape-entry-delay, 0s),
-    var(--shape-drift-delay, 0s);
-  transition:
-    border-color 0.3s ease,
-    background 0.3s ease,
-    box-shadow 0.3s ease,
-    filter 0.3s ease,
-    transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1);
-}
-.landing-float-shape::before {
-  content: "";
-  position: absolute;
-  inset: 1px;
-  border-radius: inherit;
-  background: linear-gradient(
-    108deg,
-    transparent 24%,
-    var(--ui-color-56d89d6fe1) 49%,
-    transparent 70%
-  );
-  opacity: 0;
-  transform: translateX(-100%);
-  transition:
-    opacity 0.25s ease,
-    transform 0.65s ease;
-  pointer-events: none;
-}
-.shape-one {
-  top: 11%;
-  left: -185px;
-  width: 520px;
-  height: 132px;
-  --shape-angle: 13deg;
-  --shape-duration: 34s;
-  --shape-entry-delay: 0.08s;
-}
-.shape-two {
-  top: 3%;
-  left: 24%;
-  width: 250px;
-  height: 78px;
-  --shape-angle: -22deg;
-  --shape-duration: 27s;
-  --shape-drift-delay: -8s;
-  --shape-entry-delay: 0.16s;
-}
-.shape-three {
-  top: 16%;
-  right: 11%;
-  width: 350px;
-  height: 105px;
-  --shape-angle: 17deg;
-  --shape-duration: 32s;
-  --shape-drift-delay: -12s;
-  --shape-entry-delay: 0.24s;
-}
-.shape-four {
-  bottom: 12%;
-  left: 8%;
-  width: 420px;
-  height: 118px;
-  --shape-angle: -11deg;
-  --shape-duration: 30s;
-  --shape-drift-delay: -14s;
-  --shape-entry-delay: 0.32s;
-}
-.shape-five {
-  right: -100px;
-  bottom: 7%;
-  width: 540px;
-  height: 145px;
-  --shape-angle: 13deg;
-  --shape-duration: 36s;
-  --shape-drift-delay: -19s;
-  --shape-entry-delay: 0.40s;
-}
-.shape-six {
-  top: 45%;
-  left: -235px;
-  width: 420px;
-  height: 120px;
-  --shape-angle: -12deg;
-  --shape-duration: 33s;
-  --shape-drift-delay: -21s;
-  --shape-entry-delay: 0.48s;
-}
-.shape-seven {
-  top: 43%;
-  right: -250px;
-  width: 450px;
-  height: 126px;
-  --shape-angle: 12deg;
-  --shape-duration: 31s;
-  --shape-drift-delay: -25s;
-  --shape-entry-delay: 0.56s;
-}
-.shape-two,
-.shape-six {
-  border-color: var(--ui-color-47fd7b5755);
-  background: linear-gradient(
-    125deg,
-    var(--ui-color-0cd5fb352b),
-    var(--ui-color-64c4a005be) 58%,
-    var(--ui-color-2c787b2047)
-  );
-}
-.shape-three,
-.shape-seven {
-  background: linear-gradient(
-    125deg,
-    var(--ui-color-9c09638159),
-    var(--ui-color-ecbcee3978) 56%,
-    var(--ui-color-2eda4b7194)
-  );
-}
-.landing-ambient {
-  position: absolute;
-  z-index: -1;
-  pointer-events: none;
-  width: 460px;
-  height: 460px;
-  border-radius: 50%;
-  filter: blur(100px);
-  opacity: 0.2;
-  animation: ambient-drift 18s ease-in-out infinite alternate;
-}
-.ambient-one {
-  top: 90px;
-  right: -170px;
-  background: var(--ui-color-7a2742e251);
-}
-.ambient-two {
-  top: 760px;
-  left: -260px;
-  background: var(--ui-color-2a23ce8809);
-  animation-delay: -7s;
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-.landing-primary {
-  border: 1px solid var(--ui-color-69371f70cc);
-  border-radius: 12px;
-  background: linear-gradient(115deg, var(--ui-color-26207e15ea), var(--ui-color-2cf03f0b95) 55%, var(--ui-color-c5f15dcd2f));
-  color: var(--ui-color-ca583c9352);
-  font-size: 11px;
-  font-weight: 800;
-  padding: 11px 16px;
-  box-shadow: 0 8px 30px var(--ui-color-0929332008);
-  transition:
-    transform 0.25s,
-    box-shadow 0.25s,
-    filter 0.25s;
-}
-.landing-primary span {
-  margin-left: 12px;
-  font-size: 15px;
-}
-.landing-primary:hover {
-  transform: translateY(-3px);
-  filter: brightness(1.08);
-  box-shadow: 0 13px 38px var(--ui-color-1f5fe10656);
-}
-.landing-hero {
-  position: relative;
-  width: min(1200px, calc(100% - 64px));
-  min-height: 520px;
-  margin: 0 auto;
-  padding: 75px 0 60px;
-  display: grid;
-  grid-template-columns: 1.03fr 0.97fr;
-  align-items: center;
-  gap: 36px;
-}
-.landing-hero.landing-compact-hero {
-  width: min(1120px, calc(100% - 44px));
-  min-height: clamp(400px, calc(100svh - 290px), 560px);
-  padding: 38px 0 26px;
-  grid-template-columns: 1fr;
-  justify-items: center;
-  gap: 0;
-  text-align: center;
-}
-.landing-compact-hero .landing-hero-copy {
-  display: flex;
-  width: 100%;
-  max-width: 880px;
-  flex-direction: column;
-  align-items: center;
-}
-
-.landing-compact-hero .landing-hero h1 {
-  margin: 20px 0 15px;
-}
-.landing-compact-hero .landing-hero-copy > p {
-  max-width: 620px;
-  margin: 0 auto;
-}
-.landing-compact-hero .landing-hero-actions {
-  justify-content: center;
-  margin-top: 23px;
-  pointer-events: auto;
-}
-
-.landing-hero-copy {
-  position: relative;
-  z-index: 2;
-}
-
-
-.landing-hero h1 {
-  margin: 26px 0 22px;
-  font-size: clamp(64px, 8.5vw, 108px);
-  line-height: 0.99;
-  letter-spacing: -6px;
-  font-weight: 600;
-}
-.landing-hero h1 span {
-  font-style: normal;
-  background: linear-gradient(105deg, var(--ui-color-32c17e69aa) 4%, var(--ui-color-399e1f7e0b) 48%, var(--ui-color-8716690a3c) 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-.landing-hero-copy > p {
-  max-width: 510px;
-  color: var(--land-muted);
-  font-size: 16px;
-  line-height: 1.75;
-}
-.landing-hero-actions {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-  margin-top: 30px;
-}
-.landing-primary {
-  padding: 14px 20px;
-  font-size: 14px;
-}
-.landing-secondary {
-  font-size: 13px;
-  color: var(--ui-color-6c7c45a480);
-  transition: color 0.2s;
-}
-.landing-secondary-button {
-  padding: 14px 20px;
-  border: 1px solid var(--land-border);
-  border-radius: 12px;
-  background: var(--land-panel);
-  font-weight: 700;
-}
-.landing-secondary:hover {
-  color: var(--ui-color-d14f901611);
-}
-.landing-secondary span {
-  margin-left: 8px;
-  color: var(--ui-color-f26d673b92);
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-.landing-reveal {
-  opacity: 0;
-  transform: translateY(32px) scale(0.985);
-  filter: blur(7px);
-  transition:
-    opacity 0.9s cubic-bezier(0.2, 0.7, 0.2, 1),
-    transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1),
-    filter 0.9s ease;
-}
-.landing-reveal.is-visible {
-  opacity: 1;
-  transform: translateY(0) scale(1);
-  filter: blur(0);
-}
-
-
-@keyframes ambient-drift {
-  0% {
-    transform: translate3d(0, 0, 0) scale(1);
-  }
-  100% {
-    transform: translate3d(-70px, 95px, 0) scale(1.18);
-  }
-}
-@keyframes landing-shape-drift {
-  0% {
-    translate: 0 0;
-    rotate: var(--shape-angle);
-  }
-  12.5% {
-    translate: 5px -7px;
-    rotate: calc(var(--shape-angle) + 0.75deg);
-  }
-  25% {
-    translate: 10px -14px;
-    rotate: calc(var(--shape-angle) + 1.5deg);
-  }
-  37.5% {
-    translate: 13px -16px;
-    rotate: calc(var(--shape-angle) + 2deg);
-  }
-  50% {
-    translate: 14px -17px;
-    rotate: calc(var(--shape-angle) + 2deg);
-  }
-  62.5% {
-    translate: 8px -8px;
-    rotate: calc(var(--shape-angle) + 1deg);
-  }
-  75% {
-    translate: 2px 1px;
-    rotate: var(--shape-angle);
-  }
-  87.5% {
-    translate: -6px 8px;
-    rotate: calc(var(--shape-angle) - 1deg);
-  }
-  100% {
-    translate: 0 0;
-    rotate: var(--shape-angle);
-  }
-}
-@keyframes landing-shape-enter {
-  0% {
-    opacity: 0;
-    scale: 0.94;
-  }
-  65% {
-    opacity: 0.9;
-  }
-  100% {
-    opacity: 1;
-    scale: 1;
-  }
-}
-@keyframes landing-glow-drift {
-  from {
-    transform: translate3d(-2%, 0, 0) scale(0.94);
-  }
-  to {
-    transform: translate3d(5%, 7%, 0) scale(1.08);
-  }
-}
-@keyframes orbit-turn {
-  from {
-    rotate: 0deg;
-  }
-  to {
-    rotate: 360deg;
-  }
-}
-@keyframes core-float {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-12px);
-  }
-}
-.landing-light {
-  --land-bg: #f2f3fa;
-  --land-panel: rgba(255, 255, 255, 0.62);
-  --land-border: var(--ui-color-a9df26714c);
-  --land-text: #151725;
-  --land-muted: #64687a;
-  background: var(--ui-color-87e1a0d948);
-  color: var(--ui-color-a64e489388);
-}
-.landing-light::before {
-  background:
-    radial-gradient(
-      ellipse at 76% 12%,
-      var(--ui-color-c5ba6b6137),
-      transparent 34%
-    ),
-    radial-gradient(
-      ellipse at 13% 52%,
-      var(--ui-color-ec27ee484e),
-      transparent 32%
-    ),
-    linear-gradient(145deg, var(--ui-color-80751746fd), var(--ui-color-1286ec3ef0));
-}
-.landing-light .landing-float-shape {
-  border-color: var(--ui-color-16f60ad90e);
-  background: linear-gradient(
-    125deg,
-    var(--ui-color-e85e3e09e0),
-    var(--ui-color-1432e135b4) 55%,
-    var(--ui-color-9621486d8c)
-  );
-  box-shadow:
-    inset 0 1px 0 var(--ui-color-ac1145550c),
-    inset 0 -12px 24px var(--ui-color-0a065515e1),
-    0 18px 42px var(--ui-color-e2b4033e5b);
-}
-.landing-light .landing-float-shape::before {
-  background: linear-gradient(
-    108deg,
-    transparent 24%,
-    var(--ui-color-09fa70dc1e) 49%,
-    transparent 70%
+  return (
+    <span
+      className={`stack-icon brand-stack-icon${name === "AWS" ? " aws-brand-icon" : ""}`}
+      aria-hidden="true"
+    >
+      <img
+        src={logo}
+        alt={`${name} logo`}
+        width="24"
+        height="24"
+        loading="lazy"
+        decoding="async"
+      />
+    </span>
   );
 }
 
-.landing-light .landing-secondary {
-  color: var(--ui-color-4cc9dbd481);
-}
+const topics = libraryTopics;;
 
 
-
-
-
-
-
-
-
-@media (max-width: 900px) {
-  .landing-hero {
-    min-height: auto;
-    grid-template-columns: 1fr;
-    gap: 15px;
-    padding: 82px 0 48px;
-  }
-  .landing-hero-copy {
-    max-width: 700px;
-  }
-  
-  
-  
-  
-  
-  
-  
-}
-@media (max-width: 620px) {
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  .landing-hero {
-    width: calc(100% - 40px);
-    min-height: auto;
-    padding: 82px 0 48px;
-    gap: 0;
-  }
-  .landing-hero.landing-compact-hero {
-    min-height: auto;
-    padding: 54px 0 30px;
-  }
-  .shape-one {
-    top: 11%;
-    left: -190px;
-    width: 320px;
-    height: 88px;
-  }
-  .shape-two {
-    top: 4%;
-    left: 37%;
-    width: 190px;
-    height: 62px;
-  }
-  .shape-three {
-    top: 19%;
-    right: -200px;
-    width: 290px;
-    height: 84px;
-  }
-  .shape-four {
-    bottom: 9%;
-    left: -180px;
-    width: 300px;
-    height: 84px;
-  }
-  .shape-five {
-    right: -180px;
-    bottom: 3%;
-    width: 340px;
-    height: 94px;
-  }
-  .shape-six {
-    top: 44%;
-    left: -230px;
-    width: 320px;
-    height: 92px;
-  }
-  .shape-seven {
-    top: 47%;
-    right: -230px;
-    width: 330px;
-    height: 94px;
-  }
-  .landing-hero h1 {
-    font-size: clamp(54px, 15vw, 76px);
-    letter-spacing: -3.8px;
-    margin: 18px 0 15px;
-  }
-  .landing-hero-copy > p {
-    font-size: 14px;
-    line-height: 1.85;
-  }
-  
-  .landing-hero-actions {
-    gap: 15px;
-    flex-wrap: wrap;
-  }
-  .landing-primary {
-    padding: 13px 15px;
-    font-size: 12px;
-  }
-  .landing-secondary {
-    font-size: 11px;
-  }
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-}
-@media (prefers-reduced-motion: reduce) {
-  .landing-page *,
-  .landing-page *::before,
-  .landing-page *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    scroll-behavior: auto !important;
-    transition-duration: 0.01ms !important;
-  }
-  .landing-reveal {
-    opacity: 1;
-    transform: none;
-    filter: none;
-  }
+function formatConversationDate(value) {
+  return new Intl.DateTimeFormat(undefined, {
+    weekday: "long",
+    month: "long",
+    day: "numeric",
+    year: "numeric",
+    hour: "numeric",
+    minute: "2-digit",
+  }).format(new Date(value || Date.now()));
 }
 
-/* ==========================================================
-   FINAL REQUESTED POLISH — clean welcome, light search, history delete
-   Append-only overrides: keep all existing CloudSaathi styles above.
-   ========================================================== */
+function renderInline(text) {
+  const tokens = String(text).split(/(`[^`]+`|\*\*[^*]+\*\*|\*[^*]+\*)/g);
 
-/* Welcome area: show only the headline, supporting text and four prompts. */
+  return tokens.map((token, index) => {
+    if (token.startsWith("`") && token.endsWith("`")) {
+      return (
+        <code className="inline-code" key={index}>
+          {token.slice(1, -1)}
+        </code>
+      );
+    }
 
+    if (token.startsWith("**") && token.endsWith("**")) {
+      return <strong key={index}>{token.slice(2, -2)}</strong>;
+    }
 
-.welcome-panel {
-  justify-content: center !important;
-  text-align: center !important;
-}
+    if (token.startsWith("*") && token.endsWith("*")) {
+      return <em key={index}>{token.slice(1, -1)}</em>;
+    }
 
-.welcome-panel h1 {
-  margin-top: 0 !important;
-}
-
-.welcome-panel > p {
-  margin-left: auto !important;
-  margin-right: auto !important;
-}
-
-/* Keep the starter prompts in the requested two-column layout. */
-
-
-
-
-/* Light theme: technology search must never inherit the dark input surface. */
-.light-theme .topic-search,
-.app-shell.light-theme .topic-search {
-  background: var(--ui-color-5098ef653c) !important;
-  color: var(--ui-color-c3565a427d) !important;
-  border: 1px solid var(--ui-color-c657794965) !important;
-  box-shadow: 0 2px 10px var(--ui-color-0da8eb434f) !important;
+    return <span key={index}>{token}</span>;
+  });
 }
 
-.light-theme .topic-search::placeholder,
-.app-shell.light-theme .topic-search::placeholder {
-  color: var(--ui-color-24f7b0cdbf) !important;
-  opacity: 1;
-}
+function renderMarkdownTable(lines, key) {
+  const tableLines = lines.filter((line) => line.trim().startsWith("|"));
 
-.light-theme .topic-search:focus,
-.app-shell.light-theme .topic-search:focus {
-  background: var(--ui-color-d14f901611) !important;
-  border-color: var(--ui-color-58c76983e5) !important;
-  box-shadow: 0 0 0 3px var(--ui-color-aeecd2cbb1) !important;
-  outline: none !important;
-}
+  if (tableLines.length < 2) return null;
 
-/* Individual recent-question delete button. */
-.recent-row {
-  display: flex;
-  align-items: center;
-  gap: 3px;
-  width: 100%;
-  min-width: 0;
-  border-radius: 8px;
-}
+  const parseRow = (line) =>
+    line
+      .trim()
+      .replace(/^\|/, "")
+      .replace(/\|$/, "")
+      .split("|")
+      .map((cell) => cell.trim());
 
-.recent-row .recent-item {
-  flex: 1 1 auto;
-  width: auto;
-  min-width: 0;
-}
+  const isSeparator = (line) =>
+    /^\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?$/.test(line.trim());
 
-.recent-delete {
-  display: grid;
-  place-items: center;
-  flex: 0 0 27px;
-  width: 27px;
-  height: 27px;
-  padding: 5px;
-  border: 1px solid transparent;
-  border-radius: 7px;
-  background: transparent;
-  color: var(--ui-color-8a31d0dcd7);
-  opacity: 0;
-  pointer-events: none;
-  cursor: pointer;
-  transition:
-    opacity 0.18s ease,
-    background 0.18s ease,
-    color 0.18s ease;
-}
+  const rows = tableLines.filter((line) => !isSeparator(line)).map(parseRow);
 
-.recent-delete svg {
-  display: block;
-  width: 15px;
-  height: 15px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.7;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
+  if (rows.length < 2) return null;
 
-.recent-row:hover .recent-delete,
-.recent-row:focus-within .recent-delete {
-  opacity: 1;
-  pointer-events: auto;
-}
+  const headers = rows[0];
 
-.recent-delete:hover {
-  color: var(--ui-color-8778d86b61);
-  background: var(--ui-color-144783712a);
-  border-color: var(--ui-color-96c42672e2);
-}
+  const bodyRows = rows.slice(1);
 
-.recent-delete:focus-visible {
-  opacity: 1;
-  pointer-events: auto;
-  outline: 2px solid var(--ui-color-e8b3051361);
-  outline-offset: 2px;
-}
+  return (
+    <div className="table-scroll" key={key}>
+      <table className="answer-table">
+        <thead>
+          <tr>
+            {headers.map((cell, i) => (
+              <th key={i}>{renderInline(cell)}</th>
+            ))}
+          </tr>
+        </thead>
 
-.light-theme .recent-delete {
-  color: var(--ui-color-03492d981c);
-}
-
-.light-theme .recent-delete:hover {
-  color: var(--ui-color-e3419ee0b5);
-  background: var(--ui-color-df934e66ce);
-  border-color: var(--ui-color-7a2267963b);
-}
-
-/* Make individual delete controls usable on touch screens too. */
-@media (hover: none) {
-  .recent-delete {
-    opacity: 1;
-    pointer-events: auto;
-  }
-}
-
-/* Keep Recently Asked available in the mobile slide-out library. */
-@media (max-width: 620px) {
-  .recently-asked {
-    display: block !important;
-  }
-
-  .recent-list {
-    max-height: 100px;
-    overflow-y: auto;
-  }
-
-  .welcome-panel {
-    min-height: 0 !important;
-    padding-top: 54px !important;
-    padding-bottom: 45px !important;
-  }
-
-  
-}
-
-@media (max-width: 390px) {
-  
-}
-
-/* ==========================================================
-   LIGHT MODE FIX — Recently Asked history visibility
-   ========================================================== */
-.light-theme .recently-asked .recent-item,
-.light-theme .recent-row .recent-item {
-  color: var(--ui-color-c3565a427d) !important;
-  opacity: 1 !important;
-}
-
-.light-theme .recently-asked .recent-item:hover,
-.light-theme .recent-row .recent-item:hover {
-  color: var(--ui-color-092bc2f00c) !important;
-  background: var(--ui-color-92cc660924) !important;
-}
-
-.light-theme .recently-asked .recent-dot,
-.light-theme .recent-row .recent-dot {
-  background: var(--ui-color-787444d99a) !important;
-  opacity: 1 !important;
-}
-
-.light-theme .recent-delete {
-  color: var(--ui-color-f4111bd9fb) !important;
-  opacity: 1;
-}
-
-.light-theme .recent-delete:hover {
-  color: var(--ui-color-c87cf95a97) !important;
-  background: var(--ui-color-def2028f63) !important;
-}
-
-/* ==========================================================
-   COMPOSER FOOTER BLEND + CLOUDSAATHI PLACEHOLDER
-   ========================================================== */
-/* Keep the entire chat workspace one continuous surface. */
-html,
-body,
-#root {
-  background-color: var(--ui-color-271e667bf2) !important;
-}
-.chat-main {
-  background:
-    radial-gradient(ellipse at 50% 78%, var(--ui-color-4779e5df57), transparent 48%),
-    var(--ui-color-271e667bf2) !important;
-}
-.chat-scroll {
-  background: transparent !important;
-}
-.chat-main > .composer {
-  background: var(--ui-color-50ae7a5140) !important;
-}
-
-/* Light theme uses one consistent pale background instead. */
-.light-theme,
-.light-theme body,
-.light-theme #root,
-.light-theme .app-shell,
-.light-theme .chat-main {
-  background: var(--ui-color-b344650015) !important;
-}
-.light-theme .chat-scroll {
-  background: transparent !important;
-}
-
-/* Slightly brighter placeholder for readability. */
-.chat-main > .composer textarea::placeholder {
-  color: var(--ui-color-98b9c01d66) !important;
-  opacity: 1 !important;
-}
-.light-theme .chat-main > .composer textarea::placeholder {
-  color: var(--ui-color-ec7209e162) !important;
-  opacity: 1 !important;
-}
-
-/* ==========================================================
-   SCROLL PERFORMANCE PATCH — prevent smooth-scroll lag/jumps
-   ========================================================== */
-/* Let the browser scroll immediately instead of animating every wheel tick. */
-.chat-scroll {
-  scroll-behavior: auto !important;
-  overflow-anchor: auto !important;
-  overscroll-behavior-y: contain;
-  -webkit-overflow-scrolling: touch;
-}
-
-/* Avoid expensive blur/compositing while the chat content is moving. */
-.chat-main > .composer {
-  backdrop-filter: blur(10px) !important;
-  -webkit-backdrop-filter: blur(10px) !important;
-}
-.topbar {
-  backdrop-filter: blur(8px) !important;
-  -webkit-backdrop-filter: blur(8px) !important;
-}
-
-/* Keep chat text stable: no transform/filter animation on message blocks. */
-.messages,
-.message-row,
-.message-content,
-.message-bubble {
-  transform: none !important;
-  filter: none !important;
-  animation: none !important;
-  scroll-margin-block: 12px;
-}
-
-/* Lighter scroll-reveal: retain a subtle fade, remove blur and scaling. */
-.landing-reveal {
-  filter: none !important;
-  transform: translateY(12px) !important;
-  transition:
-    opacity 0.35s ease,
-    transform 0.35s ease !important;
-  will-change: auto !important;
-}
-.landing-reveal.is-visible {
-  filter: none !important;
-  transform: none !important;
-}
-
-html:has(.landing-page) {
-  scroll-behavior: smooth;
-}
-.landing-page #experience,
-.landing-page #toolkit,
-.landing-page #journey {
-  scroll-margin-top: 82px;
-}
-
-
-.landing-page .landing-secondary,
-.landing-page .landing-secondary span {
-  transition:
-    color 0.2s ease,
-    border-color 0.2s ease,
-    background-color 0.2s ease,
-    transform 0.2s ease;
-}
-.landing-page .landing-secondary span {
-  display: inline-block;
-}
-.landing-page button:active,
-.landing-page a:active {
-  transform: scale(0.97) !important;
-}
-.landing-page button:focus-visible,
-.landing-page a:focus-visible {
-  outline: 2px solid var(--ui-color-8bcc91f744);
-  outline-offset: 4px;
-}
-@media (hover: hover) {
-  .landing-page .landing-motion-field .landing-float-shape:hover {
-    animation-play-state: paused;
-    border-color: var(--ui-color-da951ac313);
-    box-shadow:
-      inset 0 1px 0 var(--ui-color-d04678e84f),
-      inset 0 -12px 24px var(--ui-color-573c7494a1),
-      0 28px 64px var(--ui-color-9bfa24504e),
-      0 0 32px var(--ui-color-919e39b66a);
-    filter: brightness(1.18);
-    transform: translate3d(0, 0, 18px) rotateX(7deg) scale(1.05);
-  }
-  .landing-page .landing-motion-field .landing-float-shape:hover::before {
-    opacity: 1;
-    transform: translateX(100%);
-  }
-  
-  
-  .landing-page .landing-secondary:hover span {
-    transform: translateX(4px);
-  }
-  
-  
-  
-  
-  
-}
-@media (hover: hover) {
-  
-}
-
-/* Reduce costly perpetual effects on lower-powered devices. */
-@media (max-width: 900px), (prefers-reduced-motion: reduce) {
-  .landing-ambient {
-    animation: none !important;
-  }
-  .landing-page::before {
-    position: absolute !important;
-  }
-  
-}
-@media (prefers-reduced-motion: reduce) {
-  html:has(.landing-page) {
-    scroll-behavior: auto !important;
-  }
-  .landing-motion-field::before,
-  .landing-motion-field::after,
-  .landing-float-shape {
-    animation: none !important;
-  }
-  .landing-float-shape {
-    opacity: 1 !important;
-    scale: 1 !important;
-  }
-  .landing-page button:active,
-.landing-page a:active,
-.landing-page .landing-motion-field .landing-float-shape:hover {
-    transform: none !important;
-  }
-}
-
-.landing-page .landing-compact-hero .landing-hero-copy > h1,
-.landing-page .landing-compact-hero .landing-hero-copy > p,
-.landing-page .landing-compact-hero .landing-hero-copy > .landing-hero-actions {
-  opacity: 0;
-  transform: translateY(14px);
-  transition:
-    opacity 0.55s ease,
-    transform 0.55s cubic-bezier(0.2, 0.7, 0.2, 1);
-}
-.landing-page
-  .landing-compact-hero
-  .landing-hero-copy.is-visible
-  > h1,
-.landing-page
-  .landing-compact-hero
-  .landing-hero-copy.is-visible
-  > p,
-.landing-page
-  .landing-compact-hero
-  .landing-hero-copy.is-visible
-  > .landing-hero-actions {
-  opacity: 1;
-  transform: translateY(0);
-}
-.landing-page .landing-compact-hero .landing-hero-copy.is-visible > h1 {
-  transition-delay: 0.08s;
-}
-.landing-page .landing-compact-hero .landing-hero-copy.is-visible > p {
-  transition-delay: 0.2s;
-}
-.landing-page
-  .landing-compact-hero
-  .landing-hero-copy.is-visible
-  > .landing-hero-actions {
-  transition-delay: 0.32s;
-}
-.landing-page .landing-compact-hero .landing-primary {
-  position: relative;
-  overflow: hidden;
-}
-.landing-page .landing-compact-hero .landing-primary::after {
-  content: "";
-  position: absolute;
-  inset: -35% auto -35% -45%;
-  width: 35%;
-  background: linear-gradient(
-    90deg,
-    transparent,
-    var(--ui-color-578990061d),
-    transparent
+        <tbody>
+          {bodyRows.map((row, ri) => (
+            <tr key={ri}>
+              {headers.map((_, ci) => (
+                <td key={ci}>{renderInline(row[ci] || "")}</td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
   );
-  opacity: 0;
-  transform: skewX(-20deg);
-  pointer-events: none;
 }
-.landing-page .landing-compact-hero .landing-primary span {
-  display: inline-block;
-  transition: transform 0.2s ease;
-}
-@media (hover: hover) {
-  .landing-page .landing-compact-hero .landing-primary:hover::after {
-    animation: landing-button-sheen 0.75s ease-out;
-  }
-  .landing-page .landing-compact-hero .landing-primary:hover span {
-    transform: translate(3px, -2px);
-  }
-}
-@keyframes landing-button-sheen {
-  0% {
-    opacity: 0;
-    transform: translateX(0) skewX(-20deg);
-  }
-  25% {
-    opacity: 1;
-  }
-  100% {
-    opacity: 0;
-    transform: translateX(430%) skewX(-20deg);
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .landing-page .landing-compact-hero .landing-hero-copy > h1,
-  .landing-page .landing-compact-hero .landing-hero-copy > p,
-  .landing-page
-    .landing-compact-hero
-    .landing-hero-copy
-    > .landing-hero-actions,
-  .landing-page .landing-compact-hero .landing-primary span {
-    opacity: 1;
-    transform: none;
-    transition: none;
-  }
-  .landing-page .landing-compact-hero .landing-primary::after {
-    animation: none !important;
-  }
-}
-
-/* Avoid layout shifts when scrollbars appear/disappear. */
-.chat-scroll,
-.topics-scroll,
-.recent-list {
-  scrollbar-gutter: stable;
-}
-
-/* Stable conversation scrolling */
-.chat-scroll {
-  overflow-y: auto;
-  overflow-x: hidden;
-  scroll-behavior: auto !important;
-  overscroll-behavior-y: contain;
-  overflow-anchor: auto;
-}
-
-/* Prevent message content from shifting while scrolling */
-.messages,
-.message-row,
-.message-content,
-.message-bubble {
-  scroll-margin-top: 16px;
-}
-
-/* Keep welcome content stable before the first message */
-.welcome-panel {
-  transform: none;
-  animation: none;
-}
-
-/* Avoid layout shifts from animated message transforms */
-.message-row {
-  animation: none;
-  transform: none;
-}
-
-/* ==========================================================
-   FINAL CHAT SCROLL STABILITY OVERRIDE
-   ========================================================== */
-.chat-scroll {
-  scroll-behavior: auto !important;
-  overflow-anchor: none !important;
-  overscroll-behavior-y: contain !important;
-}
-
-/* Prevent message content from animating or shifting during scrolling. */
-.chat-scroll .messages,
-.chat-scroll .message-row,
-.chat-scroll .message-content,
-.chat-scroll .message-bubble {
-  animation: none !important;
-  transform: none !important;
-  filter: none !important;
-}
-
-/* Keep the welcome panel static until the first message is sent. */
-.chat-scroll .welcome-panel {
-  animation: none !important;
-  transform: none !important;
-}
-
-/* Landing-to-mentor transition: fade without shifting the layout. */
-.landing-page.is-exiting {
-  pointer-events: none;
-  animation: cloudsaathiLandingExit 320ms ease-in both;
-  will-change: opacity;
-}
-
-@keyframes cloudsaathiLandingExit {
-  from {
-    opacity: 1;
-  }
-  to {
-    opacity: 0;
-  }
-}
-
-.app-shell.home-entering {
-  animation: cloudsaathiWorkspaceEnter 420ms ease-out both;
-}
-
-@keyframes cloudsaathiWorkspaceEnter {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
-}
-
-.app-shell.home-entering > .sidebar {
-  animation: workspace-sidebar-in 460ms cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
-.app-shell.home-entering .topbar {
-  animation: workspace-content-in 420ms cubic-bezier(0.22, 1, 0.36, 1) 60ms
-    both;
-}
-
-.app-shell.home-entering .welcome-panel {
-  animation: workspace-content-in 460ms cubic-bezier(0.22, 1, 0.36, 1) 130ms
-    both;
-}
-
-.app-shell.home-entering .composer {
-  animation: workspace-content-in 460ms cubic-bezier(0.22, 1, 0.36, 1) 200ms
-    both;
-}
-
-@keyframes workspace-sidebar-in {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
-}
-
-@keyframes workspace-content-in {
-  from {
-    opacity: 0;
-    transform: translateY(8px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@media (hover: hover) {
-  .landing-page .landing-primary:active,
-  .landing-page .landing-secondary-button:active {
-    transform: scale(0.98);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .landing-page.is-exiting,
-  .app-shell.home-entering,
-  .app-shell.home-entering .topbar,
-  .app-shell.home-entering .welcome-panel,
-  .app-shell.home-entering .composer,
-  .app-shell.home-entering > .sidebar,
-  .app-shell.home-entering .chat-scroll,
-  .landing-page .landing-primary:active,
-  .landing-page .landing-secondary-button:active {
-    animation: none !important;
-    filter: none !important;
-    transform: none !important;
-  }
-}
-
-/* CloudSaathi premium monochrome logo refresh */
-
-
-.brand-mark,
-.boot-logo {
-  background: transparent !important;
-  border-color: transparent !important;
-  box-shadow: none !important;
-}
-.brand-mark {
-  width: 42px !important;
-  height: 42px !important;
-}
-
-
-
-
-
-.boot-logo {
-  width: 54px !important;
-  height: 54px !important;
-}
-
-
-.cloudsaathi-wordmark,
-.brand-copy strong {
-  font-family: inherit !important;
-  font-weight: 700 !important;
-  letter-spacing: -0.45px !important;
-}
-.cloudsaathi-wordmark span,
-.brand-copy strong::after {
-  color: var(--ui-color-26fb22bc97) !important;
-}
-.brand-copy strong::after {
-  content: ".";
-}
-.brand-copy strong.cloudsaathi-wordmark::after {
-  content: none;
-}
-.brand-copy strong {
-  font-size: 21px !important;
-  line-height: 1 !important;
-}
-.brand-copy strong.cloudsaathi-wordmark > span {
-  display: inline !important;
-  margin: 0 !important;
-  font-size: inherit !important;
-  line-height: inherit !important;
-  color: var(--ui-color-26fb22bc97) !important;
-}
-
-
-.boot-brand h1 {
-  font-family: inherit !important;
-  font-weight: 700 !important;
-}
-@media (max-width: 620px) {
-  .brand-copy strong {
-    font-size: 20px !important;
-  }
-  
-  
-}
-
-/* Make CloudSaathi logo visible in light mode */
-
-
-.app-shell .topbar {
-  border-bottom: 0 !important;
-}
-
-/* Minimal welcome view */
-.welcome-panel {
-  min-height: calc(100% - 12px) !important;
-  justify-content: center !important;
-  padding: 20px 0 40px !important;
-}
-
-.welcome-panel h1 {
-  margin: 0 0 12px !important;
-  width: fit-content;
-  max-width: 760px;
-  color: transparent !important;
-  background: linear-gradient(
-    115deg,
-    var(--ui-color-2caded3ee3) 5%,
-    var(--ui-color-7cc3edb16c) 48%,
-    var(--ui-color-d98a15bd98) 100%
-  ) !important;
-  background-clip: text !important;
-  -webkit-background-clip: text !important;
-  -webkit-text-fill-color: transparent !important;
-  filter: drop-shadow(0 10px 28px rgba(117, 105, 190, 0.1));
-  font-size: clamp(38px, 4vw, 52px) !important;
-  line-height: 1.12 !important;
-  letter-spacing: -1.8px !important;
-  font-weight: 500 !important;
-  text-align: center !important;
-}
-
-.welcome-panel > p {
-  margin: 0 auto !important;
-  color: var(--ui-color-4318147547) !important;
-  font-size: 14px !important;
-  font-style: italic;
-  line-height: 1.6 !important;
-  text-align: center !important;
-}
-
-
-
-.light-theme .welcome-panel h1 {
-  color: transparent !important;
-  background: linear-gradient(
-    115deg,
-    var(--ui-color-3668715ed6) 5%,
-    var(--ui-color-d175ec58d6) 48%,
-    var(--ui-color-81265ad55c) 100%
-  ) !important;
-  background-clip: text !important;
-  -webkit-background-clip: text !important;
-  -webkit-text-fill-color: transparent !important;
-}
-
-@media (max-width: 620px) {
-  .welcome-panel {
-    padding: 16px 0 28px !important;
-  }
-
-  .welcome-panel h1 {
-    font-size: 34px !important;
-  }
-
-  .welcome-panel > p {
-    font-size: 12px !important;
-  }
-}
-
-.chat-main > .composer {
-  display: flex !important;
-  flex-direction: column !important;
-  gap: 9px !important;
-  height: auto !important;
-  min-height: 0 !important;
-  padding: 13px !important;
-  transition:
-    border-color 0.2s ease,
-    box-shadow 0.2s ease,
-    background 0.2s ease !important;
-}
-
-.chat-main > .composer.is-dragging {
-  border-color: var(--ui-color-0041f59d03) !important;
-  background: var(--ui-color-bcf961103f) !important;
-}
-
-.hidden-file-input {
-  display: none !important;
-}
-
-.composer-input-row {
-  display: grid;
-  grid-template-columns: 38px minmax(0, 1fr) 40px;
-  align-items: end;
-  gap: 8px;
-  min-width: 0;
-}
-
-.composer-add-menu {
-  position: relative;
-  align-self: end;
-}
-
-.composer-add-button {
-  display: grid;
-  place-items: center;
-  width: 36px;
-  height: 36px;
-  padding: 0;
-  border: 1px solid var(--ui-color-536e662fd2);
-  border-radius: 12px;
-  background: var(--ui-color-05a7ad3542);
-  color: var(--ui-color-824dae00bd);
-  cursor: pointer;
-  transition:
-    color 0.18s ease,
-    background 0.18s ease,
-    border-color 0.18s ease,
-    transform 0.18s ease;
-}
-
-.composer-add-button:disabled {
-  opacity: 0.45;
-  cursor: not-allowed;
-}
-
-.composer-add-button:not(:disabled):hover,
-.composer-add-button.is-open {
-  border-color: var(--ui-color-be0e9fe9bf);
-  background: var(--ui-color-49ff4e2096);
-  color: var(--ui-color-498d990ea2);
-}
-
-.composer-add-button:not(:disabled):active {
-  transform: scale(0.94);
-}
-
-.composer-plus-icon {
-  width: 18px;
-  height: 18px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.8;
-  stroke-linecap: round;
-  transition: transform 0.2s ease;
-}
-
-.composer-add-button.is-open .composer-plus-icon {
-  transform: rotate(45deg);
-}
-
-.composer-upload-menu {
-  position: absolute;
-  bottom: calc(100% + 10px);
-  left: 0;
-  z-index: 20;
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-  width: min(250px, calc(100vw - 40px));
-  padding: 6px;
-  border: 1px solid var(--ui-color-ddaf538ba5);
-  border-radius: 13px;
-  background: var(--ui-color-3723b4793d);
-  box-shadow: 0 16px 38px var(--ui-color-f427894e48);
-  animation: upload-menu-enter 160ms ease-out both;
-}
-
-.composer-upload-menu[hidden] {
-  display: none;
-}
-
-.composer-upload-option {
-  display: flex;
-  align-items: center;
-  gap: 11px;
-  width: 100%;
-  min-height: 48px;
-  padding: 7px 9px;
-  border: 0;
-  border-radius: 9px;
-  background: transparent;
-  color: var(--ui-color-9de2ed9c50);
-  text-align: left;
-  cursor: pointer;
-  transition:
-    background 0.18s ease,
-    color 0.18s ease;
-}
-
-.composer-upload-option:hover,
-.composer-upload-option:focus-visible {
-  background: var(--ui-color-909b346e50);
-  color: var(--ui-color-52c02f35d1);
-}
-
-.composer-upload-option .upload-icon {
-  flex: 0 0 auto;
-  width: 20px;
-  height: 20px;
-  color: var(--ui-color-965c2ea47f);
-}
-
-.composer-upload-option > span {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  min-width: 0;
-}
-
-.composer-upload-option strong {
-  font-size: 12px;
-  font-weight: 600;
-}
-
-.composer-upload-option small {
-  color: var(--ui-color-f7c9bd9530);
-  font-size: 10px;
-}
-
-@keyframes upload-menu-enter {
-  from {
-    opacity: 0;
-    transform: translateY(4px) scale(0.98);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
-}
-
-.upload-icon {
-  width: 17px;
-  height: 17px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.65;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  transform-origin: center;
-}
-
-.image-upload-action:not(:disabled):hover .upload-icon {
-  animation: image-upload-pop 420ms cubic-bezier(0.2, 0.8, 0.2, 1);
-}
-
-.file-upload-action:not(:disabled):hover .upload-icon {
-  animation: file-upload-lift 420ms cubic-bezier(0.2, 0.8, 0.2, 1);
-}
-
-@keyframes image-upload-pop {
-  0%,
-  100% {
-    transform: translateY(0) scale(1);
-  }
-  45% {
-    transform: translateY(-2px) scale(1.12);
-  }
-}
-
-@keyframes file-upload-lift {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-2px);
-  }
-}
-
-.chat-main > .composer textarea {
-  width: 100% !important;
-  min-width: 0;
-  min-height: 34px !important;
-  max-height: 160px !important;
-  height: auto !important;
-  padding: 7px 5px !important;
-  overflow-y: hidden;
-  resize: none !important;
-  align-self: end;
-  line-height: 1.55 !important;
-}
-
-.send-icon {
-  display: block;
-  width: 18px;
-  height: 18px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.7;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.pending-attachments,
-.sent-attachments {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 7px;
-  min-width: 0;
-}
-
-.pending-attachment,
-.sent-attachment {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  min-width: 0;
-  max-width: min(100%, 300px);
-  padding: 5px 8px;
-  border: 1px solid var(--ui-color-08e65743d4);
-  border-radius: 11px;
-  background: var(--ui-color-05a7ad3542);
-  color: var(--ui-color-2753c8968c);
-}
-
-.pending-attachment img,
-.sent-attachment img {
-  display: block;
-  flex: 0 0 auto;
-  width: 34px;
-  height: 34px;
-  border-radius: 7px;
-  background: var(--ui-color-99926328f5);
-  object-fit: cover;
-}
-
-.pending-attachment > svg,
-.sent-attachment > svg {
-  flex: 0 0 auto;
-  width: 20px;
-  height: 20px;
-  fill: none;
-  stroke: var(--ui-color-824dae00bd);
-  stroke-width: 1.6;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.pending-attachment > span,
-.sent-attachment > span {
-  overflow: hidden;
-  font-size: 10px;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.pending-attachment > small,
-.sent-attachment > small {
-  flex: 0 0 auto;
-  color: var(--ui-color-ec7209e162);
-  font-size: 9px;
-}
-
-.sent-attachments {
-  margin-top: 9px;
-}
-
-.remove-attachment {
-  display: grid;
-  flex: 0 0 auto;
-  place-items: center;
-  width: 23px;
-  height: 23px;
-  padding: 0;
-  border: 0;
-  border-radius: 50%;
-  background: var(--ui-color-b3a3e8cf62);
-  color: var(--ui-color-2b4fb0d064);
-  font-size: 16px;
-  line-height: 1;
-  cursor: pointer;
-  transition:
-    background 0.18s ease,
-    color 0.18s ease,
-    transform 0.18s ease;
-}
-
-.remove-attachment:hover {
-  background: var(--ui-color-bcfd403eff);
-  color: var(--ui-color-75bc5edb27);
-  transform: scale(1.06);
-}
-
-.composer-footer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  min-height: 15px;
-}
-
-
-
-
-
-
-
-.upload-status {
-  flex: 0 0 auto;
-  color: var(--ui-color-824dae00bd);
-  font-size: 10px;
-}
-
-.attachment-error {
-  margin: 0;
-  color: var(--ui-color-5edd2e45ff);
-  font-size: 11px;
-  line-height: 1.4;
-}
-
-.composer-drop-message {
-  position: absolute;
-  inset: 5px;
-  z-index: 3;
-  display: grid;
-  place-items: center;
-  border: 1px dashed var(--ui-color-5a5b9b642c);
-  border-radius: 14px;
-  background: var(--ui-color-02b8ab9fe7);
-  color: var(--ui-color-6561fb7edf);
-  font-size: 13px;
-  pointer-events: none;
-}
-
-.light-theme .composer-add-button {
-  border-color: var(--ui-color-d139f111ea);
-  background: var(--ui-color-1c9654aab0);
-  color: var(--ui-color-a9402e23cf);
-}
-
-.light-theme .composer-add-button:not(:disabled):hover,
-.light-theme .composer-add-button.is-open {
-  border-color: var(--ui-color-d1a8eed704);
-  background: var(--ui-color-79e6fc6b84);
-  color: var(--ui-color-3c04007e40);
-}
-
-.light-theme .composer-upload-menu {
-  border-color: var(--ui-color-d81378d399);
-  background: var(--ui-color-30cb8c28d1);
-  box-shadow: 0 16px 38px var(--ui-color-e8acf30c36);
-}
-
-.light-theme .composer-upload-option {
-  color: var(--ui-color-4b85247bd4);
-}
-
-.light-theme .composer-upload-option:hover,
-.light-theme .composer-upload-option:focus-visible {
-  background: var(--ui-color-9041ef7c5d);
-  color: var(--ui-color-0766d18368);
-}
-
-.light-theme .composer-upload-option .upload-icon {
-  color: var(--ui-color-50432ede09);
-}
-
-.light-theme .composer-upload-option small {
-  color: var(--ui-color-bd7b780aff);
-}
-
-
-
-.light-theme .pending-attachment,
-.light-theme .sent-attachment {
-  border-color: var(--ui-color-6fa375581d);
-  background: var(--ui-color-590f5328b6);
-  color: var(--ui-color-ce014bac6f);
-}
-
-.light-theme .pending-attachment > svg,
-.light-theme .sent-attachment > svg {
-  stroke: var(--ui-color-50432ede09);
-}
-
-.light-theme .pending-attachment > small,
-.light-theme .sent-attachment > small {
-  color: var(--ui-color-768c9213e6);
-}
-
-.light-theme .remove-attachment {
-  background: var(--ui-color-f84e72656e);
-  color: var(--ui-color-01a841d939);
-}
-
-.light-theme .composer-drop-message {
-  background: var(--ui-color-7ffce7eafe);
-  color: var(--ui-color-3c04007e40);
-}
-
-@media (max-width: 520px) {
-  .chat-main > .composer {
-    padding: 10px !important;
-  }
-
-  .composer-input-row {
-    grid-template-columns: 36px minmax(0, 1fr) 36px;
-    gap: 5px;
-  }
-
-  .composer-add-button {
-    width: 34px;
-    height: 34px;
-  }
-
-  
-
-  .composer-footer {
-    gap: 5px;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .composer-add-button,
-  .remove-attachment {
-    transition: none !important;
-    transform: none !important;
-  }
-
-  .composer-plus-icon,
-  .upload-icon,
-  .composer-upload-menu {
-    animation: none !important;
-    transition: none !important;
-  }
-}
-
-
-/* Expandable Mermaid diagram lightbox */
-.mermaid-card-actions,
-.diagram-lightbox-actions {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.mermaid-expand-button {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-}
-
-.mermaid-diagram {
-  cursor: zoom-in;
-  border-radius: 0 0 10px 10px;
-  transition: background 180ms ease;
-}
-
-.mermaid-diagram:hover {
-  background: var(--ui-color-c7275c1819);
-}
-
-.mermaid-diagram:focus-visible,
-.mermaid-expand-button:focus-visible,
-.diagram-lightbox button:focus-visible {
-  outline: 2px solid var(--blue, var(--ui-color-1f67123d2f));
-  outline-offset: 3px;
-}
-
-.diagram-lightbox {
-  position: fixed;
-  inset: 0;
-  z-index: 10000;
-  display: grid;
-  place-items: center;
-  padding: clamp(12px, 3vw, 36px);
-  background: var(--ui-color-36a3e8005f);
-  -webkit-backdrop-filter: blur(18px) saturate(135%);
-  backdrop-filter: blur(18px) saturate(135%);
-  animation: diagram-lightbox-fade-in 180ms ease-out both;
-}
-
-.diagram-lightbox-panel {
-  display: flex;
-  flex-direction: column;
-  width: min(1500px, 100%);
-  height: min(92dvh, 1000px);
-  min-height: 260px;
-  overflow: hidden;
-  border: 1px solid var(--ui-color-ab9267bc9a);
-  border-radius: 18px;
-  background: var(--ui-color-dfdd26bdf8);
-  box-shadow:
-    0 30px 100px var(--ui-color-77efbed66a),
-    inset 0 1px 0 var(--ui-color-7408cbcebd);
-  -webkit-backdrop-filter: blur(24px);
-  backdrop-filter: blur(24px);
-  animation: diagram-lightbox-rise-in 220ms ease-out both;
-}
-
-.diagram-lightbox-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  flex: 0 0 auto;
-  padding: 14px 18px;
-  border-bottom: 1px solid var(--ui-color-4548d312ca);
-  background: var(--ui-color-84240675b8);
-}
-
-.diagram-lightbox-header > div:first-child {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  min-width: 0;
-}
-
-.diagram-lightbox-header strong {
-  color: var(--ui-color-5835693a2e);
-  font-size: 13px;
-}
-
-.diagram-lightbox-header span {
-  color: var(--ui-color-14ba587ae3);
-  font-size: 11px;
-}
-
-.diagram-lightbox-actions button {
-  min-height: 34px;
-  padding: 6px 11px;
-  border: 1px solid var(--ui-color-15f7b6d301);
-  border-radius: 8px;
-  background: var(--ui-color-4255a1d787);
-  color: var(--ui-color-14493b7567);
-  font-size: 12px;
-}
-
-.diagram-lightbox-actions button:hover {
-  border-color: var(--ui-color-e13b5abd81);
-  background: var(--ui-color-0955bad2a3);
-}
-
-.diagram-lightbox-actions .diagram-lightbox-close {
-  width: 34px;
-  padding: 0;
-  font-size: 23px;
-  line-height: 1;
-}
-
-.diagram-lightbox-content {
-  display: grid;
-  flex: 1 1 auto;
-  min-height: 0;
-  place-items: center;
-  overflow: auto;
-  padding: clamp(14px, 3vw, 36px);
-  background:
-    radial-gradient(ellipse at 50% 0%, var(--ui-color-277d30b4f5), transparent 62%),
-    var(--ui-color-c63d9d2a87);
-}
-
-.diagram-lightbox-content svg {
-  display: block;
-  width: auto;
-  height: auto;
-  max-width: 100%;
-  max-height: 100%;
-  margin: auto;
-}
-
-@keyframes diagram-lightbox-fade-in {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-
-@keyframes diagram-lightbox-rise-in {
-  from { opacity: 0; transform: translateY(10px) scale(0.985); }
-  to { opacity: 1; transform: translateY(0) scale(1); }
-}
-
-@media (max-width: 640px) {
-  .diagram-lightbox {
-    padding: 8px;
-  }
-
-  .diagram-lightbox-panel {
-    width: 100%;
-    height: 94dvh;
-    border-radius: 13px;
-  }
-
-  .diagram-lightbox-header {
-    padding: 11px;
-  }
-
-  .diagram-lightbox-header span {
-    max-width: 145px;
-    line-height: 1.35;
-  }
-
-  .diagram-lightbox-actions {
-    gap: 5px;
-  }
-
-  .diagram-lightbox-actions button {
-    padding: 6px 8px;
-  }
-
-  .diagram-lightbox-content {
-    padding: 10px;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .diagram-lightbox,
-  .diagram-lightbox-panel {
-    animation: none;
-  }
-}
-
-
-
-/* Helmora diagram viewer — deterministic sizing and isolated full-screen layer */
-.mermaid-card { min-width: 0; }
-.mermaid-diagram { display: block; max-width: 100%; overflow: hidden; padding: 18px; cursor: zoom-in; }
-.mermaid-diagram svg { display: block; width: 100% !important; max-width: 100% !important; height: auto !important; max-height: 560px; margin: 0 auto; }
-.diagram-lightbox { position: fixed !important; inset: 0 !important; z-index: 2147483000 !important; display: grid; place-items: center; padding: clamp(10px, 2vw, 28px); background: var(--ui-color-8ae4495234); -webkit-backdrop-filter: blur(22px) saturate(145%); backdrop-filter: blur(22px) saturate(145%); }
-.diagram-lightbox-panel { display: flex; flex-direction: column; width: min(1600px, 100%); height: min(94dvh, 1100px); min-height: 280px; overflow: hidden; border: 1px solid var(--ui-color-4a3b64d113); border-radius: 18px; background: var(--ui-color-caceb224cf); box-shadow: 0 32px 110px var(--ui-color-cfa90cede5), inset 0 1px 0 var(--ui-color-bdbe0baeec); }
-.diagram-lightbox-header { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex: 0 0 auto; padding: 13px 18px; border-bottom: 1px solid var(--ui-color-76e75a2d0c); background: linear-gradient(110deg, var(--ui-color-ca39a011e7), var(--ui-color-a390fa3091)); }
-.diagram-viewer-title { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
-.diagram-viewer-title strong { color: var(--ui-color-6db88f56e0); font-size: 14px; }
-.diagram-viewer-title span { color: var(--ui-color-1a0320fbc9); font-size: 11px; }
-.diagram-lightbox-actions { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 8px; }
-.diagram-lightbox-actions button { min-height: 34px; padding: 6px 11px; border: 1px solid var(--ui-color-be0715a0c3); border-radius: 8px; background: var(--ui-color-7ecb19daa3); color: var(--ui-color-fcea9412a8); font-size: 12px; cursor: pointer; }
-.diagram-lightbox-actions button:hover { border-color: var(--ui-color-1f67123d2f); background: var(--ui-color-708888f4c1); }
-.diagram-zoom-controls { display: flex; align-items: center; gap: 5px; padding: 3px; border: 1px solid var(--ui-color-41a7d5e0cb); border-radius: 10px; background: var(--ui-color-9fc7d209d2); }
-.diagram-zoom-controls button { min-width: 32px; min-height: 29px; padding: 3px 8px; }
-.diagram-zoom-level { min-width: 44px; color: var(--ui-color-5ed76554fc); font-size: 11px; text-align: center; font-variant-numeric: tabular-nums; }
-.diagram-lightbox-content { display: block; flex: 1 1 auto; min-width: 0; min-height: 0; overflow: auto; padding: clamp(18px, 3vw, 42px); background: radial-gradient(ellipse at 50% 0%, var(--ui-color-be0ff7a5fb), transparent 65%), var(--ui-color-cde124d523); overscroll-behavior: contain; }
-.diagram-zoom-canvas { display: grid; width: max-content; min-width: 100%; min-height: 100%; place-items: center; transform-origin: top left; }
-.diagram-zoom-canvas svg { display: block; width: auto !important; max-width: none !important; height: auto !important; max-height: none !important; overflow: visible; }
-.diagram-viewer-footer { flex: 0 0 auto; padding: 8px 14px; border-top: 1px solid var(--ui-color-08cefe4ba6); color: var(--ui-color-68c704eb7b); background: var(--ui-color-1d817622eb); font-size: 10px; text-align: center; }
-.diagram-lightbox button:focus-visible, .mermaid-expand-button:focus-visible { outline: 2px solid var(--ui-color-1f67123d2f); outline-offset: 3px; }
-@media (max-width: 700px) { .diagram-lightbox { padding: 6px; } .diagram-lightbox-panel { width: 100%; height: 96dvh; border-radius: 12px; } .diagram-lightbox-header { align-items: flex-start; padding: 10px; } .diagram-lightbox-actions { gap: 5px; } .diagram-lightbox-actions button { padding: 5px 7px; } .diagram-zoom-controls { gap: 2px; } .diagram-zoom-controls button { min-width: 28px; } .diagram-lightbox-content { padding: 14px; } }
-@media (prefers-reduced-motion: reduce) { .diagram-lightbox { animation: none !important; } }
-
-
-
-/* ==========================================================
-   HELMORA COMPOSER — ChatGPT-inspired compact pill layout
-   Keeps attachment menu, multiline input, keyboard behavior,
-   and a live generation/stop control.
-   ========================================================== */
-.chat-main > .composer {
-  position: relative !important;
-  display: flex !important;
-  flex-direction: column !important;
-  gap: 5px !important;
-  width: min(100%, 980px) !important;
-  min-height: 0 !important;
-  height: auto !important;
-  margin: 12px auto 16px !important;
-  padding: 9px 12px 7px !important;
-  border: 1px solid var(--ui-color-afd28595aa) !important;
-  border-radius: 999px !important;
-  background: var(--ui-color-f415e0033d) !important;
-  box-shadow: 0 2px 12px var(--ui-color-bacd6d4d42) !important;
-  transition: border-color 180ms ease, background 180ms ease, box-shadow 180ms ease !important;
-}
-
-.chat-main > .composer:focus-within {
-  border-color: var(--ui-color-09e1e8d24d) !important;
-  background: var(--ui-color-1a99aa4d44) !important;
-  box-shadow: 0 0 0 3px var(--ui-color-7ef9eb4aa9), 0 8px 28px var(--ui-color-41d185bdf1) !important;
-}
-
-.composer-input-row {
-  display: grid !important;
-  grid-template-columns: 42px minmax(0, 1fr) 44px !important;
-  align-items: center !important;
-  gap: 9px !important;
-  min-width: 0 !important;
-}
-
-.composer-add-menu {
-  align-self: center !important;
-}
-
-.composer-add-button {
-  width: 40px !important;
-  height: 40px !important;
-  border-radius: 50% !important;
-  border: 1px solid var(--ui-color-0634c16ca5) !important;
-  background: var(--ui-color-53fc295c4e) !important;
-  color: var(--ui-color-26f8865d9f) !important;
-}
-
-.composer-add-button:not(:disabled):hover,
-.composer-add-button.is-open {
-  border-color: var(--ui-color-b58688c0ba) !important;
-  background: var(--ui-color-661e9ea7f5) !important;
-  color: var(--ui-color-d14f901611) !important;
-}
-
-.composer-plus-icon {
-  width: 21px !important;
-  height: 21px !important;
-  stroke-width: 1.8 !important;
-}
-
-.chat-main > .composer textarea {
-  align-self: center !important;
-  min-height: 38px !important;
-  max-height: 150px !important;
-  padding: 8px 2px !important;
-  color: var(--ui-color-c091504a27) !important;
-  font-size: 16px !important;
-  line-height: 1.45 !important;
-  overflow-y: auto !important;
-}
-
-.chat-main > .composer textarea::placeholder {
-  color: var(--ui-color-0030ed1256) !important;
-  opacity: 1 !important;
-}
-
-.send-button {
-  display: grid !important;
-  place-items: center !important;
-  align-self: center !important;
-  width: 42px !important;
-  height: 42px !important;
-  padding: 0 !important;
-  border: 0 !important;
-  border-radius: 50% !important;
-  background: var(--ui-color-26f8865d9f) !important;
-  color: var(--ui-color-8c7368d066) !important;
-  box-shadow: none !important;
-  transition: transform 160ms ease, background 180ms ease, color 180ms ease !important;
-}
-
-.send-button:not(:disabled):hover {
-  transform: scale(1.045) !important;
-  background: var(--ui-color-d14f901611) !important;
-}
-
-.send-button:disabled {
-  background: var(--ui-color-9e3854f184) !important;
-  color: var(--ui-color-00844670db) !important;
-  opacity: 1 !important;
-}
-
-.send-button .send-icon {
-  width: 19px !important;
-  height: 19px !important;
-}
-
-.send-button.is-generating {
-  cursor: pointer !important;
-  background: var(--ui-color-df018f564c) !important;
-  color: var(--ui-color-d14f901611) !important;
-  box-shadow: 0 0 0 0 var(--ui-color-f3053a299c) !important;
-  animation: helmora-generation-pulse 1.8s ease-out infinite !important;
-}
-
-.send-button.is-generating:hover {
-  background: var(--ui-color-e5c044a445) !important;
-  transform: scale(1.04) !important;
-}
-
-.generation-wave {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 2px;
-  width: 22px;
-  height: 24px;
-}
-
-.generation-wave i {
-  display: block;
-  width: 3px;
-  height: 7px;
-  border-radius: 4px;
-  background: currentColor;
-  transform-origin: center;
-  animation: helmora-wave 850ms ease-in-out infinite;
-}
-
-.generation-wave i:nth-child(2) { animation-delay: 100ms; }
-.generation-wave i:nth-child(3) { animation-delay: 200ms; }
-.generation-wave i:nth-child(4) { animation-delay: 300ms; }
-.generation-wave i:nth-child(5) { animation-delay: 400ms; }
-
-@keyframes helmora-wave {
-  0%, 100% { height: 6px; opacity: .72; }
-  50% { height: 19px; opacity: 1; }
-}
-
-@keyframes helmora-generation-pulse {
-  0% { box-shadow: 0 0 0 0 var(--ui-color-24ed00cf2a); }
-  70% { box-shadow: 0 0 0 9px var(--ui-color-88bc87f4f8); }
-  100% { box-shadow: 0 0 0 0 var(--ui-color-88bc87f4f8); }
-}
-
-/* Keep the keyboard hint and upload status, but make them quiet and compact. */
-.chat-main > .composer .composer-footer {
-  min-height: 12px !important;
-  padding: 0 4px 1px 52px !important;
-}
-
-
-
-
-
-.chat-main > .composer .pending-attachments {
-  padding: 0 4px 3px 52px !important;
-}
-
-.chat-main > .composer .attachment-error {
-  padding: 0 5px 2px 52px !important;
-}
-
-.chat-main > .composer .composer-upload-menu {
-  border-color: var(--ui-color-e65a3569e0) !important;
-  border-radius: 16px !important;
-  background: var(--ui-color-bf5dc7f6d4) !important;
-  -webkit-backdrop-filter: blur(18px);
-  backdrop-filter: blur(18px);
-}
-
-.light-theme .chat-main > .composer {
-  background: var(--ui-color-d14f901611) !important;
-  border-color: var(--ui-color-c73f3cbe7a) !important;
-  box-shadow: 0 4px 18px var(--ui-color-47570700d4) !important;
-}
-.light-theme .chat-main > .composer textarea {
-  color: var(--ui-color-8c7368d066) !important;
-}
-.light-theme .chat-main > .composer textarea::placeholder {
-  color: var(--ui-color-00844670db) !important;
-}
-.light-theme .chat-main > .composer .composer-add-button {
-  color: var(--ui-color-9035216f79) !important;
-  border-color: var(--ui-color-c73f3cbe7a) !important;
-  background: var(--ui-color-bec10d55e0) !important;
-}
-.light-theme .chat-main > .composer .send-button:not(.is-generating) {
-  background: var(--ui-color-8c7368d066) !important;
-  color: var(--ui-color-d14f901611) !important;
-}
-.light-theme .chat-main > .composer .send-button:disabled {
-  background: var(--ui-color-26f8865d9f) !important;
-  color: var(--ui-color-0030ed1256) !important;
-}
-
-@media (max-width: 640px) {
-  .chat-main > .composer {
-    width: calc(100% - 16px) !important;
-    margin: 8px auto 10px !important;
-    padding: 7px 9px 6px !important;
-    border-radius: 26px !important;
-  }
-  .composer-input-row {
-    grid-template-columns: 38px minmax(0, 1fr) 40px !important;
-    gap: 6px !important;
-  }
-  .composer-add-button {
-    width: 36px !important;
-    height: 36px !important;
-  }
-  .send-button {
-    width: 38px !important;
-    height: 38px !important;
-  }
-  .chat-main > .composer textarea {
-    font-size: 15px !important;
-  }
-  .chat-main > .composer .composer-footer {
-    padding-left: 45px !important;
-  }
-  
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .send-button.is-generating,
-  .generation-wave i {
-    animation: none !important;
-  }
-  .generation-wave i {
-    height: 12px;
-  }
-}
-
-
-
-/* FIX: make the typing row occupy the full composer width.
-   The previous pill styling widened the shell but the inner grid
-   could remain content-sized, leaving a short typing area. */
-.chat-main > .composer {
-  width: 100% !important;
-  max-width: 1220px !important;
-  box-sizing: border-box !important;
-}
-
-.chat-main > .composer > .composer-input-row,
-.chat-main > .composer .composer-input-row {
-  display: grid !important;
-  width: 100% !important;
-  max-width: none !important;
-  min-width: 0 !important;
-  box-sizing: border-box !important;
-  grid-template-columns: 42px minmax(0, 1fr) 44px !important;
-  align-items: center !important;
-  justify-self: stretch !important;
-}
-
-.chat-main > .composer .composer-input-row > textarea {
-  display: block !important;
-  width: 100% !important;
-  min-width: 0 !important;
-  max-width: none !important;
-  box-sizing: border-box !important;
-  justify-self: stretch !important;
-  flex: 1 1 auto !important;
-}
-
-@media (max-width: 640px) {
-  .chat-main > .composer {
-    width: calc(100% - 16px) !important;
-    max-width: none !important;
-  }
-  .chat-main > .composer .composer-input-row {
-    grid-template-columns: 38px minmax(0, 1fr) 40px !important;
-  }
-}
-
-
-
-/* ==========================================================
-   HELMORA CHAT LAYOUT REFINEMENT
-   Empty state: centered welcome + compact composer beneath it.
-   Active conversation: bottom composer + clean chat transcript.
-   ========================================================== */
-
-/* Remove the visible horizontal divider and unify the app canvas. */
-.chat-main,
-.chat-scroll,
-.topbar {
-  background-color: var(--ui-color-271e667bf2) !important;
-}
-.topbar {
-  border-bottom: 0 !important;
-  box-shadow: none !important;
-}
-.app-shell {
-  border-bottom: 0 !important;
-  box-shadow: none !important;
-}
-.chat-main {
-  position: relative !important;
-  border-bottom: 0 !important;
-}
-
-/* Empty state: keep greeting and composer in normal document flow.
-   This prevents the composer from overlapping the greeting on different screens. */
-.chat-main.is-empty {
-  display: flex !important;
-  flex-direction: column !important;
-}
-.chat-main.is-empty .chat-scroll {
-  position: relative !important;
-  flex: 0 0 auto !important;
-  min-height: 0 !important;
-  height: auto !important;
-  overflow: visible !important;
-  display: block !important;
-}
-.chat-main.is-empty .welcome-panel {
-  width: min(760px, calc(100% - 40px)) !important;
-  max-width: 760px !important;
-  margin: clamp(135px, 20vh, 205px) auto 24px !important;
-  padding: 0 !important;
-  text-align: center !important;
-}
-.chat-main.is-empty .welcome-panel h1 {
-  max-width: 760px !important;
-  margin: 0 auto 12px !important;
-  font-size: clamp(32px, 4vw, 54px) !important;
-  line-height: 1.12 !important;
-  letter-spacing: -1.8px !important;
-  text-wrap: balance !important;
-}
-.chat-main.is-empty .welcome-panel p {
-  margin: 0 auto !important;
-  font-size: 14px !important;
-  color: var(--ui-color-b9ccfdb86a) !important;
-}
-
-/* Empty-state composer follows the welcome text in normal flow. */
-.chat-main.is-empty > .composer {
-  position: relative !important;
-  top: auto !important;
-  right: auto !important;
-  bottom: auto !important;
-  left: auto !important;
-  transform: none !important;
-  align-self: center !important;
-  flex: 0 0 auto !important;
-  width: min(760px, calc(100% - 48px)) !important;
-  max-width: 760px !important;
-  margin: 0 auto 30px !important;
-  min-height: 72px !important;
-  height: auto !important;
-  max-height: none !important;
-  padding: 9px 12px 7px !important;
-  border-radius: 24px !important;
-}
-
-/* Conversation state: keep composer at the bottom and give transcript room. */
-.chat-main.has-messages .chat-scroll {
-  flex: 1 1 auto !important;
-  min-height: 0 !important;
-  overflow-y: auto !important;
-  overflow-x: hidden !important;
-}
-.chat-main.has-messages > .composer {
-  position: relative !important;
-  top: auto !important;
-  left: auto !important;
-  transform: none !important;
-  flex: 0 0 auto !important;
-  width: min(980px, calc(100% - 48px)) !important;
-  max-width: 980px !important;
-  margin: 8px auto 14px !important;
-}
-
-/* Chat transcript: clearer separation and balanced message widths. */
-.messages {
-  width: min(920px, calc(100% - 44px)) !important;
-  max-width: 920px !important;
-  gap: 26px !important;
-  padding-top: 18px !important;
-}
-.conversation-date-divider {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  margin: 2px 0 10px;
-  color: var(--ui-color-d9af94ed5e);
-  font-size: 11px;
-  letter-spacing: .15px;
-}
-.conversation-date-divider::before,
-.conversation-date-divider::after {
-  content: "";
-  height: 1px;
-  flex: 1;
-  max-width: 150px;
-  background: linear-gradient(90deg, transparent, var(--ui-color-525f58dab8));
-}
-.conversation-date-divider::after {
-  transform: rotate(180deg);
-}
-.conversation-date-divider span {
-  padding: 0 13px;
-}
-.message-row {
-  gap: 13px !important;
-}
-.message-content {
-  max-width: min(820px, calc(100% - 52px)) !important;
-}
-
-
-.message-bubble {
-  line-height: 1.72 !important;
-  font-size: 15px !important;
-}
-.message-row.assistant .message-bubble {
-  padding: 0 !important;
-  border: 0 !important;
-  background: transparent !important;
-  color: var(--ui-color-4a6c6c2161) !important;
-}
-.message-row.user .message-content {
-  max-width: min(72%, 680px) !important;
-}
-.message-row.user .message-bubble {
-  padding: 11px 16px !important;
-  border: 1px solid var(--ui-color-b2c8bc8372) !important;
-  border-radius: 19px 19px 5px 19px !important;
-  background: var(--ui-color-c7a43a7076) !important;
-  color: var(--ui-color-5129e2c767) !important;
-}
-
-
-/* Thinking appears beneath the Helmora label, like a live assistant status. */
-.thinking-status {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin: 0 0 2px;
-  color: var(--ui-color-cb9d1d5578);
-  font-size: 13px;
-  line-height: 1.5;
-}
-.thinking-ellipsis {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  height: 12px;
-}
-.thinking-ellipsis i {
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: var(--ui-color-1f67123d2f);
-  opacity: .35;
-  animation: helmora-thinking-dot 1.15s ease-in-out infinite;
-}
-.thinking-ellipsis i:nth-child(2) { animation-delay: 160ms; }
-.thinking-ellipsis i:nth-child(3) { animation-delay: 320ms; }
-@keyframes helmora-thinking-dot {
-  0%, 60%, 100% { transform: translateY(0); opacity: .35; }
-  30% { transform: translateY(-3px); opacity: 1; }
-}
-
-@media (max-height: 700px) {
-  .chat-main.is-empty .welcome-panel {
-    margin-top: 70px !important;
-  }
-  .chat-main.is-empty > .composer {
-    top: 410px !important;
-  }
-}
-@media (max-width: 640px) {
-  .chat-main.is-empty .welcome-panel {
-    margin-top: 105px !important;
-  }
-  .chat-main.is-empty .welcome-panel h1 {
-    font-size: clamp(28px, 8vw, 38px) !important;
-  }
-  .chat-main.is-empty > .composer {
-    top: 355px !important;
-    width: calc(100% - 24px) !important;
-    border-radius: 24px !important;
-  }
-  .chat-main.has-messages > .composer {
-    width: calc(100% - 16px) !important;
-  }
-  .messages {
-    width: calc(100% - 24px) !important;
-    gap: 22px !important;
-  }
-  .message-row.user .message-content {
-    max-width: 86% !important;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .thinking-ellipsis i {
-    animation: none !important;
-    opacity: .8;
-  }
-}
-
-
-
-/* Multiline composer: rounded rectangle with comfortable text area. */
-.chat-main > .composer.is-expanded,
-.chat-main.is-empty > .composer.is-expanded {
-  border-radius: 24px !important;
-  min-height: 116px !important;
-  padding-top: 13px !important;
-  padding-bottom: 10px !important;
-}
-.chat-main > .composer.is-expanded .composer-input-row,
-.chat-main.is-empty > .composer.is-expanded .composer-input-row {
-  align-items: start !important;
-}
-.chat-main > .composer.is-expanded .composer-add-button,
-.chat-main.is-empty > .composer.is-expanded .composer-add-button,
-.chat-main > .composer.is-expanded .send-button,
-.chat-main.is-empty > .composer.is-expanded .send-button {
-  margin-top: 1px !important;
-}
-.chat-main > .composer.is-expanded textarea,
-.chat-main.is-empty > .composer.is-expanded textarea {
-  min-height: 76px !important;
-  max-height: 220px !important;
-  padding-top: 5px !important;
-  padding-bottom: 5px !important;
-  line-height: 1.55 !important;
-  align-self: stretch !important;
-}
-@media (max-width: 640px) {
-  .chat-main.is-empty .welcome-panel {
-    margin-top: clamp(110px, 17vh, 150px) !important;
-    margin-bottom: 22px !important;
-  }
-  .chat-main.is-empty > .composer {
-    width: calc(100% - 24px) !important;
-  }
-}
-
-
-
-/* ==========================================================
-   HELMORA EMPTY HOME — ChatGPT-inspired composition
-   Keep Helmora's own font, gradient, cyan accents and controls.
-   ========================================================== */
-.chat-main.is-empty {
-  display: flex !important;
-  flex-direction: column !important;
-  min-height: 0 !important;
-  height: 100% !important;
-  overflow: hidden !important;
-}
-
-.chat-main.is-empty .topbar {
-  flex: 0 0 auto !important;
-}
-
-.chat-main.is-empty > .chat-scroll {
-  display: flex !important;
-  flex: 1 1 auto !important;
-  flex-direction: column !important;
-  align-items: center !important;
-  justify-content: flex-end !important;
-  width: 100% !important;
-  min-height: 0 !important;
-  height: auto !important;
-  padding: 0 24px 0 !important;
-  margin: 0 !important;
-  overflow: hidden !important;
-  box-sizing: border-box !important;
-}
-
-.chat-main.is-empty .welcome-panel {
-  flex: 0 0 auto !important;
-  width: min(760px, 100%) !important;
-  max-width: 760px !important;
-  margin: 0 auto 25px !important;
-  padding: 0 !important;
-  text-align: center !important;
-}
-
-.chat-main.is-empty .welcome-panel h1 {
-  width: 100% !important;
-  max-width: 760px !important;
-  margin: 0 auto 12px !important;
-  font-family: inherit !important;
-  font-size: clamp(30px, 3.1vw, 42px) !important;
-  font-weight: 500 !important;
-  line-height: 1.18 !important;
-  letter-spacing: -1.25px !important;
-  text-wrap: balance !important;
-}
-
-.chat-main.is-empty .welcome-panel p {
-  margin: 0 auto !important;
-  font-family: inherit !important;
-  font-size: 14px !important;
-  line-height: 1.5 !important;
-  color: var(--ui-color-b9ccfdb86a) !important;
-}
-
-/* Composer is part of the centered welcome composition, not pinned to the viewport edge. */
-.chat-main.is-empty > .composer {
-  position: relative !important;
-  inset: auto !important;
-  transform: none !important;
-  flex: 0 0 auto !important;
-  align-self: center !important;
-  width: min(960px, 100%) !important;
-  max-width: 960px !important;
-  min-height: 68px !important;
-  height: auto !important;
-  margin: 0 auto clamp(110px, 16vh, 165px) !important;
-  padding: 9px 12px 7px !important;
-  border-radius: 999px !important;
-  box-sizing: border-box !important;
-}
-
-.chat-main.is-empty > .composer .composer-input-row {
-  display: grid !important;
-  grid-template-columns: 42px minmax(0, 1fr) 44px !important;
-  align-items: center !important;
-  width: 100% !important;
-  min-width: 0 !important;
-}
-
-.chat-main.is-empty > .composer textarea {
-  width: 100% !important;
-  min-width: 0 !important;
-  max-width: none !important;
-  min-height: 38px !important;
-  max-height: 160px !important;
-  align-self: center !important;
-  font-family: inherit !important;
-  font-size: 16px !important;
-  line-height: 1.45 !important;
-}
-
-/* Once a conversation exists, retain the bottom composer and full-height transcript. */
-.chat-main.has-messages {
-  display: flex !important;
-  flex-direction: column !important;
-  min-height: 0 !important;
-  height: 100% !important;
-}
-.chat-main.has-messages > .chat-scroll {
-  flex: 1 1 auto !important;
-  min-height: 0 !important;
-  overflow-y: auto !important;
-}
-.chat-main.has-messages > .composer {
-  flex: 0 0 auto !important;
-  margin: 8px auto 14px !important;
-}
-
-/* Expanded multi-line input becomes a rounded rectangle, not an oval. */
-.chat-main > .composer.is-expanded,
-.chat-main.is-empty > .composer.is-expanded {
-  border-radius: 24px !important;
-  min-height: 112px !important;
-  padding-top: 13px !important;
-  padding-bottom: 10px !important;
-}
-.chat-main > .composer.is-expanded .composer-input-row,
-.chat-main.is-empty > .composer.is-expanded .composer-input-row {
-  align-items: start !important;
-}
-.chat-main > .composer.is-expanded textarea,
-.chat-main.is-empty > .composer.is-expanded textarea {
-  min-height: 74px !important;
-  max-height: 220px !important;
-  padding-top: 4px !important;
-  line-height: 1.55 !important;
-  align-self: stretch !important;
-}
-
-@media (max-height: 700px) {
-  .chat-main.is-empty > .composer {
-    margin-bottom: 55px !important;
-  }
-  .chat-main.is-empty .welcome-panel {
-    margin-bottom: 18px !important;
-  }
-}
-@media (max-width: 640px) {
-  .chat-main.is-empty > .chat-scroll {
-    padding-inline: 12px !important;
-  }
-  .chat-main.is-empty .welcome-panel {
-    width: 100% !important;
-    margin-bottom: 20px !important;
-  }
-  .chat-main.is-empty .welcome-panel h1 {
-    font-size: clamp(27px, 7.5vw, 35px) !important;
-    letter-spacing: -.8px !important;
-  }
-  .chat-main.is-empty > .composer {
-    width: 100% !important;
-    margin-bottom: 70px !important;
-    border-radius: 28px !important;
-  }
-}
-
-
-
-/* ==========================================================
-   FINAL HOME COMPOSER POLISH
-   Larger welcome typography, more compact composer, no key hints.
-   ========================================================== */
-.chat-main.is-empty .welcome-panel {
-  width: min(900px, 100%) !important;
-  max-width: 900px !important;
-  margin-bottom: 26px !important;
-}
-
-.chat-main.is-empty .welcome-panel h1 {
-  max-width: 900px !important;
-  font-size: clamp(42px, 4.4vw, 62px) !important;
-  line-height: 1.12 !important;
-  letter-spacing: -1.8px !important;
-  font-weight: 500 !important;
-}
-
-.chat-main.is-empty .welcome-panel p {
-  margin-top: 15px !important;
-  font-size: 15px !important;
-}
-
-.chat-main.is-empty > .composer {
-  width: min(760px, calc(100% - 36px)) !important;
-  max-width: 760px !important;
-  min-height: 66px !important;
-  margin-bottom: clamp(105px, 15vh, 150px) !important;
-  padding: 10px 12px !important;
-}
-
-.chat-main.is-empty > .composer .composer-input-row {
-  grid-template-columns: 42px minmax(0, 1fr) 42px !important;
-  gap: 10px !important;
-}
-
-.chat-main.is-empty > .composer textarea {
-  min-height: 40px !important;
-  font-size: 16px !important;
-  line-height: 1.5 !important;
-}
-
-.chat-main.is-empty > .composer .composer-footer {
-  display: none !important;
-}
-
-/* Keep the active-chat composer compact too; hide only the keyboard hint. */
-.chat-main.has-messages > .composer {
-  width: min(900px, calc(100% - 36px)) !important;
-  padding-bottom: 10px !important;
-}
-
-
-
-.chat-main.has-messages > .composer .composer-footer:empty {
-  display: none !important;
-}
-
-.chat-main > .composer.is-expanded {
-  border-radius: 22px !important;
-}
-
-@media (max-width: 640px) {
-  .chat-main.is-empty .welcome-panel h1 {
-    font-size: clamp(34px, 8.5vw, 44px) !important;
-    letter-spacing: -1px !important;
-  }
-  .chat-main.is-empty > .composer {
-    width: calc(100% - 28px) !important;
-    margin-bottom: 70px !important;
-  }
-}
-
-/* Helmora welcome screen - final visual refinement */
-
-.chat-main.is-empty .welcome-panel {
-  min-height: auto !important;
-  height: auto !important;
-  padding: 15px 0 12px !important;
-  margin-bottom: 24px !important;
-}
-
-.chat-main.is-empty .welcome-panel h1 {
-  font-size: clamp(34px, 3.2vw, 50px) !important;
-  line-height: 1.12 !important;
-  letter-spacing: -1.3px !important;
-  margin-bottom: 10px !important;
-}
-
-.chat-main.is-empty > .composer {
-  width: min(700px, calc(100% - 36px)) !important;
-  max-width: 700px !important;
-  margin-bottom: clamp(80px, 12vh, 120px) !important;
-}
-
-
-
-/* --------------------------------------------------------------------------
-   HELMORA WORKSPACE UI — responsive sidebar + focused single-model experience
-   Existing colors, Inter typography, chat logic and technology library retained.
-   -------------------------------------------------------------------------- */
-
-:root {
-  --workspace-bg: #08090d;
-  --workspace-sidebar: #0d0e13;
-  --workspace-surface: #17181d;
-  --workspace-surface-hover: #202127;
-  --workspace-border: var(--ui-color-2bc9b2f9d8);
-  --workspace-text: #f1f0f5;
-  --workspace-muted: #9695a2;
-  --workspace-accent: #83dce8;
-  --workspace-lilac: #b6a1ff;
-}
-
-html,
-body,
-#root {
-  min-height: 100%;
-}
-
-body {
-  background:
-    radial-gradient(ellipse 48% 42% at 68% 8%, var(--ui-color-603adba025), transparent 72%),
-    radial-gradient(ellipse 36% 34% at 8% 90%, var(--ui-color-da0b7baac0), transparent 75%),
-    var(--workspace-bg) !important;
-}
-
-.app-shell {
-  display: grid !important;
-  grid-template-columns: 270px minmax(0, 1fr) !important;
-  gap: 0 !important;
-  padding: 0 !important;
-  background: transparent !important;
-  transition: grid-template-columns 220ms ease;
-}
-
-.app-shell.sidebar-collapsed {
-  grid-template-columns: 76px minmax(0, 1fr) !important;
-}
-
-.sidebar {
-  width: auto !important;
-  min-width: 0 !important;
-  padding: 20px 13px 14px !important;
-  border: 0 !important;
-  border-right: 1px solid var(--workspace-border) !important;
-  border-radius: 0 !important;
-  background: var(--ui-color-71de59b60d) !important;
-  transition: padding 220ms ease, width 220ms ease, transform 220ms ease;
-}
-
-.brand {
-  min-height: 42px;
-  margin: 0 2px 20px !important;
-  gap: 10px !important;
-}
-
-.brand-mark {
-  width: 40px !important;
-  height: 40px !important;
-  flex: 0 0 40px !important;
-  border-radius: 12px !important;
-}
-
-.brand-copy strong {
-  font-size: 15px !important;
-}
-
-.new-chat-button {
-  min-height: 43px;
-  margin-bottom: 17px !important;
-  border: 1px solid var(--workspace-border) !important;
-  border-radius: 12px !important;
-  background: var(--ui-color-d3e253816c) !important;
-  box-shadow: none !important;
-}
-
-.new-chat-button:hover {
-  background: var(--workspace-surface-hover) !important;
-  border-color: var(--ui-color-eb101d4b56) !important;
-  transform: none !important;
-}
-
-.topbar {
-  height: 64px !important;
-  min-height: 64px !important;
-  padding: 0 26px !important;
-  border: 0 !important;
-  border-bottom: 1px solid var(--workspace-border) !important;
-  background: var(--ui-color-fd64c076f9) !important;
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
-}
-
-.topbar-leading,
-.topbar-actions {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  min-width: 0;
-}
-
-.sidebar-toggle {
-  display: grid;
-  place-items: center;
-  width: 36px;
-  height: 36px;
-  flex: 0 0 36px;
-  padding: 8px;
-  border: 1px solid var(--workspace-border);
-  border-radius: 10px;
-  background: var(--ui-color-05a7ad3542);
-  color: var(--ui-color-5859e32f23);
-  transition: background 160ms ease, border-color 160ms ease, color 160ms ease;
-}
-
-.sidebar-toggle:hover {
-  color: var(--workspace-accent);
-  border-color: var(--ui-color-eb101d4b56);
-  background: var(--ui-color-7408cbcebd);
-}
-
-.sidebar-toggle svg {
-  width: 19px;
-  height: 19px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.6;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.library-menu-toggle {
-  display: none !important;
-}
-
-
-
-
-
-.connection-status {
-  display: none !important;
-}
-
-
-
-
-
-
-
-
-
-
-
-.chat-main {
-  min-width: 0;
-  background: transparent !important;
-}
-
-.chat-scroll {
-  display: flex;
-  flex-direction: column;
-  min-height: 0;
-  background: transparent !important;
-}
-
-.welcome-panel {
-  width: min(820px, calc(100% - 48px)) !important;
-  min-height: 0 !important;
-  flex: 1 0 auto;
-  display: flex !important;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 26px;
-  margin: 0 auto !important;
-  padding: 44px 0 24px !important;
-  text-align: center;
-  border: 0 !important;
-  border-radius: 0 !important;
-  background: transparent !important;
-  box-shadow: none !important;
-}
-
-.welcome-copy {
-  width: 100%;
-}
-
-.welcome-panel h1 {
-  max-width: 760px;
-  margin: 0 auto 14px !important;
-  color: var(--ui-color-e1a685245b) !important;
-  font-size: clamp(34px, 3.2vw, 48px) !important;
-  line-height: 1.16 !important;
-  font-weight: 600 !important;
-  letter-spacing: -1.9px !important;
-  text-wrap: balance;
-}
-
-.welcome-panel > p,
-.welcome-copy p {
-  margin: 0 !important;
-  color: var(--workspace-muted) !important;
-  font-size: 14px !important;
-  line-height: 1.65 !important;
-}
-
-.welcome-suggestions {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 10px;
-  width: min(620px, 100%);
-}
-
-.welcome-suggestion {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  min-height: 48px;
-  padding: 11px 14px;
-  border: 1px solid var(--workspace-border);
-  border-radius: 12px;
-  background: var(--ui-color-05a7ad3542);
-  color: var(--ui-color-36b4868ce8);
-  text-align: left;
-  font: inherit;
-  font-size: 12px;
-  line-height: 1.45;
-  transition: background 160ms ease, border-color 160ms ease, transform 160ms ease;
-}
-
-.welcome-suggestion:hover {
-  border-color: var(--ui-color-6f4c64dfd4);
-  background: var(--ui-color-93d420e2cb);
-  transform: translateY(-1px);
-}
-
-.welcome-suggestion span:last-child {
-  color: var(--workspace-accent);
-  font-size: 15px;
-  flex: 0 0 auto;
-}
-
-.messages {
-  width: min(850px, calc(100% - 48px)) !important;
-  padding-top: 28px !important;
-}
-
-.composer {
-  width: min(850px, calc(100% - 48px)) !important;
-  margin: 8px auto max(22px, env(safe-area-inset-bottom)) !important;
-  padding: 10px 12px !important;
-  grid-template-columns: minmax(0, 1fr) 40px !important;
-  gap: 10px !important;
-  border: 1px solid var(--ui-color-ca012478e1) !important;
-  border-radius: 18px !important;
-  background: var(--ui-color-0f416d9cbc) !important;
-  box-shadow: 0 14px 42px var(--ui-color-eb22a8aca6), inset 0 1px 0 var(--ui-color-e7d1bbbea9) !important;
-  backdrop-filter: blur(22px);
-  -webkit-backdrop-filter: blur(22px);
-}
-
-.composer-input-row {
-  min-height: 42px;
-  align-items: center !important;
-}
-
-.composer textarea {
-  min-height: 38px !important;
-  max-height: 160px !important;
-  padding: 9px 2px !important;
-  color: var(--ui-color-ee5a75f2d9) !important;
-  font-size: 14px !important;
-  line-height: 1.55 !important;
-  resize: none !important;
-}
-
-.composer textarea::placeholder {
-  color: var(--ui-color-c57f1c4fbf) !important;
-}
-
-.composer-add-button {
-  width: 36px !important;
-  height: 36px !important;
-  border-radius: 50% !important;
-  background: var(--ui-color-42ad619e5b) !important;
-  border-color: var(--ui-color-ff484be7ff) !important;
-}
-
-.send-button {
-  width: 38px !important;
-  height: 38px !important;
-  border-radius: 11px !important;
-  background: linear-gradient(145deg, var(--ui-color-22bb5474cd), var(--ui-color-d611d0b6d7)) !important;
-  color: var(--ui-color-3d148c48e3) !important;
-}
-
-
-
-
-
-.app-shell.sidebar-collapsed .sidebar {
-  padding-inline: 10px !important;
-}
-
-.app-shell.sidebar-collapsed .brand {
-  justify-content: center;
-  margin-inline: 0 !important;
-}
-
-.app-shell.sidebar-collapsed .brand-copy,
-.app-shell.sidebar-collapsed .new-chat-label,
-.app-shell.sidebar-collapsed .recently-asked,
-.app-shell.sidebar-collapsed .topic-search,
-.app-shell.sidebar-collapsed .stack-name,
-.app-shell.sidebar-collapsed .stack-chevron,
-.app-shell.sidebar-collapsed .stack-children {
-  display: none !important;
-}
-
-.app-shell.sidebar-collapsed .new-chat-button {
-  justify-content: center;
-  padding: 10px 0 !important;
-}
-
-.app-shell.sidebar-collapsed .new-chat-plus {
-  margin: 0 !important;
-  font-size: 22px;
-}
-
-.app-shell.sidebar-collapsed .stack-group {
-  border-color: transparent !important;
-  background: transparent !important;
-}
-
-.app-shell.sidebar-collapsed .stack-heading {
-  border: 0 !important;
-  background: transparent !important;
-}
-
-.app-shell.sidebar-collapsed .stack-toggle {
-  justify-content: center;
-  min-height: 42px;
-  padding: 8px 0 !important;
-}
-
-.app-shell.sidebar-collapsed .stack-icon {
-  width: 30px;
-  height: 30px;
-}
-
-.app-shell.sidebar-collapsed .topic-button {
-  display: none !important;
-}
-
-.light-theme {
-  --workspace-bg: #f7f7f9;
-  --workspace-sidebar: #f1f1f4;
-  --workspace-surface: #ffffff;
-  --workspace-surface-hover: #ededf1;
-  --workspace-border: var(--ui-color-d96651d9ff);
-  --workspace-text: #25232d;
-  --workspace-muted: #777482;
-}
-
-.light-theme body,
-.light-theme .app-shell {
-  background: var(--ui-color-7096038785) !important;
-}
-
-.light-theme .sidebar {
-  background: var(--ui-color-ae108ee7c1) !important;
-}
-
-.light-theme .topbar {
-  background: var(--ui-color-7b438c9050) !important;
-}
-
-.light-theme .welcome-panel h1 {
-  color: var(--ui-color-e57f6521d7) !important;
-}
-
-.light-theme .welcome-panel p {
-  color: var(--ui-color-dd73173e84) !important;
-}
-
-.light-theme .welcome-suggestion {
-  background: var(--ui-color-78f2335da7);
-  color: var(--ui-color-86c9493336);
-}
-
-.light-theme .composer {
-  background: var(--ui-color-0850a7700d) !important;
-  border-color: var(--ui-color-f95b2435f0) !important;
-}
-
-.light-theme .composer textarea {
-  color: var(--ui-color-e57f6521d7) !important;
-}
-
-@media (max-width: 760px) {
-  .app-shell,
-  .app-shell.sidebar-collapsed {
-    display: block !important;
-    grid-template-columns: minmax(0, 1fr) !important;
-  }
-
-  .sidebar {
-    position: fixed !important;
-    z-index: 60 !important;
-    inset: 0 auto 0 0 !important;
-    width: min(300px, 86vw) !important;
-    height: 100dvh !important;
-    max-height: none !important;
-    transform: translateX(-105%);
-    transition: transform 220ms ease !important;
-    box-shadow: none !important;
-  }
-
-  .sidebar.library-open {
-    transform: translateX(0);
-    box-shadow: 22px 0 70px var(--ui-color-5c5edf5978) !important;
-  }
-
-  .app-shell.sidebar-collapsed .sidebar {
-    padding: 20px 13px 14px !important;
-  }
-
-  .app-shell.sidebar-collapsed .brand {
-    justify-content: flex-start;
-  }
-
-  .app-shell.sidebar-collapsed .brand-copy,
-.app-shell.sidebar-collapsed .new-chat-label,
-.app-shell.sidebar-collapsed .recently-asked,
-.app-shell.sidebar-collapsed .topic-search,
-.app-shell.sidebar-collapsed .stack-name,
-.app-shell.sidebar-collapsed .stack-chevron,
-.app-shell.sidebar-collapsed .stack-children {
-    display: initial !important;
-  }
-
-  .app-shell.sidebar-collapsed .new-chat-button {
-    justify-content: flex-start;
-    padding: 11px 12px !important;
-  }
-
-  .app-shell.sidebar-collapsed .stack-toggle {
-    justify-content: flex-start;
-    padding: 8px 9px !important;
-  }
-
-  .sidebar-toggle {
-    display: grid !important;
-  }
-
-  .library-backdrop {
-    position: fixed !important;
-    z-index: 55 !important;
-    inset: 0 !important;
-    background: var(--ui-color-79f5d33f21) !important;
-    backdrop-filter: blur(3px);
-  }
-
-  .library-menu-toggle {
-    display: none !important;
-  }
-
-  .topbar {
-    height: 58px !important;
-    min-height: 58px !important;
-    padding: 0 14px !important;
-  }
-
-  
-
-  
-
-  .welcome-panel {
-    width: calc(100% - 32px) !important;
-    gap: 22px;
-    padding: 34px 0 22px !important;
-  }
-
-  .welcome-panel h1 {
-    font-size: clamp(29px, 7vw, 38px) !important;
-    letter-spacing: -1.1px !important;
-  }
-
-  .welcome-panel p {
-    font-size: 13px !important;
-  }
-
-  .welcome-suggestions {
-    grid-template-columns: 1fr;
-    width: min(440px, 100%);
-    gap: 8px;
-  }
-
-  .welcome-suggestion {
-    min-height: 44px;
-  }
-
-  .messages,
-  .composer {
-    width: calc(100% - 28px) !important;
-  }
-
-  .composer {
-    margin: 8px auto max(12px, env(safe-area-inset-bottom)) !important;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .app-shell,
-  .sidebar,
-  .sidebar-toggle,
-  .welcome-suggestion {
-    transition: none !important;
-  }
-}
-
-
-
-/* HOTFIX: restore the desktop two-column layout.
-   The previous stylesheet left the old fixed/off-canvas sidebar positioning active.
-   That removed the sidebar from grid flow and caused chat-main to occupy column one. */
-@media (min-width: 761px) {
-  .app-shell,
-  .app-shell.sidebar-collapsed {
-    display: grid !important;
-    grid-template-columns: 270px minmax(0, 1fr) !important;
-    grid-template-rows: minmax(0, 1fr) !important;
-    align-items: stretch !important;
-    width: 100% !important;
-    height: 100dvh !important;
-    min-height: 560px !important;
-    overflow: hidden !important;
-  }
-
-  .app-shell.sidebar-collapsed {
-    grid-template-columns: 76px minmax(0, 1fr) !important;
-  }
-
-  .app-shell > .sidebar {
-    position: relative !important;
-    inset: auto !important;
-    grid-column: 1 !important;
-    grid-row: 1 !important;
-    width: auto !important;
-    height: 100% !important;
-    min-height: 0 !important;
-    max-height: none !important;
-    transform: none !important;
-    visibility: visible !important;
-    z-index: 1 !important;
-  }
-
-  .app-shell > .chat-main {
-    position: relative !important;
-    grid-column: 2 !important;
-    grid-row: 1 !important;
-    width: 100% !important;
-    min-width: 0 !important;
-    height: 100% !important;
-    min-height: 0 !important;
-    overflow: hidden !important;
-  }
-
-  .app-shell > .library-backdrop {
-    display: none !important;
-  }
-}
-
-@media (max-width: 760px) {
-  .app-shell,
-  .app-shell.sidebar-collapsed {
-    display: block !important;
-    height: 100dvh !important;
-    min-height: 560px !important;
-  }
-
-  .app-shell > .chat-main {
-    width: 100% !important;
-    height: 100dvh !important;
-    min-height: 0 !important;
-  }
-
-  .app-shell > .sidebar {
-    position: fixed !important;
-    inset: 0 auto 0 0 !important;
-    width: min(300px, 86vw) !important;
-    height: 100dvh !important;
-    transform: translateX(-105%) !important;
-    z-index: 60 !important;
-  }
-
-  .app-shell > .sidebar.library-open {
-    transform: translateX(0) !important;
-  }
-}
-
-
-
-/* --------------------------------------------------------------------------
-   SIDEBAR TOOLING + ACCOUNT FOOTER + COMPOSER MODEL INDICATOR
-   Keep the existing library data and navigation; this is presentation only.
-   -------------------------------------------------------------------------- */
-
-/* Full technology library remains the single source of all stack navigation. */
-.stack-toggle[title] {
-  cursor: pointer;
-}
-
-/* Sidebar bottom area: theme control and guest account identity. */
-.sidebar-footer {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  flex: 0 0 auto;
-  margin-top: 10px;
-  padding-top: 12px;
-  border-top: 1px solid var(--workspace-border, var(--ui-color-661e9ea7f5));
-}
-
-.sidebar-theme-toggle {
-  display: flex;
-  align-items: center;
-  gap: 11px;
-  width: 100%;
-  min-height: 40px;
-  padding: 7px 10px;
-  border: 1px solid transparent;
-  border-radius: 10px;
-  background: transparent;
-  color: var(--ui-color-4708464cef);
-  text-align: left;
-  font: inherit;
-  font-size: 12px;
-  transition: background 160ms ease, border-color 160ms ease, color 160ms ease;
-}
-
-.sidebar-theme-toggle:hover {
-  background: var(--ui-color-ca2d2fa731);
-  border-color: var(--workspace-border, var(--ui-color-661e9ea7f5));
-  color: var(--workspace-accent, var(--ui-color-628ed26e40));
-}
-
-.sidebar-footer-icon {
-  display: grid;
-  place-items: center;
-  width: 30px;
-  height: 30px;
-  flex: 0 0 30px;
-  border: 1px solid var(--workspace-border, var(--ui-color-661e9ea7f5));
-  border-radius: 9px;
-  background: var(--ui-color-53fc295c4e);
-  font-size: 15px;
-}
-
-.sidebar-footer-label {
-  min-width: 0;
-}
-
-.sidebar-account {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  min-width: 0;
-  min-height: 48px;
-  padding: 7px 9px;
-  border: 1px solid var(--workspace-border, var(--ui-color-661e9ea7f5));
-  border-radius: 12px;
-  background: var(--ui-color-b36273ea47);
-}
-
-.account-avatar {
-  display: grid;
-  place-items: center;
-  width: 32px;
-  height: 32px;
-  flex: 0 0 32px;
-  border: 1px solid var(--ui-color-bf0f3b4b34);
-  border-radius: 50%;
-  background: linear-gradient(145deg, var(--ui-color-5ba1166072), var(--ui-color-6c6aa1ad5a));
-  color: var(--ui-color-6f1c826088);
-  font-size: 12px;
-  font-weight: 750;
-}
-
-.account-details {
-  display: flex;
-  flex: 1 1 auto;
-  flex-direction: column;
-  min-width: 0;
-  gap: 3px;
-}
-
-.account-details strong {
-  overflow: hidden;
-  color: var(--ui-color-0086f382cc);
-  font-size: 11px;
-  font-weight: 650;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.account-details small {
-  overflow: hidden;
-  color: var(--workspace-muted, var(--ui-color-06f8cf89ac));
-  font-size: 9px;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.account-status-dot,
-.model-status-dot {
-  width: 7px;
-  height: 7px;
-  flex: 0 0 7px;
-  border-radius: 50%;
-  background: var(--ui-color-e0a119c8ba);
-  box-shadow: 0 0 9px var(--ui-color-5f0cf69fd3);
-}
-
-/* In collapsed mode keep the icon buttons and expose labels through native tooltips. */
-.app-shell.sidebar-collapsed .sidebar-footer {
-  align-items: center;
-  gap: 9px;
-  padding-top: 10px;
-}
-
-.app-shell.sidebar-collapsed .sidebar-theme-toggle {
-  justify-content: center;
-  width: 42px;
-  min-height: 42px;
-  padding: 5px;
-}
-
-.app-shell.sidebar-collapsed .sidebar-footer-label,
-.app-shell.sidebar-collapsed .account-details,
-.app-shell.sidebar-collapsed .account-status-dot {
-  display: none !important;
-}
-
-.app-shell.sidebar-collapsed .sidebar-account {
-  justify-content: center;
-  width: 44px;
-  min-height: 44px;
-  padding: 5px;
-  border-color: transparent;
-  background: transparent;
-}
-
-.app-shell.sidebar-collapsed .account-avatar {
-  width: 34px;
-  height: 34px;
-}
-
-/* Model badge lives inside the composer, not in the application header. */
-.topbar-actions {
-  min-width: 36px;
-}
-
-
-
-
-
-
-
-.light-theme .sidebar-account {
-  background: var(--ui-color-e6c6f1059d);
-}
-
-.light-theme .account-details strong {
-  color: var(--ui-color-481798bf05);
-}
-
-.light-theme .sidebar-theme-toggle {
-  color: var(--ui-color-bfba14c636);
-}
-
-
-
-@media (max-width: 760px) {
-  .sidebar-footer {
-    padding-bottom: max(10px, env(safe-area-inset-bottom));
-  }
-
-  .app-shell.sidebar-collapsed .sidebar-footer {
-    align-items: stretch;
-  }
-
-  .app-shell.sidebar-collapsed .sidebar-theme-toggle {
-    justify-content: flex-start;
-    width: 100%;
-    padding: 7px 10px;
-  }
-
-  .app-shell.sidebar-collapsed .sidebar-footer-label,
-  .app-shell.sidebar-collapsed .account-details,
-  .app-shell.sidebar-collapsed .account-status-dot {
-    display: flex !important;
-  }
-
-  .app-shell.sidebar-collapsed .sidebar-account {
-    justify-content: flex-start;
-    width: 100%;
-    padding: 7px 9px;
-    border-color: var(--workspace-border, var(--ui-color-661e9ea7f5));
-    background: var(--ui-color-b36273ea47);
-  }
-}
-
-@media (max-width: 480px) {
-  
-}
-
-
-
-/* === Sidebar library rail and compact, production-style composer === */
-.sidebar-quick-actions {
-  display: none;
-  flex: 0 0 auto;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
-  margin: 8px 0 12px;
-}
-
-.sidebar-quick-action {
-  display: flex;
-  width: 46px;
-  min-height: 46px;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 3px;
-  padding: 6px 3px;
-  border: 1px solid transparent;
-  border-radius: 12px;
-  background: transparent;
-  color: var(--workspace-muted, var(--ui-color-06f8cf89ac));
-  transition: background 160ms ease, border-color 160ms ease, color 160ms ease;
-}
-
-.sidebar-quick-action svg {
-  width: 20px;
-  height: 20px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.7;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.sidebar-quick-action span {
-  font-size: 8px;
-  font-weight: 650;
-  letter-spacing: .15px;
-}
-
-.sidebar-quick-action:hover,
-.sidebar-quick-action:focus-visible {
-  color: var(--workspace-accent, var(--ui-color-628ed26e40));
-  background: var(--ui-color-a894190f24);
-  border-color: var(--ui-color-2d1adb71e0);
-  outline: none;
-}
-
-
-
-
-
-
-
-@media (min-width: 761px) {
-  .app-shell.sidebar-collapsed .sidebar-quick-actions {
-    display: flex;
-  }
-
-  .app-shell.sidebar-collapsed .topics-scroll {
-    display: none !important;
-  }
-
-  .app-shell.sidebar-collapsed .topic-search,
-.app-shell.sidebar-collapsed .recently-asked {
-    display: none !important;
-  }
-
-  .app-shell.sidebar-collapsed .sidebar-quick-action {
-    width: 46px;
-    height: 46px;
-  }
-
-  .app-shell.sidebar-collapsed .sidebar-quick-action span {
-    display: none;
-  }
-
-  .app-shell.sidebar-collapsed .sidebar-quick-action svg {
-    width: 22px;
-    height: 22px;
-  }
-}
-
-/* Keep the library scrollable only in expanded mode. */
-.topics-scroll {
-  min-height: 0;
-  overscroll-behavior: contain;
-}
-
-@media (min-width: 761px) {
-  .app-shell:not(.sidebar-collapsed) .topics-scroll {
-    display: block;
-    flex: 1 1 auto;
-    overflow-y: auto;
-    overflow-x: hidden;
-  }
-}
-
-/* Composer: rectangular chat-app surface with a dedicated glass AI-model strip. */
-.composer {
-  width: min(900px, calc(100% - 48px)) !important;
-  grid-template-columns: minmax(0, 1fr) !important;
-  gap: 0 !important;
-  padding: 13px 15px 11px !important;
-  border-radius: 22px !important;
-  border: 1px solid var(--ui-color-0634c16ca5) !important;
-  background: var(--ui-color-270b30dac3) !important;
-  box-shadow:
-    0 16px 44px var(--ui-color-ca0b96d4c2),
-    inset 0 1px 0 var(--ui-color-b36273ea47) !important;
-  backdrop-filter: blur(18px) saturate(125%);
-  -webkit-backdrop-filter: blur(18px) saturate(125%);
-}
-
-.composer-input-row {
-  min-width: 0;
-}
-
-.composer textarea {
-  min-height: 42px !important;
-  padding: 9px 7px !important;
-  font-size: 14px !important;
-  line-height: 1.55 !important;
-}
-
-
-
-
-
-
-
-
-
-.model-active-label {
-  margin-left: 3px;
-  padding: 2px 5px;
-  border: 1px solid var(--ui-color-dd5a923e1d);
-  border-radius: 5px;
-  background: var(--ui-color-b48868825b);
-  color: var(--ui-color-21008c94e7);
-  font-size: 7px;
-  font-weight: 800;
-  letter-spacing: .55px;
-}
-
-.light-theme .composer {
-  background: var(--ui-color-24433dbf28) !important;
-  border-color: var(--ui-color-26810f8349) !important;
-  box-shadow: 0 16px 44px var(--ui-color-4b7be32eb9), inset 0 1px 0 var(--ui-color-9f36b219c0) !important;
-}
-
-
-
-
-
-@media (max-width: 760px) {
-  .composer {
-    width: calc(100% - 28px) !important;
-    border-radius: 18px !important;
-    padding: 11px 12px 10px !important;
-  }
-
-  
-}
-
-
-
-/* HELMORA SIDEBAR REFINEMENT */
-.sidebar {
-  min-height: 0 !important;
-}
-.sidebar-footer {
-  margin-top: auto !important;
-  flex: 0 0 auto !important;
-  padding-bottom: max(2px, env(safe-area-inset-bottom)) !important;
-}
-
-
-
-
-.topics-scroll {
-  flex: 1 1 auto !important;
-  min-height: 0 !important;
-}
-.account-avatar svg {
-  display: block;
-  width: 19px;
-  height: 19px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.7;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-
-.app-shell.sidebar-collapsed .sidebar-footer {
-  margin-top: auto !important;
-  padding-top: 12px !important;
-}
-.app-shell.sidebar-collapsed .sidebar-quick-actions {
-  margin-top: 4px;
-  margin-bottom: 0;
-}
-.app-shell.sidebar-collapsed .sidebar-account {
-  cursor: default;
-}
-@media (min-width: 761px) {
-  .sidebar {
-    display: flex !important;
-    flex-direction: column !important;
-  }
-  .sidebar-footer {
-    margin-top: auto !important;
-  }
-}
-@media (max-width: 760px) {
-  .sidebar-footer {
-    margin-top: auto !important;
-  }
-  
-}
-
-
-/* === Unified expandable sidebar navigation: Library + Recents === */
-.sidebar-section-toggle {
-  width: 100%;
-  min-height: 64px;
-  flex: 0 0 auto;
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  margin: 0 0 8px;
-  padding: 9px 12px;
-  border: 1px solid transparent;
-  border-radius: 14px;
-  background: transparent;
-  color: var(--workspace-text, var(--ui-color-681bef6c0b));
-  text-align: left;
-  cursor: pointer;
-  transition:
-    background 160ms ease,
-    border-color 160ms ease,
-    box-shadow 160ms ease,
-    transform 160ms ease;
-}
-
-.sidebar-section-toggle:hover,
-.sidebar-section-toggle:focus-visible {
-  background: var(--workspace-hover, var(--ui-color-ca2d2fa731));
-  border-color: var(--workspace-border, var(--ui-color-895780ff49));
-  outline: none;
-}
-
-.sidebar-section-toggle:focus-visible {
-  box-shadow: 0 0 0 3px var(--ui-color-bb61e6704a);
-}
-
-.sidebar-section-toggle.is-open {
-  background: var(--workspace-surface, var(--ui-color-b36273ea47));
-  border-color: var(--workspace-border, var(--ui-color-661e9ea7f5));
-}
-
-.sidebar-section-icon {
-  width: 46px;
-  height: 46px;
-  flex: 0 0 46px;
-  display: grid;
-  place-items: center;
-  border-radius: 14px;
-  background: var(--workspace-icon-bg, var(--ui-color-661e9ea7f5));
-  color: var(--workspace-icon, var(--ui-color-3cd6a1b5ee));
-}
-
-.sidebar-section-icon svg {
-  width: 22px;
-  height: 22px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.85;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.sidebar-section-label {
-  min-width: 0;
-  color: var(--workspace-text, var(--ui-color-681bef6c0b));
-  font-size: 15px;
-  font-weight: 700;
-  letter-spacing: -.25px;
-}
-
-.sidebar-section-spacer {
-  flex: 1 1 auto;
-}
-
-.sidebar-section-chevron {
-  width: 18px;
-  height: 18px;
-  flex: 0 0 18px;
-  fill: none;
-  stroke: var(--workspace-muted, var(--ui-color-0030ed1256));
-  stroke-width: 2;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  transition: transform 160ms ease, color 160ms ease;
-}
-
-.sidebar-section-toggle:hover .sidebar-section-chevron,
-.sidebar-section-toggle.is-open .sidebar-section-chevron {
-  color: var(--workspace-accent, var(--ui-color-628ed26e40));
-}
-
-.sidebar-section-toggle .topic-count {
-  min-width: 42px;
-  height: 25px;
-  padding: 0 8px;
-  border: 0;
-  border-radius: 999px;
-  background: var(--workspace-icon-bg, var(--ui-color-661e9ea7f5));
-  color: var(--workspace-text, var(--ui-color-681bef6c0b));
-  font-size: 12px;
-  font-weight: 700;
-}
-
-.recently-asked {
-  flex: 0 0 auto;
-  margin: -1px 0 10px;
-}
-
-.library-section-toggle {
-  margin-top: 0;
-}
-
-@media (min-width: 761px) {
-  .app-shell.sidebar-collapsed .sidebar-section-toggle {
-    display: none !important;
-  }
-}
-
-@media (max-width: 760px) {
-  .sidebar-section-toggle {
-    min-height: 58px;
-    gap: 11px;
-    padding: 7px 9px;
-  }
-
-  .sidebar-section-icon {
-    width: 42px;
-    height: 42px;
-    flex-basis: 42px;
-  }
-
-  .sidebar-section-label {
-    font-size: 14px;
-  }
-}
-
-.light-theme .sidebar-section-toggle {
-  color: var(--ui-color-bed79b8fa9);
-}
-
-.light-theme .sidebar-section-label {
-  color: var(--ui-color-bed79b8fa9);
-}
-
-.light-theme .sidebar-section-icon {
-  background: var(--ui-color-c4a96b1f53);
-  color: var(--ui-color-4765a01e8c);
-}
-
-.light-theme .sidebar-section-toggle .topic-count {
-  background: var(--ui-color-8778488745);
-  color: var(--ui-color-4765a01e8c);
-}
-
-.light-theme .sidebar-section-chevron {
-  color: var(--ui-color-a9ce64acda);
-}
-
-
-/* === Final sidebar consistency pass: New Chat, Recents, Library and Theme === */
-.new-chat-button,
-.sidebar-section-toggle,
-.sidebar-theme-toggle {
-  min-height: 48px;
-  border-radius: 12px;
-  font-size: 13px;
-  font-weight: 650;
-}
-
-.new-chat-button {
-  padding: 7px 10px;
-  margin-bottom: 10px;
-  border-color: var(--workspace-border, var(--ui-color-895780ff49));
-  background: var(--workspace-surface, var(--ui-color-53fc295c4e));
-  color: var(--workspace-text, var(--ui-color-681bef6c0b));
-  box-shadow: none;
-}
-
-.new-chat-button:hover,
-.new-chat-button:focus-visible {
-  border-color: var(--workspace-accent-border, var(--ui-color-2b9e94e202));
-  background: var(--workspace-hover, var(--ui-color-bdbe0baeec));
-  transform: none;
-}
-
-.new-chat-label,
-.sidebar-section-label,
-.sidebar-footer-label {
-  font-size: 13px;
-  line-height: 1.2;
-  font-weight: 650;
-  letter-spacing: 0;
-}
-
-.sidebar-action-icon,
-.sidebar-section-icon,
-.sidebar-footer-icon {
-  width: 40px;
-  height: 40px;
-  flex: 0 0 40px;
-  display: grid;
-  place-items: center;
-  border-radius: 12px;
-  background: var(--workspace-icon-bg, var(--ui-color-9e3854f184));
-  color: var(--workspace-icon, var(--ui-color-3cd6a1b5ee));
-  border: 1px solid var(--workspace-border, var(--ui-color-9e3854f184));
-}
-
-.new-chat-plus.sidebar-action-icon {
-  font-size: 21px;
-  font-weight: 600;
-  line-height: 1;
-  color: var(--workspace-accent, var(--ui-color-f54d2572fb));
-  border-color: transparent;
-  background: var(--workspace-accent-soft, var(--ui-color-a9647d062d));
-}
-
-.sidebar-section-toggle {
-  min-height: 56px;
-  gap: 11px;
-  margin-bottom: 6px;
-  padding: 7px 10px;
-  border-color: transparent;
-}
-
-.sidebar-section-label {
-  font-weight: 650;
-}
-
-.sidebar-section-toggle .topic-count {
-  font-size: 11px;
-  min-width: 39px;
-  height: 23px;
-}
-
-.sidebar-theme-toggle {
-  min-height: 48px;
-  gap: 11px;
-  padding: 6px 10px;
-  border-radius: 12px;
-  border-color: transparent;
-  font-weight: 650;
-}
-
-.sidebar-theme-toggle:hover,
-.sidebar-theme-toggle:focus-visible {
-  border-color: var(--workspace-border, var(--ui-color-895780ff49));
-  background: var(--workspace-hover, var(--ui-color-ca2d2fa731));
-  outline: none;
-}
-
-.sidebar-footer-icon {
-  font-size: 16px;
-}
-
-.light-theme .new-chat-button,
-.light-theme .sidebar-section-toggle,
-.light-theme .sidebar-theme-toggle {
-  color: var(--ui-color-4765a01e8c);
-}
-
-.light-theme .new-chat-button {
-  background: var(--ui-color-bcd3ffb506);
-  border-color: var(--ui-color-e9cd8c08da);
-}
-
-.light-theme .new-chat-button:hover,
-.light-theme .sidebar-section-toggle:hover,
-.light-theme .sidebar-theme-toggle:hover {
-  background: var(--ui-color-f45bef7ce1);
-  border-color: var(--ui-color-ebe42da40d);
-}
-
-.light-theme .new-chat-label,
-.light-theme .sidebar-section-label,
-.light-theme .sidebar-footer-label {
-  color: var(--ui-color-4765a01e8c);
-}
-
-.light-theme .sidebar-action-icon,
-.light-theme .sidebar-section-icon,
-.light-theme .sidebar-footer-icon {
-  background: var(--ui-color-24b4c35d4f);
-  color: var(--ui-color-4765a01e8c);
-  border-color: var(--ui-color-56103238a8);
-}
-
-.light-theme .new-chat-plus.sidebar-action-icon {
-  color: var(--ui-color-2cd400a3ff);
-  background: var(--ui-color-2fe3285453);
-  border-color: transparent;
-}
-
-/* In compact desktop mode, show all four navigation actions as matching icon tiles. */
-@media (min-width: 761px) {
-  .app-shell.sidebar-collapsed .new-chat-button,
-  .app-shell.sidebar-collapsed .sidebar-quick-action,
-  .app-shell.sidebar-collapsed .sidebar-theme-toggle {
-    width: 46px;
-    min-width: 46px;
-    min-height: 46px;
-    height: 46px;
-    flex: 0 0 46px;
-    justify-content: center;
-    align-items: center;
-    gap: 0;
-    padding: 0;
-    margin-left: auto;
-    margin-right: auto;
-    border: 1px solid var(--workspace-border, var(--ui-color-661e9ea7f5));
-    border-radius: 13px;
-    background: var(--workspace-icon-bg, var(--ui-color-ca2d2fa731));
-  }
-
-  .app-shell.sidebar-collapsed .new-chat-label,
-  .app-shell.sidebar-collapsed .sidebar-quick-action span,
-  .app-shell.sidebar-collapsed .sidebar-footer-label,
-  .app-shell.sidebar-collapsed .account-details,
-  .app-shell.sidebar-collapsed .account-status-dot {
-    display: none !important;
-  }
-
-  .app-shell.sidebar-collapsed .new-chat-plus.sidebar-action-icon,
-  .app-shell.sidebar-collapsed .sidebar-footer-icon,
-  .app-shell.sidebar-collapsed .sidebar-section-icon {
-    width: 42px;
-    height: 42px;
-    flex-basis: 42px;
-    border: 0;
-    background: transparent;
-  }
-
-  .app-shell.sidebar-collapsed .sidebar-quick-actions {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 9px;
-    margin: 5px 0 10px;
-  }
-
-  .app-shell.sidebar-collapsed .sidebar-quick-action svg {
-    width: 21px;
-    height: 21px;
-  }
-
-  .app-shell.sidebar-collapsed .sidebar-footer {
-    align-items: center;
-    gap: 9px;
-  }
-
-  .app-shell.sidebar-collapsed .sidebar-theme-toggle {
-    order: 0;
-  }
-
-  .app-shell.sidebar-collapsed .sidebar-account {
-    width: 46px;
-    min-height: 46px;
-    height: 46px;
-    justify-content: center;
-    padding: 2px;
-    margin: 0 auto;
-  }
-
-  .app-shell.sidebar-collapsed .account-avatar {
-    width: 40px;
-    height: 40px;
-    flex-basis: 40px;
-  }
-
-  .app-shell.sidebar-collapsed .new-chat-button:hover,
-  .app-shell.sidebar-collapsed .sidebar-quick-action:hover,
-  .app-shell.sidebar-collapsed .sidebar-theme-toggle:hover {
-    border-color: var(--workspace-accent-border, var(--ui-color-2b9e94e202));
-    background: var(--workspace-hover, var(--ui-color-9e3854f184));
-  }
-}
-
-@media (max-width: 760px) {
-  .new-chat-button,
-  .sidebar-section-toggle,
-  .sidebar-theme-toggle {
-    min-height: 46px;
-  }
-
-  .sidebar-section-label,
-  .new-chat-label,
-  .sidebar-footer-label {
-    font-size: 13px;
-  }
-}
-
-
-
-/* =====================================================
-   HELMORA — MAIN CHAT WORKSPACE DESIGN SYSTEM
-   Landing page intentionally excluded.
-===================================================== */
-
-.app-shell {
-  --font-ui: "Inter", -apple-system, BlinkMacSystemFont,
-    "Segoe UI", sans-serif;
-  --font-code: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
-
-  --bg-canvas: #131314;
-  --bg-sidebar: #1E1F20;
-  --bg-surface: #1E1F20;
-  --bg-hover: #282A2C;
-  --bg-user: #282A2C;
-
-  --text-primary: #E3E3E3;
-  --text-secondary: #9AA0A6;
-  --text-muted: #9AA0A6;
-
-  --border-subtle: #2D2F31;
-  --active-bg: #004A77;
-  --active-text: #C2E7FF;
-
-  --code-bg: #0D0E10;
-  --code-header: #1E1F20;
-  --code-text: #E3E3E3;
 
-  --accent-gradient: linear-gradient(
-    90deg,
-    #4285F4,
-    #9B72CB,
-    #D96570
+function splitMarkdownBlocks(text) {
+  const lines = String(text || "").replace(/\r\n/g, "\n").split("\n");
+  const blocks = [];
+  let paragraphLines = [];
+  let codeLines = null;
+  let codeFence = "";
+  let codeLanguage = "";
+
+  const flushParagraph = () => {
+    paragraphLines
+      .join("\n")
+      .split(/\n{2,}/)
+      .map((block) => block.trim())
+      .filter(Boolean)
+      .forEach((content) => blocks.push({ type: "markdown", content }));
+    paragraphLines = [];
+  };
+
+  for (const line of lines) {
+    if (codeLines !== null) {
+      const trimmed = line.trim();
+      const isClosingFence =
+        trimmed.length >= codeFence.length &&
+        [...trimmed].every((character) => character === codeFence[0]);
+
+      if (isClosingFence) {
+        blocks.push({
+          type: "code",
+          language: codeLanguage,
+          content: codeLines.join("\n"),
+        });
+        codeLines = null;
+        codeFence = "";
+        codeLanguage = "";
+      } else {
+        codeLines.push(line);
+      }
+      continue;
+    }
+
+    const openingFence = line.match(/^\s{0,3}(`{3,}|~{3,})(.*)$/);
+    if (openingFence) {
+      flushParagraph();
+      codeFence = openingFence[1];
+      codeLanguage = openingFence[2].trim().split(/\s+/, 1)[0] || "";
+      codeLines = [];
+    } else {
+      paragraphLines.push(line);
+    }
+  }
+
+  if (codeLines !== null) {
+    blocks.push({
+      type: "code",
+      language: codeLanguage,
+      content: codeLines.join("\n"),
+    });
+  }
+  flushParagraph();
+
+  return blocks;
+}
+
+const MAX_MERMAID_SOURCE_LENGTH = 10000;
+
+function stripMermaidStyleDirectives(source) {
+  return source
+    .split(/\r?\n/)
+    .filter((line) => {
+      if (/^\s*(?:classDef|style)\b/i.test(line)) return false;
+      return !/^\s*class\s+[\w.-]+(?:\s*,\s*[\w.-]+)*\s+[A-Za-z_][\w-]*(?:\s*,\s*[A-Za-z_][\w-]*)*\s*;?\s*$/i.test(
+        line,
+      );
+    })
+    .join("\n");
+}
+
+async function copyTextToClipboard(value) {
+  const text = String(value ?? "");
+  try {
+    if (navigator.clipboard?.writeText && window.isSecureContext) {
+      await navigator.clipboard.writeText(text);
+      return true;
+    }
+  } catch (error) {
+    console.warn("Clipboard API unavailable; trying fallback.", error);
+  }
+  try {
+    const textarea = document.createElement("textarea");
+    textarea.value = text;
+    textarea.setAttribute("readonly", "");
+    textarea.style.position = "fixed";
+    textarea.style.opacity = "0";
+    document.body.appendChild(textarea);
+    textarea.select();
+    const copied = document.execCommand("copy");
+    textarea.remove();
+    return copied;
+  } catch (error) {
+    console.error("Unable to copy text.", error);
+    return false;
+  }
+}
+
+function MermaidDiagram({ source, theme }) {
+  const renderId = `helmora-${useId().replace(/[^a-zA-Z0-9_-]/g, "")}`;
+  const [renderResult, setRenderResult] = useState(null);
+  const [isExpanded, setIsExpanded] = useState(false);
+  const [zoom, setZoom] = useState(1);
+  const viewportRef = useRef(null);
+  const closeButtonRef = useRef(null);
+  const sourceTooLong = source.length > MAX_MERMAID_SOURCE_LENGTH;
+
+  useEffect(() => {
+    if (sourceTooLong) return undefined;
+    let cancelled = false;
+
+    async function renderDiagram() {
+      try {
+        const [{ default: mermaid }, { default: DOMPurify }] = await Promise.all([
+          import("mermaid"),
+          import("dompurify"),
+        ]);
+
+        mermaid.initialize({
+          startOnLoad: false,
+          securityLevel: "strict",
+          secure: ["securityLevel", "startOnLoad", "maxTextSize", "suppressErrorRendering", "maxEdges", "htmlLabels", "layout"],
+          maxTextSize: MAX_MERMAID_SOURCE_LENGTH,
+          suppressErrorRendering: true,
+          maxEdges: 100,
+          htmlLabels: false,
+          layout: "dagre",
+          theme: theme === "light" ? "default" : "dark",
+          themeVariables: theme === "light"
+            ? { fontFamily: "Inter, system-ui, sans-serif", fontSize: "15px", primaryColor: "#e8f4ff", primaryTextColor: "#14253b", primaryBorderColor: "#68a9d6", lineColor: "#5799c7", secondaryColor: "#eef7ff", tertiaryColor: "#f6faff" }
+            : { fontFamily: "Inter, system-ui, sans-serif", fontSize: "15px", primaryColor: "#102b49", primaryTextColor: "#e8f4ff", primaryBorderColor: "#55c8ff", lineColor: "#65b8e8", secondaryColor: "#14243b", tertiaryColor: "#0c1b30" },
+          flowchart: { curve: "basis", nodeSpacing: 38, rankSpacing: 48, padding: 14, htmlLabels: false, useMaxWidth: false },
+        });
+
+        const { svg } = await mermaid.render(renderId, stripMermaidStyleDirectives(source));
+        const sanitizedSvg = DOMPurify.sanitize(svg, {
+          USE_PROFILES: { svg: true, svgFilters: true },
+          FORBID_TAGS: ["foreignObject"],
+        });
+        if (!sanitizedSvg) throw new Error("Mermaid returned an empty diagram.");
+        if (!cancelled) setRenderResult({ source, theme, svg: sanitizedSvg, error: false });
+      } catch (error) {
+        console.error("Mermaid diagram rendering failed:", error);
+        if (!cancelled) setRenderResult({ source, theme, svg: "", error: true });
+      }
+    }
+
+    void renderDiagram();
+    return () => { cancelled = true; };
+  }, [renderId, source, sourceTooLong, theme]);
+
+  useEffect(() => {
+    if (!isExpanded) return undefined;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    setZoom(1);
+    const handleKeyDown = (event) => {
+      if (event.key === "Escape") setIsExpanded(false);
+      if ((event.ctrlKey || event.metaKey) && (event.key === "+" || event.key === "=")) {
+        event.preventDefault(); setZoom((value) => Math.min(3, Number((value + 0.2).toFixed(2))));
+      }
+      if ((event.ctrlKey || event.metaKey) && event.key === "-") {
+        event.preventDefault(); setZoom((value) => Math.max(0.4, Number((value - 0.2).toFixed(2))));
+      }
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    requestAnimationFrame(() => closeButtonRef.current?.focus());
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      window.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [isExpanded]);
+
+  const result = renderResult?.source === source && renderResult.theme === theme ? renderResult : null;
+  const hasError = sourceTooLong || result?.error;
+  const openOnKeyboard = (event) => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault(); setIsExpanded(true);
+    }
+  };
+  const changeZoom = (delta) => setZoom((value) => Math.min(3, Math.max(0.4, Number((value + delta).toFixed(2)))));
+  const expandedViewer = isExpanded && result?.svg ? createPortal(
+    <div className="diagram-lightbox" role="presentation" onMouseDown={(event) => {
+      if (event.target === event.currentTarget) setIsExpanded(false);
+    }}>
+      <section className="diagram-lightbox-panel" role="dialog" aria-modal="true" aria-label="Expanded diagram viewer">
+        <header className="diagram-lightbox-header">
+          <div className="diagram-viewer-title">
+            <strong>Diagram preview</strong>
+            <span>Scroll to explore · Esc to close</span>
+          </div>
+          <div className="diagram-lightbox-actions">
+            <div className="diagram-zoom-controls" aria-label="Diagram zoom controls">
+              <button type="button" aria-label="Zoom out" title="Zoom out" onClick={() => changeZoom(-0.2)}>−</button>
+              <span className="diagram-zoom-level">{Math.round(zoom * 100)}%</span>
+              <button type="button" aria-label="Zoom in" title="Zoom in" onClick={() => changeZoom(0.2)}>+</button>
+              <button type="button" onClick={() => { setZoom(1); if (viewportRef.current) { viewportRef.current.scrollTop = 0; viewportRef.current.scrollLeft = 0; } }}>Fit</button>
+            </div>
+            <button type="button" onClick={() => copyTextToClipboard(source)}>Copy source</button>
+            <button ref={closeButtonRef} type="button" className="diagram-lightbox-close" onClick={() => setIsExpanded(false)} aria-label="Close expanded diagram" title="Close">×</button>
+          </div>
+        </header>
+        <div className="diagram-lightbox-content" ref={viewportRef}>
+          <div className="diagram-zoom-canvas" style={{ zoom }} dangerouslySetInnerHTML={{ __html: result.svg }} />
+        </div>
+        <footer className="diagram-viewer-footer">Use the zoom controls to inspect labels and complex branches</footer>
+      </section>
+    </div>,
+    document.body,
+  ) : null;
+
+  return (
+    <>
+      <div className="code-card mermaid-card">
+        <div className="code-card-header">
+          <span>Diagram</span>
+          <div className="mermaid-card-actions">
+            {result?.svg && <button type="button" className="mermaid-expand-button" onClick={() => setIsExpanded(true)} aria-label="Maximize diagram" title="Maximize diagram"><span aria-hidden="true">⛶</span><span>Expand</span></button>}
+            <button type="button" onClick={() => copyTextToClipboard(source)}>Copy source</button>
+          </div>
+        </div>
+        {result?.svg ? (
+          <div className="mermaid-diagram" role="button" tabIndex={0} aria-label="Open generated diagram in expanded view" onClick={() => setIsExpanded(true)} onKeyDown={openOnKeyboard} title="Click to expand diagram" dangerouslySetInnerHTML={{ __html: result.svg }} />
+        ) : hasError ? (
+          <><div className="mermaid-error" role="status">{sourceTooLong ? "This diagram is too large to render. Mermaid source is shown below." : "This diagram could not be rendered. Mermaid source is shown below."}</div><pre><code>{source}</code></pre></>
+        ) : <div className="mermaid-status" role="status">Rendering diagram…</div>}
+      </div>
+      {expandedViewer}
+    </>
+  );
+}
+
+function MarkdownContent({ text, theme }) {
+  const blocks = splitMarkdownBlocks(text);
+
+  return (
+    <div className="formatted-answer">
+      {blocks.map((block, index) => {
+        if (block.type === "code") {
+          if (block.language.toLowerCase() === "mermaid") {
+            return (
+              <MermaidDiagram
+                key={index}
+                source={block.content}
+                theme={theme}
+              />
+            );
+          }
+
+          return (
+            <div className="code-card" key={index}>
+              <div className="code-card-header">
+                <span>{block.language || "CODE"}</span>
+                <button
+                  type="button"
+                  onClick={() => copyTextToClipboard(block.content)}
+                >
+                  Copy code
+                </button>
+              </div>
+              <pre>
+                <code>{block.content}</code>
+              </pre>
+            </div>
+          );
+        }
+
+        const trimmed = block.content;
+
+        if (!trimmed) return null;
+
+        const lines = trimmed.split("\n");
+
+        if (
+          lines.some((line) => line.trim().startsWith("|")) &&
+          lines.filter((line) => line.trim().startsWith("|")).length >= 2
+        ) {
+          const table = renderMarkdownTable(lines, `table-${index}`);
+
+          if (table) return table;
+        }
+
+        if (/^#{1,4}\s/.test(lines[0])) {
+          const level = Math.min(4, lines[0].match(/^#+/)[0].length);
+
+          const heading = lines[0].replace(/^#{1,4}\s+/, "");
+
+          const rest = lines.slice(1);
+
+          const Tag = `h${level + 2}`;
+
+          return (
+            <section className="answer-section" key={index}>
+              <Tag className="answer-heading">{renderInline(heading)}</Tag>
+              {rest.length > 0 && (
+                <MarkdownContent text={rest.join("\n")} theme={theme} />
+              )}
+            </section>
+          );
+        }
+
+        if (lines.every((line) => /^\s*[-*]\s+/.test(line)))
+          return (
+            <ul className="answer-list" key={index}>
+              {lines.map((line, i) => (
+                <li key={i}>{renderInline(line.replace(/^\s*[-*]\s+/, ""))}</li>
+              ))}
+            </ul>
+          );
+
+        if (lines.every((line) => /^\s*\d+[.)]\s+/.test(line)))
+          return (
+            <ol className="answer-list numbered" key={index}>
+              {lines.map((line, i) => (
+                <li key={i}>
+                  {renderInline(line.replace(/^\s*\d+[.)]\s+/, ""))}
+                </li>
+              ))}
+            </ol>
+          );
+
+        return (
+          <p className="answer-paragraph" key={index}>
+            {lines.map((line, i) => (
+              <span key={i}>
+                {renderInline(line)}
+                {i < lines.length - 1 && <br />}
+              </span>
+            ))}
+          </p>
+        );
+      })}
+    </div>
+  );
+}
+
+function MessageContent({ text, role, theme }) {
+  return role === "assistant" ? (
+    <MarkdownContent text={text} theme={theme} />
+  ) : (
+    <>{text}</>
+  );
+}
+
+const bootSteps = [
+  { status: "INIT", text: "Starting Helmora runtime" },
+
+  { status: "LOAD", text: "Loading cloud and DevOps learning library" },
+
+  { status: "INIT", text: "Preparing chat interface and Markdown renderer" },
+
+  {
+    status: "CHECK",
+    text: "Chat API will be contacted when you send a message",
+  },
+
+  { status: "READY", text: "Frontend startup sequence complete" },
+];
+
+function BootScreen({ onComplete, step }) {
+  const visibleSteps = bootSteps.slice(0, step + 1);
+
+  const progress = Math.min(
+    100,
+    Math.round((step / (bootSteps.length - 1)) * 100),
   );
 
-  font-family: var(--font-ui) !important;
-  color: var(--text-primary) !important;
-  background: var(--bg-canvas) !important;
-  color-scheme: dark;
-}
-
-.app-shell[data-theme="light"] {
-  --bg-canvas: #FFFFFF;
-  --bg-sidebar: #F0F4F9;
-  --bg-surface: #F0F4F9;
-  --bg-hover: #E9EEF6;
-  --bg-user: #E9EEF6;
-
-  --text-primary: #1F1F1F;
-  --text-secondary: #5F6368;
-  --text-muted: #5F6368;
-
-  --border-subtle: #E0E3E7;
-  --active-bg: #D3E3FD;
-  --active-text: #041E49;
-
-  --code-bg: #1E1F20;
-  --code-header: #282A2C;
-  --code-text: #E3E3E3;
-
-  color-scheme: light;
-}
-
-/* Main workspace surfaces */
-.app-shell,
-.app-shell .chat-main,
-.app-shell .chat-scroll {
-  background: var(--bg-canvas) !important;
-  color: var(--text-primary) !important;
-  transition: background-color .2s ease, color .2s ease;
-}
-
-.app-shell .sidebar {
-  background: var(--bg-sidebar) !important;
-  border-right: 1px solid var(--border-subtle) !important;
-  transition: background-color .2s ease, color .2s ease;
-}
-
-.app-shell .topbar {
-  background: var(--bg-canvas) !important;
-  border-bottom: 1px solid var(--border-subtle) !important;
-  color: var(--text-primary) !important;
-}
-
-/* Typography */
-.app-shell,
-.app-shell button,
-.app-shell input,
-.app-shell textarea {
-  font-family: var(--font-ui) !important;
-}
-
-.app-shell .message-bubble,
-.app-shell .answer-paragraph,
-.app-shell .formatted-answer {
-  color: var(--text-primary) !important;
-  font-size: 16px;
-  line-height: 1.65;
-  letter-spacing: -.01em;
-}
-
-.app-shell .sidebar,
-.app-shell .sidebar button {
-  font-size: 14px;
-  font-weight: 500;
-}
-
-.app-shell .welcome-panel h1 {
-  color: var(--text-primary) !important;
-  font-family: var(--font-ui) !important;
-  letter-spacing: -.045em;
-}
-
-.app-shell .welcome-panel h1 em {
-  background: var(--accent-gradient);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent !important;
-}
-
-/* Sidebar navigation */
-.app-shell .new-chat-button,
-.app-shell .sidebar-section-toggle,
-.app-shell .sidebar-theme-toggle,
-.app-shell .sidebar-quick-action {
-  color: var(--text-primary) !important;
-  transition: background-color .2s ease, color .2s ease;
-}
-
-.app-shell .new-chat-button:hover,
-.app-shell .sidebar-section-toggle:hover,
-.app-shell .sidebar-theme-toggle:hover,
-.app-shell .sidebar-quick-action:hover {
-  background: var(--bg-hover) !important;
-}
-
-.app-shell .topic-button.active,
-.app-shell .topic-button:hover {
-  background: var(--active-bg) !important;
-  color: var(--active-text) !important;
-  border-color: transparent !important;
-}
-
-.app-shell .stack-group,
-.app-shell .stack-heading,
-.app-shell .stack-children {
-  background: var(--bg-surface) !important;
-  border-color: var(--border-subtle) !important;
-}
-
-.app-shell .stack-toggle,
-.app-shell .category-toggle,
-.app-shell .resource-list,
-.app-shell .recent-item {
-  color: var(--text-primary) !important;
-}
-
-/* Starter cards and recent items */
-.app-shell .recently-asked {
-  background: var(--bg-surface) !important;
-  border-color: var(--border-subtle) !important;
-  color: var(--text-primary) !important;
-  box-shadow: none !important;
-  transition: background-color .2s ease, color .2s ease;
-}
-
-
-
-/* User message bubble */
-.app-shell .message-row.user .message-bubble {
-  background: var(--bg-user) !important;
-  color: var(--text-primary) !important;
-  border: 1px solid var(--border-subtle) !important;
-}
-
-/* Composer */
-.app-shell .composer {
-  background: var(--bg-surface) !important;
-  border: 1px solid var(--border-subtle) !important;
-  box-shadow: none !important;
-  transition: background-color .2s ease, color .2s ease,
-    border-color .2s ease;
-}
-
-.app-shell .composer:focus-within {
-  background: var(--bg-hover) !important;
-  border-color: var(--border-subtle) !important;
-}
-
-.app-shell .composer textarea {
-  color: var(--text-primary) !important;
-  font-family: var(--font-ui) !important;
-  font-size: 16px !important;
-}
-
-.app-shell .composer textarea::placeholder {
-  color: var(--text-muted) !important;
-}
-
-/* Code blocks remain dark in both themes */
-.app-shell .code-card {
-  background: var(--code-bg) !important;
-  border: 1px solid var(--border-subtle) !important;
-}
-
-.app-shell .code-card-header {
-  background: var(--code-header) !important;
-  color: var(--code-text) !important;
-  border-bottom: 1px solid var(--border-subtle) !important;
-}
-
-.app-shell .code-card-header button {
-  color: var(--code-text) !important;
-}
-
-.app-shell .code-card pre {
-  background: var(--code-bg) !important;
-  color: var(--code-text) !important;
-  font-family: var(--font-code) !important;
-  font-size: 14px !important;
-  line-height: 1.5 !important;
-}
-
-.app-shell .inline-code {
-  background: var(--code-header) !important;
-  color: var(--code-text) !important;
-  border-color: var(--border-subtle) !important;
-  font-family: var(--font-code) !important;
-}
-
-/* Tables */
-.app-shell .answer-table {
-  background: var(--bg-surface) !important;
-  color: var(--text-primary) !important;
-}
-
-.app-shell .answer-table th,
-.app-shell .answer-table td {
-  background: var(--bg-surface) !important;
-  color: var(--text-primary) !important;
-  border-color: var(--border-subtle) !important;
-}
-
-.app-shell .answer-table th {
-  background: var(--bg-hover) !important;
-}
-
-/* AI avatar */
-
-
-/* Muted labels */
-.app-shell .welcome-panel p,
-.app-shell .connection-status small {
-  color: var(--text-secondary) !important;
-}
-
-/* Consistent transitions */
-.app-shell .sidebar,
-.app-shell .message-bubble,
-.app-shell .composer,
-.app-shell .topbar,
-.app-shell .stack-group {
-  transition: background-color .2s ease, color .2s ease,
-    border-color .2s ease;
-}
-
-
-/* =========================================================
-   HELMORA MAIN APP — FINAL UI REQUIREMENTS
-   Scoped to .app-shell so the landing page is unchanged.
-========================================================= */
-
-.app-shell,
-.app-shell > .sidebar,
-.app-shell > .chat-main {
-  border-radius: 0 !important;
-  margin: 0 !important;
-}
-
-.app-shell {
-  --bg-canvas: #131314;
-  --bg-sidebar: #1E1F20;
-  --bg-surface: #1E1F20;
-  --bg-hover: #282A2C;
-  --bg-user: #282A2C;
-  --code-bg: #0D0E10;
-  --code-header: #1E1F20;
-  overflow: hidden;
-}
-
-.app-shell[data-theme="light"] {
-  --bg-canvas: #FFFFFF;
-  --bg-sidebar: #F0F4F9;
-  --bg-surface: #F0F4F9;
-  --bg-hover: #E9EEF6;
-  --bg-user: #E9EEF6;
-  --code-bg: #1E1F20;
-  --code-header: #282A2C;
-}
-
-.app-shell,
-.app-shell .chat-main,
-.app-shell .chat-scroll {
-  background: var(--bg-canvas) !important;
-}
-
-.app-shell > .sidebar {
-  background: var(--bg-sidebar) !important;
-}
-
-.app-shell .composer,
-.app-shell .composer-input-row {
-  background: var(--bg-surface) !important;
-}
-
-.app-shell .message-row.user .message-bubble {
-  background: var(--bg-user) !important;
-}
-
-.app-shell .code-card,
-.app-shell .code-card pre {
-  background: var(--code-bg) !important;
-}
-
-.app-shell .code-card-header {
-  background: var(--code-header) !important;
-}
-
-/* Model selection lives inside the plus-button popover. */
-.app-shell .model-menu-action {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-}
-
-.app-shell .model-menu-copy {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-  text-align: left;
-}
-
-.app-shell .model-menu-copy small {
-  color: var(--text-secondary);
-  font-size: 11px;
-}
-
-.app-shell .model-menu-chevron {
-  color: var(--text-secondary);
-  font-size: 19px;
-}
-
-.app-shell .model-details-option {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  margin: 4px 8px 8px;
-  padding: 11px 12px;
-  border: 1px solid var(--border-subtle);
-  border-radius: 9px;
-  background: var(--bg-hover);
-  color: var(--text-primary);
-  font-size: 12px;
-}
-
-.app-shell .model-details-option .model-active-label {
-  margin-left: auto;
-}
-
-/* Recents now begins directly with chat rows; retain per-row delete controls. */
-.app-shell .recently-asked {
-  padding-top: 7px;
-}
-
-.app-shell .recent-list {
-  margin-top: 0 !important;
-}
-
-.app-shell .recent-delete {
-  opacity: 1;
-  pointer-events: auto;
-}
-
-@media (max-width: 760px) {
-  .app-shell {
-    border-radius: 0 !important;
-  }
-}
-
-
-/* =========================================================
-   HELMORA UI FIXES — compact navigation, composer focus,
-   consistent send gradient, and theme-aware attachment menu.
-   Scoped to .app-shell so the landing page remains untouched.
-========================================================= */
-
-/* Compact ChatGPT-style sidebar navigation */
-.app-shell .brand {
-  margin-bottom: 18px !important;
-  padding: 0 4px 14px !important;
-  border-bottom: 1px solid var(--border-subtle, var(--ui-color-661e9ea7f5));
-}
-.app-shell .new-chat-button,
-.app-shell .sidebar-section-toggle {
-  min-height: 42px !important;
-  height: auto !important;
-  margin: 0 0 2px !important;
-  padding: 7px 10px !important;
-  gap: 11px !important;
-  border: 1px solid transparent !important;
-  border-radius: 9px !important;
-  background: transparent !important;
-  box-shadow: none !important;
-}
-.app-shell .new-chat-button:hover,
-.app-shell .sidebar-section-toggle:hover,
-.app-shell .sidebar-section-toggle.is-open {
-  background: var(--bg-hover) !important;
-  border-color: transparent !important;
-}
-.app-shell .new-chat-label,
-.app-shell .sidebar-section-label {
-  font-size: 14px !important;
-  font-weight: 600 !important;
-  letter-spacing: 0 !important;
-}
-.app-shell .new-chat-plus.sidebar-action-icon,
-.app-shell .sidebar-section-icon {
-  display: inline-flex !important;
-  width: 20px !important;
-  height: 20px !important;
-  min-width: 20px !important;
-  flex: 0 0 20px !important;
-  align-items: center !important;
-  justify-content: center !important;
-  padding: 0 !important;
-  margin: 0 !important;
-  border: 0 !important;
-  border-radius: 0 !important;
-  background: transparent !important;
-  color: var(--text-primary) !important;
-  font-size: 18px !important;
-  line-height: 1 !important;
-}
-.app-shell .new-chat-plus.sidebar-action-icon svg,
-.app-shell .sidebar-section-icon svg {
-  display: block !important;
-  width: 19px !important;
-  height: 19px !important;
-  fill: none !important;
-  stroke: currentColor !important;
-  stroke-width: 1.8 !important;
-  stroke-linecap: round !important;
-  stroke-linejoin: round !important;
-}
-.app-shell .sidebar-section-chevron {
-  width: 16px !important;
-  height: 16px !important;
-}
-.app-shell .sidebar-section-toggle .topic-count {
-  min-width: 38px !important;
-  height: 22px !important;
-  padding: 0 7px !important;
-  font-size: 11px !important;
-}
-.app-shell .sidebar-quick-actions {
-  display: none !important;
-}
-.app-shell .recently-asked {
-  margin: 1px 0 7px !important;
-  padding: 0 4px !important;
-}
-.app-shell .recent-list {
-  gap: 2px !important;
-}
-.app-shell .recent-item {
-  min-height: 32px !important;
-  padding: 6px 8px !important;
-  border-radius: 7px !important;
-}
-.app-shell .sidebar-footer {
-  padding-top: 10px !important;
-  gap: 6px !important;
-}
-.app-shell .sidebar-theme-toggle {
-  min-height: 40px !important;
-  padding: 6px 10px !important;
-  gap: 11px !important;
-  border-radius: 9px !important;
-  background: transparent !important;
-}
-.app-shell .sidebar-theme-toggle .sidebar-footer-icon {
-  width: 20px !important;
-  height: 20px !important;
-  min-width: 20px !important;
-  flex: 0 0 20px !important;
-  border: 0 !important;
-  border-radius: 0 !important;
-  background: transparent !important;
-  font-size: 17px !important;
-}
-.app-shell .sidebar-account {
-  min-height: 48px !important;
-  padding: 7px 9px !important;
-  border-radius: 10px !important;
-}
-.app-shell:not(.sidebar-collapsed) .sidebar {
-  padding-top: 16px !important;
-}
-.app-shell.sidebar-collapsed .new-chat-button,
-.app-shell.sidebar-collapsed .sidebar-section-toggle,
-.app-shell.sidebar-collapsed .sidebar-theme-toggle {
-  min-height: 42px !important;
-}
-
-/* Textarea stays transparent in every browser interaction state.
-   Focus feedback belongs to the full composer pill. */
-.app-shell .composer {
-  transition: border-color 180ms ease, background-color 180ms ease,
-    box-shadow 180ms ease !important;
-}
-.app-shell .composer:hover {
-  border-color: var(--ui-color-1782936bf7) !important;
-  box-shadow: 0 12px 34px var(--ui-color-414b3197b4),
-    0 0 0 3px var(--ui-color-2a464d4d9e) !important;
-}
-.app-shell .composer:focus-within {
-  border-color: var(--ui-color-ca011249b5) !important;
-  background: var(--bg-surface) !important;
-  box-shadow: 0 12px 36px var(--ui-color-68e6d026ca),
-    0 0 0 3px var(--ui-color-c1a65fa5bc) !important;
-}
-.app-shell .composer textarea,
-.app-shell .composer textarea:hover,
-.app-shell .composer textarea:focus,
-.app-shell .composer textarea:focus-visible,
-.app-shell .composer textarea:active {
-  background: transparent !important;
-  border: 0 !important;
-  outline: none !important;
-  box-shadow: none !important;
-  -webkit-appearance: none !important;
-  appearance: none !important;
-}
-.app-shell .composer-input-row,
-.app-shell .composer-input-row:focus-within {
-  background: transparent !important;
-}
-
-/* Same soft iridescent send action in both themes. */
-.app-shell .send-button:not(:disabled),
-.app-shell[data-theme="light"] .send-button:not(:disabled) {
-  background: linear-gradient(135deg, var(--ui-color-ea5f24703c) 0%, var(--ui-color-d01f93f457) 52%, var(--ui-color-872602fcd7) 100%) !important;
-  color: var(--ui-color-bed57a806d) !important;
-  box-shadow: 0 2px 9px var(--ui-color-fa191a535b) !important;
-}
-.app-shell .send-button:not(:disabled):hover,
-.app-shell[data-theme="light"] .send-button:not(:disabled):hover {
-  background: linear-gradient(135deg, var(--ui-color-ea5f24703c) 0%, var(--ui-color-d01f93f457) 52%, var(--ui-color-872602fcd7) 100%) !important;
-  color: var(--ui-color-bed57a806d) !important;
-  filter: brightness(1.045) saturate(1.04);
-  transform: translateY(-1px) scale(1.035) !important;
-}
-.app-shell .send-button:not(:disabled) .send-icon,
-.app-shell[data-theme="light"] .send-button:not(:disabled) .send-icon {
-  stroke: currentColor !important;
-}
-.app-shell .send-button:disabled {
-  background: var(--bg-hover) !important;
-  color: var(--text-muted) !important;
-  box-shadow: none !important;
-}
-
-/* Attachment + popover menu uses theme tokens in both modes. */
-.app-shell .chat-main > .composer .composer-upload-menu,
-.app-shell .composer-upload-menu {
-  border: 1px solid var(--border-subtle, var(--ui-color-895780ff49)) !important;
-  border-radius: 14px !important;
-  background: var(--bg-surface) !important;
-  color: var(--text-primary) !important;
-  box-shadow: 0 16px 38px var(--ui-color-d5b06a13ce) !important;
-  -webkit-backdrop-filter: blur(18px);
-  backdrop-filter: blur(18px);
-}
-.app-shell .composer-upload-option,
-.app-shell .composer-upload-option strong,
-.app-shell .model-menu-copy strong {
-  color: var(--text-primary) !important;
-}
-.app-shell .composer-upload-option {
-  border-radius: 9px !important;
-  background: transparent !important;
-}
-.app-shell .composer-upload-option small,
-.app-shell .model-menu-copy small,
-.app-shell .model-menu-chevron {
-  color: var(--text-secondary) !important;
-}
-.app-shell .composer-upload-option:hover,
-.app-shell .composer-upload-option:focus-visible,
-.app-shell .composer-upload-option:active {
-  background: var(--bg-hover) !important;
-  color: var(--text-primary) !important;
-  outline: none !important;
-}
-.app-shell .composer-upload-option .upload-icon {
-  color: var(--text-secondary) !important;
-}
-.app-shell .model-details-option {
-  border-color: var(--border-subtle) !important;
-  background: var(--bg-hover) !important;
-  color: var(--text-primary) !important;
-}
-.app-shell .model-details-option strong {
-  color: var(--text-primary) !important;
-}
-.app-shell[data-theme="light"] .composer-upload-menu {
-  border-color: var(--ui-color-cfc9596a2e) !important;
-  background: var(--ui-color-4eb70e250b) !important;
-  color: var(--ui-color-53e46f2d83) !important;
-  box-shadow: 0 16px 38px var(--ui-color-374773b344) !important;
-}
-.app-shell[data-theme="light"] .composer-upload-option,
-.app-shell[data-theme="light"] .composer-upload-option strong,
-.app-shell[data-theme="light"] .model-menu-copy strong,
-.app-shell[data-theme="light"] .model-details-option,
-.app-shell[data-theme="light"] .model-details-option strong {
-  color: var(--ui-color-53e46f2d83) !important;
-}
-.app-shell[data-theme="light"] .composer-upload-option small,
-.app-shell[data-theme="light"] .model-menu-copy small,
-.app-shell[data-theme="light"] .model-menu-chevron,
-.app-shell[data-theme="light"] .composer-upload-option .upload-icon {
-  color: var(--ui-color-e6256ec5b9) !important;
-}
-.app-shell[data-theme="light"] .composer-upload-option:hover,
-.app-shell[data-theme="light"] .composer-upload-option:focus-visible {
-  background: var(--ui-color-3054ede296) !important;
-  color: var(--ui-color-53e46f2d83) !important;
-}
-.app-shell[data-theme="light"] .model-details-option {
-  border-color: var(--ui-color-6c0d45f2c5) !important;
-  background: var(--ui-color-ae7cebd483) !important;
-}
-
-
-
-/* ==========================================================
-   HELMORA CONVERSATION CLEANUP
-   Clean message stream, minimal topbar, theme-aware headings,
-   and inline animated thinking indicator.
-   Scoped to the app shell; landing/boot screens are untouched.
-========================================================== */
-.app-shell .topbar {
-  border-bottom: 0 !important;
-  box-shadow: none !important;
-}
-
-.app-shell .messages .message-row { gap: 0 !important; }
-
-.app-shell .messages .message-content {
-  max-width: min(820px, 100%) !important;
-  width: 100%;
-}
-.app-shell .messages .message-row.assistant .message-content {
-  margin-left: 0 !important;
-  margin-right: auto !important;
-}
-.app-shell .messages .message-row.user .message-content {
-  max-width: min(72%, 680px) !important;
-  margin-left: auto !important;
-  margin-right: 0 !important;
-}
-.app-shell .messages .message-row.assistant .message-bubble {
-  padding: 0 !important;
-  border: 0 !important;
-  border-radius: 0 !important;
-  background: transparent !important;
-  box-shadow: none !important;
-}
-.app-shell .messages .message-row.user .message-bubble {
-  border-radius: 19px 19px 5px 19px !important;
-}
-
-/* Assistant headings use primary text rather than the old purple accent. */
-.app-shell .messages .message-row.assistant .answer-heading,
-.app-shell .messages .message-row.assistant .formatted-answer h1,
-.app-shell .messages .message-row.assistant .formatted-answer h2,
-.app-shell .messages .message-row.assistant .formatted-answer h3,
-.app-shell .messages .message-row.assistant .formatted-answer h4,
-.app-shell .messages .message-row.assistant .message-bubble h1,
-.app-shell .messages .message-row.assistant .message-bubble h2,
-.app-shell .messages .message-row.assistant .message-bubble h3,
-.app-shell .messages .message-row.assistant .message-bubble h4 {
-  color: var(--ui-color-914c777fd2) !important;
-}
-.app-shell.light-theme .messages .message-row.assistant .answer-heading,
-.app-shell.light-theme .messages .message-row.assistant .formatted-answer h1,
-.app-shell.light-theme .messages .message-row.assistant .formatted-answer h2,
-.app-shell.light-theme .messages .message-row.assistant .formatted-answer h3,
-.app-shell.light-theme .messages .message-row.assistant .formatted-answer h4,
-.app-shell.light-theme .messages .message-row.assistant .message-bubble h1,
-.app-shell.light-theme .messages .message-row.assistant .message-bubble h2,
-.app-shell.light-theme .messages .message-row.assistant .message-bubble h3,
-.app-shell.light-theme .messages .message-row.assistant .message-bubble h4 {
-  color: var(--ui-color-53e46f2d83) !important;
-}
-
-/* Single inline faded thinking label with a gentle shimmer and pulsing dots. */
-.app-shell .thinking-row .message-content { max-width: 100% !important; }
-.app-shell .thinking-status {
-  display: inline-flex !important;
-  align-items: baseline !important;
-  gap: 5px !important;
-  min-height: 28px !important;
-  margin: 2px 0 0 !important;
-  color: var(--ui-color-1841491c56) !important;
-  font-size: 13px !important;
-  font-weight: 500 !important;
-  letter-spacing: .01em;
-  line-height: 1.5 !important;
-  animation: helmora-thinking-breathe 2.2s ease-in-out infinite;
-}
-.app-shell .thinking-label {
-  display: inline-block;
-  color: inherit !important;
-  background: linear-gradient(90deg, var(--ui-color-205ef21302) 0%, var(--ui-color-bb301196fd) 45%, var(--ui-color-205ef21302) 75%);
-  background-size: 220% 100%;
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  animation: helmora-thinking-shimmer 2.8s ease-in-out infinite;
-}
-.app-shell .thinking-ellipsis {
-  display: inline-flex !important;
-  align-items: center !important;
-  gap: 3px !important;
-  height: auto !important;
-  vertical-align: baseline;
-}
-.app-shell .thinking-ellipsis i {
-  width: 3px !important;
-  height: 3px !important;
-  border-radius: 50% !important;
-  background: currentColor !important;
-  opacity: .3;
-  animation: helmora-thinking-inline-dot 1.25s ease-in-out infinite !important;
-}
-.app-shell .thinking-ellipsis i:nth-child(2) { animation-delay: 180ms !important; }
-.app-shell .thinking-ellipsis i:nth-child(3) { animation-delay: 360ms !important; }
-.app-shell.light-theme .thinking-status { color: var(--ui-color-dc1f4631af) !important; }
-.app-shell.light-theme .thinking-label {
-  background-image: linear-gradient(90deg, var(--ui-color-0b33a110ff) 0%, var(--ui-color-7c94452dc5) 45%, var(--ui-color-0b33a110ff) 75%);
-}
-.app-shell.light-theme .thinking-ellipsis i { background: var(--ui-color-dc1f4631af) !important; }
-@keyframes helmora-thinking-breathe {
-  0%, 100% { opacity: .62; }
-  50% { opacity: 1; }
-}
-@keyframes helmora-thinking-shimmer {
-  0% { background-position: 100% 50%; }
-  100% { background-position: -120% 50%; }
-}
-@keyframes helmora-thinking-inline-dot {
-  0%, 65%, 100% { opacity: .25; transform: translateY(0); }
-  32% { opacity: .8; transform: translateY(-2px); }
-}
-@media (prefers-reduced-motion: reduce) {
-  .app-shell .thinking-status,
-  .app-shell .thinking-label,
-  .app-shell .thinking-ellipsis i { animation: none !important; }
-  .app-shell .thinking-label {
-    -webkit-text-fill-color: currentColor;
-    background: none;
-  }
-}
-
-
-/* ==========================================================
-   HELMORA SIDEBAR + CONVERSATION UX PATCH
-   Scoped to the application workspace; preserves landing page.
-========================================================== */
-@media (min-width: 761px) {
-  .app-shell {
-    grid-template-columns: var(--sidebar-width, 270px) minmax(0, 1fr) !important;
-  }
-  .app-shell.sidebar-collapsed {
-    grid-template-columns: 76px minmax(0, 1fr) !important;
-  }
-  .app-shell:not(.sidebar-collapsed) .sidebar {
-    position: relative !important;
-  }
-  .sidebar-resize-handle {
-    position: absolute;
-    z-index: 100;
-    top: 0;
-    right: -4px;
-    width: 9px;
-    height: 100%;
-    cursor: col-resize;
-    touch-action: none;
-    background: transparent;
-  }
-  .sidebar-resize-handle::after {
-    content: "";
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    left: 4px;
-    width: 1px;
-    background: transparent;
-    transition: background-color .18s ease, width .18s ease;
-  }
-  .sidebar-resize-handle:hover::after,
-  .sidebar-is-resizing .sidebar-resize-handle::after {
-    width: 2px;
-    background: var(--ui-color-c29f7876c1);
-  }
-  .app-shell.sidebar-collapsed .sidebar-resize-handle {
-    display: none;
-  }
-}
-.sidebar-is-resizing,
-.sidebar-is-resizing * {
-  cursor: col-resize !important;
-  user-select: none !important;
-}
-.sidebar-back-button,
-.sidebar-quick-action,
-.new-chat-button,
-.sidebar-section-toggle,
-.sidebar-theme-toggle,
-.sidebar-account {
-  transition:
-    background-color .18s cubic-bezier(.22, 1, .36, 1),
-    border-color .18s cubic-bezier(.22, 1, .36, 1),
-    color .18s cubic-bezier(.22, 1, .36, 1),
-    transform .18s cubic-bezier(.22, 1, .36, 1),
-    box-shadow .18s cubic-bezier(.22, 1, .36, 1) !important;
-}
-.sidebar-back-button,
-.sidebar-quick-action,
-.new-chat-button,
-.sidebar-theme-toggle {
-  position: relative;
-}
-.sidebar-back-button {
-  display: flex;
-  align-items: center;
-  gap: 13px;
-  width: 100%;
-  min-height: 44px;
-  margin: 4px 0 8px;
-  padding: 9px 13px;
-  border: 1px solid transparent;
-  border-radius: 11px;
-  background: transparent;
-  color: var(--text-primary, var(--ui-color-fd9323d03b));
-  text-align: left;
-  font: inherit;
-  font-size: 13px;
-  font-weight: 600;
-  cursor: pointer;
-}
-.sidebar-back-icon {
-  display: inline-grid;
-  place-items: center;
-  width: 23px;
-  min-width: 23px;
-  font-size: 20px;
-  line-height: 1;
-  transition: transform .18s cubic-bezier(.22, 1, .36, 1);
-}
-.sidebar-back-label { white-space: nowrap; }
-.sidebar-back-button:hover,
-.sidebar-quick-action:hover,
-.new-chat-button:hover,
-.sidebar-section-toggle:hover,
-.sidebar-theme-toggle:hover,
-.sidebar-account:hover {
-  background: var(--ui-color-3c76bcf7a9) !important;
-  border-color: var(--ui-color-0f1c00d7e3) !important;
-  transform: translateX(2px);
-}
-.sidebar-back-button:hover .sidebar-back-icon {
-  transform: translateX(-3px);
-}
-.sidebar-quick-action:hover svg,
-.new-chat-button:hover .sidebar-action-icon,
-.sidebar-theme-toggle:hover .sidebar-footer-icon,
-.sidebar-account:hover .account-avatar {
-  transform: scale(1.06);
-}
-.sidebar-quick-action svg,
-.sidebar-action-icon,
-.sidebar-footer-icon,
-.account-avatar {
-  transition: transform .18s cubic-bezier(.22, 1, .36, 1);
-}
-.sidebar-quick-actions {
-  display: none !important;
-}
-.app-shell.sidebar-collapsed .sidebar-quick-actions {
-  display: flex !important;
-  flex-direction: column;
-  align-items: center;
-  gap: 8px;
-  width: 100%;
-  margin: 6px 0 10px;
-}
-.app-shell.sidebar-collapsed .sidebar-quick-action {
-  display: flex !important;
-  align-items: center;
-  justify-content: center;
-  width: 46px;
-  min-width: 46px;
-  height: 46px;
-  min-height: 46px;
-  padding: 0;
-  margin: 0 auto;
-  border: 1px solid transparent;
-  border-radius: 12px;
-  background: transparent;
-  color: var(--text-primary, var(--ui-color-fd9323d03b));
-}
-.app-shell.sidebar-collapsed .sidebar-quick-action span {
-  display: none !important;
-}
-.app-shell.sidebar-collapsed .sidebar-quick-action svg {
-  width: 21px;
-  height: 21px;
-}
-.app-shell.sidebar-collapsed .sidebar-back-button {
-  justify-content: center;
-  width: 46px;
-  min-width: 46px;
-  height: 46px;
-  min-height: 46px;
-  padding: 0;
-  margin: 4px auto 8px;
-  border-radius: 12px;
-}
-.app-shell.sidebar-collapsed .sidebar-back-label {
-  display: none !important;
-}
-.app-shell.sidebar-collapsed .sidebar-back-icon {
-  width: auto;
-  min-width: 0;
-}
-.app-shell.sidebar-collapsed .sidebar-section-toggle {
-  display: none !important;
-}
-.app-shell.sidebar-collapsed .new-chat-button {
-  justify-content: center;
-  width: 46px;
-  min-width: 46px;
-  height: 46px;
-  min-height: 46px;
-  padding: 0;
-  margin-inline: auto;
-}
-.app-shell.sidebar-collapsed .sidebar-theme-toggle,
-.app-shell.sidebar-collapsed .sidebar-account {
-  justify-content: center;
-  transition: background-color .18s cubic-bezier(.22, 1, .36, 1),
-    transform .18s cubic-bezier(.22, 1, .36, 1) !important;
-}
-.app-shell.sidebar-collapsed .sidebar-theme-toggle:hover,
-.app-shell.sidebar-collapsed .sidebar-account:hover,
-.app-shell.sidebar-collapsed .sidebar-quick-action:hover,
-.app-shell.sidebar-collapsed .sidebar-back-button:hover,
-.app-shell.sidebar-collapsed .new-chat-button:hover {
-  transform: translateY(-1px) scale(1.035);
-  background: var(--ui-color-3c76bcf7a9) !important;
-}
-.app-shell.light-theme .sidebar-back-button,
-.app-shell.light-theme .sidebar-quick-action,
-.app-shell.light-theme .sidebar-theme-toggle,
-.app-shell.light-theme .sidebar-account {
-  color: var(--ui-color-761d91cc0b);
-}
-.app-shell.light-theme .sidebar-back-button:hover,
-.app-shell.light-theme .sidebar-quick-action:hover,
-.app-shell.light-theme .new-chat-button:hover,
-.app-shell.light-theme .sidebar-section-toggle:hover,
-.app-shell.light-theme .sidebar-theme-toggle:hover,
-.app-shell.light-theme .sidebar-account:hover {
-  background: var(--ui-color-3054ede296) !important;
-  border-color: var(--ui-color-a7a3d68d00) !important;
-}
-.app-shell .messages .message-row {
-  display: flex !important;
-  width: 100% !important;
-  min-width: 0 !important;
-}
-.app-shell .messages .message-row.user {
-  justify-content: flex-end !important;
-  align-self: stretch !important;
-}
-.app-shell .messages .message-row.user .message-content {
-  width: auto !important;
-  max-width: min(72%, 680px) !important;
-  margin-left: auto !important;
-  margin-right: 0 !important;
-  align-self: flex-end !important;
-  text-align: left !important;
-}
-.app-shell .messages .message-row.user .message-bubble {
-  width: fit-content;
-  max-width: 100%;
-  margin-left: auto !important;
-  text-align: left !important;
-}
-.app-shell .messages .message-row.assistant {
-  justify-content: flex-start !important;
-}
-.app-shell .messages .message-row.assistant .message-content {
-  margin-left: 0 !important;
-  margin-right: auto !important;
-  align-self: flex-start !important;
-}
-@media (max-width: 760px) {
-  .sidebar-resize-handle { display: none !important; }
-  .sidebar-back-button { min-height: 44px; }
-  .app-shell.sidebar-collapsed .sidebar-quick-actions { display: none !important; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .sidebar-back-button,
-  .sidebar-quick-action,
-  .new-chat-button,
-  .sidebar-section-toggle,
-  .sidebar-theme-toggle,
-  .sidebar-account,
-  .sidebar-back-icon,
-  .sidebar-quick-action svg,
-  .sidebar-action-icon,
-  .sidebar-footer-icon,
-  .account-avatar {
-    transition: none !important;
-  }
-}
-
-
-/* ==========================================================
-   HELMORA NAVIGATION + SCROLL-TO-BOTTOM REFINEMENT
-   Appended overrides: preserves the existing landing page,
-   chat rendering, attachments, Mermaid and composer styling.
-========================================================== */
-
-/* Keep the expanded sidebar navigation compact and consistent. */
-@media (min-width: 761px) {
-  .app-shell:not(.sidebar-collapsed) .sidebar {
-    padding: 18px 16px 14px !important;
-  }
-}
-.brand {
-  margin-bottom: 12px !important;
-}
-.new-chat-button {
-  min-height: 40px !important;
-  margin: 0 0 2px !important;
-  padding: 7px 10px !important;
-  gap: 10px !important;
-}
-.sidebar-back-button {
-  min-height: 40px !important;
-  margin: 0 0 2px !important;
-  padding: 7px 10px !important;
-  gap: 10px !important;
-}
-.sidebar-back-icon {
-  width: 23px !important;
-  min-width: 23px !important;
-  height: 23px;
-  font-size: 0 !important;
-}
-.sidebar-back-icon svg {
-  display: block;
-  width: 21px;
-  height: 21px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.8;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-.sidebar-section-toggle {
-  min-height: 40px !important;
-  margin: 0 !important;
-  padding: 7px 10px !important;
-  gap: 10px !important;
-  border-radius: 10px !important;
-}
-.sidebar-section-icon {
-  width: 23px !important;
-  height: 23px !important;
-  flex: 0 0 23px !important;
-  border-radius: 0 !important;
-  background: transparent !important;
-}
-.sidebar-section-icon svg {
-  width: 21px !important;
-  height: 21px !important;
-}
-.sidebar-section-label {
-  font-size: 13px !important;
-  font-weight: 650 !important;
-}
-.sidebar-section-chevron {
-  width: 16px !important;
-  height: 16px !important;
-  transform: rotate(0deg);
-}
-.sidebar-section-toggle.is-open .sidebar-section-chevron {
-  transform: rotate(90deg);
-}
-.sidebar-section-toggle .topic-count {
-  min-width: 34px !important;
-  height: 22px !important;
-  font-size: 11px !important;
-}
-.recently-asked {
-  margin: 0 0 3px !important;
-  animation: helmora-sidebar-panel-in 180ms ease both;
-}
-.library-section-toggle + input.topic-search,
-.library-section-toggle ~ .topics-scroll {
-  animation: helmora-sidebar-panel-in 180ms ease both;
-}
-@keyframes helmora-sidebar-panel-in {
-  from { opacity: 0; transform: translateY(-4px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-.sidebar-quick-actions {
-  gap: 2px !important;
-}
-.app-shell.sidebar-collapsed .sidebar-quick-actions {
-  margin: 2px 0 8px !important;
-  gap: 4px !important;
-}
-.app-shell.sidebar-collapsed .sidebar-back-button,
-.app-shell.sidebar-collapsed .new-chat-button,
-.app-shell.sidebar-collapsed .sidebar-quick-action {
-  width: 46px !important;
-  min-width: 46px !important;
-  height: 42px !important;
-  min-height: 42px !important;
-  margin: 0 auto 2px !important;
-  padding: 0 !important;
-  border-radius: 10px !important;
-}
-.app-shell.sidebar-collapsed .sidebar-back-icon svg {
-  width: 21px;
-  height: 21px;
-}
-.app-shell.sidebar-collapsed .sidebar-quick-action svg {
-  width: 21px !important;
-  height: 21px !important;
-}
-.app-shell.sidebar-collapsed .brand {
-  margin-bottom: 12px !important;
-}
-
-/* Sidebar icons and labels adapt to the light theme. */
-.light-theme .sidebar-back-button,
-.light-theme .sidebar-section-toggle,
-.light-theme .sidebar-section-label {
-  color: var(--ui-color-761d91cc0b) !important;
-}
-.light-theme .sidebar-section-toggle.is-open {
-  background: var(--ui-color-c31c0bf806) !important;
-}
-.light-theme .sidebar-back-button:hover,
-.light-theme .sidebar-section-toggle:hover {
-  background: var(--ui-color-3054ede296) !important;
-}
-
-/* The main chat pane anchors the floating jump button above the composer. */
-.chat-main {
-  position: relative !important;
-  min-height: 0;
-}
-.scroll-to-bottom-button {
-  position: absolute;
-  z-index: 35;
-  left: 50%;
-  bottom: 104px;
-  display: grid;
-  place-items: center;
-  width: 36px;
-  height: 36px;
-  min-width: 36px;
-  min-height: 36px;
-  padding: 0;
-  border: 1px solid var(--ui-color-57b962ee7c);
-  border-radius: 50%;
-  background: var(--ui-color-f6041d2863);
-  color: var(--ui-color-914c777fd2);
-  box-shadow: 0 4px 14px var(--ui-color-d28dc1ac1d);
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-  transform: translate(-50%, 9px) scale(.92);
-  transition:
-    opacity 180ms ease,
-    transform 180ms cubic-bezier(.2, .8, .2, 1),
-    visibility 180ms ease,
-    background-color 160ms ease;
-}
-.scroll-to-bottom-button.is-visible {
-  opacity: 1;
-  visibility: visible;
-  pointer-events: auto;
-  transform: translate(-50%, 0) scale(1);
-}
-.scroll-to-bottom-button:hover {
-  background: var(--ui-color-3c76bcf7a9);
-}
-.scroll-to-bottom-button:active {
-  transform: translate(-50%, 0) scale(.95);
-}
-.scroll-to-bottom-button:focus-visible {
-  outline: 2px solid var(--ui-color-d5e969967b);
-  outline-offset: 3px;
-}
-.scroll-to-bottom-button svg {
-  display: block;
-  width: 18px;
-  height: 18px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.9;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-.light-theme .scroll-to-bottom-button {
-  background: var(--ui-color-4eb70e250b);
-  border-color: var(--ui-color-522cb3155b);
-  color: var(--ui-color-53e46f2d83);
-  box-shadow: 0 4px 14px var(--ui-color-522cb3155b);
-}
-.light-theme .scroll-to-bottom-button:hover {
-  background: var(--ui-color-ae7cebd483);
-}
-@media (max-width: 760px) {
-  .scroll-to-bottom-button {
-    bottom: calc(92px + env(safe-area-inset-bottom));
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .sidebar-section-toggle,
-  .sidebar-back-button,
-  .new-chat-button,
-  .scroll-to-bottom-button {
-    transition: none !important;
-  }
-  .recently-asked,
-  .library-section-toggle + input.topic-search,
-  .library-section-toggle ~ .topics-scroll {
-    animation: none !important;
-  }
-}
-
-
-/* =========================================================
-   HELMORA BRAND + SIDEBAR POLISH (theme-aware)
-   ========================================================= */
-
-
-.brand-mark {
-  background: transparent !important;
-  color: var(--ui-color-914c777fd2) !important;
-}
-.boot-logo {
-  background: transparent !important;
-  color: var(--ui-color-914c777fd2) !important;
-  box-shadow: none !important;
-}
-
-.light-theme .brand-mark,
-.light-theme .boot-logo {
-  color: var(--ui-color-c0217ef6d2) !important;
-}
-
-
-
-
-/* Keep Library's vertical-books glyph identical in the icon rail and row. */
-.sidebar-quick-action[aria-label="Open Library"] svg,
-.sidebar-section-toggle.library-section-toggle .sidebar-section-icon svg {
-  width: 22px;
-  height: 22px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.85;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-/* The main pane owns the toggle; never let its dimensions follow sidebar width. */
-.topbar,
-.topbar-leading,
-.sidebar-toggle {
-  flex-shrink: 0;
-}
-.sidebar-toggle {
-  width: 36px !important;
-  min-width: 36px !important;
-  max-width: 36px !important;
-  flex: 0 0 36px !important;
-}
-
-/* Stable account footer proportions while the resize handle is dragged. */
-.sidebar-footer,
-.sidebar-account {
-  width: 100%;
-  min-width: 0;
-  max-width: 100%;
-  flex-shrink: 0;
-}
-.sidebar-account {
-  box-sizing: border-box;
-  overflow: hidden;
-}
-.account-avatar,
-.account-status-dot {
-  flex-shrink: 0 !important;
-}
-.account-details {
-  flex: 1 1 0;
-  min-width: 0;
-  overflow: hidden;
-}
-.account-details strong,
-.account-details small {
-  display: block;
-  max-width: 100%;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-.light-theme .account-avatar {
-  background: var(--ui-color-3054ede296) !important;
-  border: 1px solid var(--ui-color-522cb3155b) !important;
-  color: var(--ui-color-53e46f2d83) !important;
-}
-.light-theme .account-avatar svg {
-  stroke: currentColor !important;
-}
-
-/* Width animates on click; pointer-driven resizing remains immediate. */
-.app-shell {
-  grid-template-columns: var(--sidebar-width, 270px) minmax(0, 1fr) !important;
-  transition: grid-template-columns 0.24s cubic-bezier(0.22, 1, 0.36, 1);
-}
-.app-shell.sidebar-collapsed {
-  grid-template-columns: 64px minmax(0, 1fr) !important;
-}
-.sidebar {
-  transition:
-    padding 0.24s cubic-bezier(0.22, 1, 0.36, 1),
-    background-color 0.2s ease;
-}
-.app-shell.sidebar-collapsed .sidebar {
-  padding: 18px 8px 12px !important;
-}
-body.sidebar-is-resizing .app-shell,
-body.sidebar-is-resizing .sidebar {
-  transition: none !important;
-}
-body.sidebar-is-resizing {
-  cursor: col-resize;
-  user-select: none;
-}
-
-/* Labels compress and fade instead of abruptly disappearing. */
-.brand-copy,
-.new-chat-label,
-.sidebar-back-label,
-.sidebar-quick-action span,
-.sidebar-footer-label,
-.account-details {
-  min-width: 0;
-  max-width: 240px;
-  opacity: 1;
-  transform: translateX(0);
-  overflow: hidden;
-  transition:
-    max-width 0.24s cubic-bezier(0.22, 1, 0.36, 1),
-    opacity 0.16s ease,
-    transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
-}
-.app-shell.sidebar-collapsed .brand-copy,
-.app-shell.sidebar-collapsed .new-chat-label,
-.app-shell.sidebar-collapsed .sidebar-back-label,
-.app-shell.sidebar-collapsed .sidebar-quick-action span,
-.app-shell.sidebar-collapsed .sidebar-footer-label,
-.app-shell.sidebar-collapsed .account-details {
-  display: block !important;
-  max-width: 0 !important;
-  flex: 0 0 0 !important;
-  opacity: 0 !important;
-  transform: translateX(-8px);
-  visibility: hidden;
-  pointer-events: none;
-}
-.app-shell.sidebar-collapsed .brand {
-  justify-content: center;
-  gap: 0 !important;
-  margin-inline: 0 !important;
-}
-.app-shell.sidebar-collapsed .brand-mark {
-  width: 42px !important;
-  height: 42px !important;
-  flex-basis: 42px !important;
-}
-.app-shell.sidebar-collapsed .new-chat-button,
-.app-shell.sidebar-collapsed .sidebar-back-button,
-.app-shell.sidebar-collapsed .sidebar-quick-action {
-  flex-shrink: 0;
-  margin-inline: auto !important;
-}
-.app-shell.sidebar-collapsed .sidebar-account {
-  width: 44px !important;
-  min-width: 44px !important;
-  max-width: 44px !important;
-  min-height: 44px;
-  padding: 5px !important;
-  margin-inline: auto;
-  justify-content: center;
-}
-.app-shell.sidebar-collapsed .account-avatar {
-  width: 32px;
-  height: 32px;
-  flex-basis: 32px;
-}
-.app-shell.sidebar-collapsed .sidebar-footer {
-  align-items: center;
-}
-@media (min-width: 761px) {
-  .app-shell.sidebar-collapsed .sidebar-section-toggle {
-    display: none !important;
-  }
-}
-@media (max-width: 760px) {
-  .app-shell.sidebar-collapsed {
-    grid-template-columns: minmax(0, 1fr) !important;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .app-shell,
-  .sidebar,
-  .brand-copy,
-  .new-chat-label,
-  .sidebar-back-label,
-  .sidebar-quick-action span,
-  .sidebar-footer-label,
-  .account-details {
-    transition-duration: 0.01ms !important;
-  }
-}
-
-
-/* Final Helmora sparkle mark: keep the inline SVG theme-adaptive.
-   This rule intentionally overrides legacy CloudSaathi logo filters/colors. */
-
-
-
-
-
-
-
-
-
-
-/* =========================================================
-   HELMORA LOGO AS A REUSABLE ASSET
-   Uses src/assets/logos/helmora.svg everywhere in the app.
-   The SVG asset is charcoal; invert it for dark surfaces.
-   ========================================================= */
-
-
-
-
-
-
-
-
-/* In light theme the charcoal asset is shown without a filter. */
-
-
-
-/* =========================================================
-   HELMORA BRAND ASSET — src/assets/logos/helmora.svg
-   The SVG artwork is charcoal. Invert it on dark surfaces;
-   show its native charcoal artwork on light surfaces.
-   ========================================================= */
-.helmora-logo {
-  display: block !important;
-  width: 38px !important;
-  height: 38px !important;
-  min-width: 0;
-  flex: 0 0 auto !important;
-  object-fit: contain !important;
-  filter: brightness(0) invert(1) !important;
-  opacity: 1 !important;
-}
-.helmora-logo.small {
-  width: 26px !important;
-  height: 26px !important;
-}
-.brand-mark .helmora-logo {
-  width: 39px !important;
-  height: 39px !important;
-}
-
-
-.boot-logo .helmora-logo {
-  width: 50px !important;
-  height: 50px !important;
-}
-
-.light-theme .helmora-logo,
-.app-shell.light-theme .helmora-logo,
-.landing-light .helmora-logo {
-  filter: none !important;
-}
-
-/* =========================================================
-   HELMORA — LANDING HERO + SIDEBAR ICON ALIGNMENT
-   Final overrides for the attached UI refinement.
-   ========================================================= */
-
-/* Remove the landing logo slot from layout and lift the full hero group. */
-.landing-page .landing-compact-hero .landing-hero-copy {
-  transform: translateY(-44px);
-}
-.landing-page .landing-compact-hero .landing-hero-copy > h1 {
-  margin-top: 0 !important;
-}
-@media (max-width: 760px) {
-  .landing-page .landing-compact-hero .landing-hero-copy {
-    transform: translateY(-20px);
-  }
-}
-
-/* A single icon rail starts 12px from the sidebar's left edge.
-   Its 40px column keeps every navigation glyph on the same center axis. */
-.app-shell .sidebar {
-  padding-left: 12px !important;
-  padding-right: 12px !important;
-}
-.app-shell.sidebar-collapsed .sidebar {
-  padding-left: 12px !important;
-  padding-right: 12px !important;
-}
-.app-shell .brand {
-  width: 100%;
-  min-width: 0;
-  gap: 10px !important;
-}
-.app-shell .brand-mark {
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  width: 40px !important;
-  min-width: 40px !important;
-  height: 40px !important;
-  flex: 0 0 40px !important;
-  padding: 0 !important;
-  margin: 0 !important;
-  background: transparent !important;
-}
-.app-shell .brand-mark .helmora-logo {
-  width: 20px !important;
-  height: 20px !important;
-  min-width: 20px !important;
-  flex: 0 0 20px !important;
-}
-
-/* Shared fixed icon column for every expanded navigation row. */
-.app-shell .new-chat-button,
-.app-shell .sidebar-back-button,
-.app-shell .sidebar-section-toggle,
-.app-shell .sidebar-theme-toggle {
-  box-sizing: border-box;
-  width: 100%;
-  min-width: 0;
-  padding-left: 0 !important;
-  padding-right: 10px !important;
-  gap: 10px !important;
-}
-.app-shell .new-chat-button .sidebar-action-icon,
-.app-shell .sidebar-back-button .sidebar-back-icon,
-.app-shell .sidebar-section-toggle .sidebar-section-icon,
-.app-shell .sidebar-theme-toggle .sidebar-footer-icon {
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  width: 40px !important;
-  min-width: 40px !important;
-  max-width: 40px !important;
-  height: 36px !important;
-  flex: 0 0 40px !important;
-  margin: 0 !important;
-  padding: 0 !important;
-}
-.app-shell .new-chat-button .sidebar-action-icon svg,
-.app-shell .sidebar-back-button .sidebar-back-icon svg,
-.app-shell .sidebar-section-toggle .sidebar-section-icon svg {
-  width: 19px !important;
-  height: 19px !important;
-  flex: 0 0 19px !important;
-}
-.app-shell .sidebar-theme-toggle .sidebar-footer-icon {
-  font-size: 17px !important;
-  line-height: 1 !important;
-}
-
-/* Quick-action rows use the same 40px column; inner padding preserves
-   the 20–22px visual glyph size while centering it on the icon axis. */
-.app-shell .sidebar-quick-action {
-  box-sizing: border-box;
-  width: 100%;
-  min-width: 0;
-  padding-left: 0 !important;
-  padding-right: 10px !important;
-  gap: 10px !important;
-}
-.app-shell .sidebar-quick-action > svg {
-  box-sizing: border-box;
-  display: block;
-  width: 40px !important;
-  min-width: 40px !important;
-  height: 36px !important;
-  flex: 0 0 40px !important;
-  padding: 8px 10px;
-}
-
-/* Collapsed rail: center the same 40px column at x=32px (64px rail). */
-.app-shell.sidebar-collapsed .brand {
-  width: 40px !important;
-  min-width: 40px !important;
-  justify-content: center !important;
-  margin-left: auto !important;
-  margin-right: auto !important;
-}
-.app-shell.sidebar-collapsed .brand-mark {
-  width: 40px !important;
-  min-width: 40px !important;
-  flex-basis: 40px !important;
-}
-.app-shell.sidebar-collapsed .new-chat-button,
-.app-shell.sidebar-collapsed .sidebar-back-button,
-.app-shell.sidebar-collapsed .sidebar-section-toggle,
-.app-shell.sidebar-collapsed .sidebar-quick-action,
-.app-shell.sidebar-collapsed .sidebar-theme-toggle {
-  width: 40px !important;
-  min-width: 40px !important;
-  max-width: 40px !important;
-  height: 40px !important;
-  min-height: 40px !important;
-  padding: 0 !important;
-  margin-left: auto !important;
-  margin-right: auto !important;
-  justify-content: center !important;
-}
-.app-shell.sidebar-collapsed .new-chat-button .sidebar-action-icon,
-.app-shell.sidebar-collapsed .sidebar-back-button .sidebar-back-icon,
-.app-shell.sidebar-collapsed .sidebar-section-toggle .sidebar-section-icon,
-.app-shell.sidebar-collapsed .sidebar-theme-toggle .sidebar-footer-icon {
-  width: 40px !important;
-  min-width: 40px !important;
-  max-width: 40px !important;
-  flex: 0 0 40px !important;
-}
-.app-shell.sidebar-collapsed .sidebar-quick-action > svg {
-  width: 40px !important;
-  min-width: 40px !important;
-  height: 40px !important;
-  padding: 9px 10px;
-}
-
-/* Footer controls keep the same icon centerline and do not stretch. */
-.app-shell .sidebar-footer {
-  width: 100%;
-  min-width: 0;
-  padding-left: 0 !important;
-  padding-right: 0 !important;
-}
-.app-shell .sidebar-theme-toggle {
-  display: flex;
-  align-items: center;
-  min-height: 40px;
-  margin: 0 0 8px !important;
-}
-.app-shell.sidebar-collapsed .sidebar-footer {
-  align-items: center !important;
-}
-.app-shell.sidebar-collapsed .sidebar-theme-toggle {
-  margin: 0 auto 8px !important;
-}
-.app-shell.sidebar-collapsed .sidebar-account {
-  margin-left: auto !important;
-  margin-right: auto !important;
-}
-
-
-
-/* =========================================================
-   HELMORA SIDEBAR — Gemini-inspired, fixed 40px icon rail
-   The icon rail begins 10px from the sidebar edge in both
-   expanded (260px default) and collapsed (60px) layouts.
-   ========================================================= */
-
-.app-shell {
-  --sidebar-rail-width: 40px;
-  --sidebar-rail-left: 10px;
-  grid-template-columns: var(--sidebar-width, 260px) minmax(0, 1fr) !important;
-}
-
-.app-shell.sidebar-collapsed {
-  grid-template-columns: 60px minmax(0, 1fr) !important;
-}
-
-.app-shell .sidebar {
-  width: 100%;
-  min-width: 0;
-  padding: 12px 10px !important;
-  gap: 0;
-  border-right: 1px solid var(--border, var(--ui-color-ebffb21079));
-  overflow: hidden;
-}
-
-.app-shell .brand {
-  position: relative;
-  display: grid !important;
-  grid-template-columns: 40px minmax(0, 1fr) 38px;
-  align-items: center;
-  column-gap: 10px !important;
-  width: 100%;
-  min-width: 0;
-  min-height: 40px;
-  margin: 0 0 16px !important;
-  padding: 0 !important;
-  border: 0 !important;
-  border-bottom: 0 !important;
-  background: transparent !important;
-}
-
-.app-shell .brand-mark {
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  width: 40px !important;
-  min-width: 40px !important;
-  max-width: 40px !important;
-  height: 38px !important;
-  min-height: 38px !important;
-  flex: 0 0 40px !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  border: 0 !important;
-  border-radius: 10px !important;
-  background: transparent !important;
-}
-
-.app-shell .brand-mark .helmora-logo {
-  display: block !important;
-  width: 20px !important;
-  min-width: 20px !important;
-  height: 20px !important;
-  flex: 0 0 20px !important;
-  object-fit: contain !important;
-}
-
-.app-shell .brand-copy {
-  min-width: 0;
-  max-width: none !important;
-  opacity: 1;
-  visibility: visible;
-  overflow: hidden;
-}
-
-.app-shell .brand-copy .cloudsaathi-wordmark {
-  display: block;
-  margin: 0;
-  color: var(--sidebar-text, var(--ui-color-fd9323d03b)) !important;
-  font-size: 18px !important;
-  font-weight: 500 !important;
-  line-height: 1.2;
-  letter-spacing: -0.01em !important;
-  white-space: nowrap;
-}
-
-.app-shell .brand-copy .cloudsaathi-wordmark span {
-  display: none !important;
-}
-
-.app-shell .brand .sidebar-toggle {
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  justify-self: end;
-  width: 38px !important;
-  min-width: 38px !important;
-  max-width: 38px !important;
-  height: 38px !important;
-  min-height: 38px !important;
-  flex: 0 0 38px !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  border: 1px solid var(--ui-color-ddaf538ba5) !important;
-  border-radius: 12px !important;
-  background: transparent !important;
-  color: var(--sidebar-text, var(--ui-color-fd9323d03b)) !important;
-  cursor: pointer;
-  transition: background-color 160ms ease, border-color 160ms ease;
-}
-
-.app-shell .brand .sidebar-toggle:hover {
-  background: var(--ui-color-b3a3e8cf62) !important;
-  border-color: var(--ui-color-d04678e84f) !important;
-}
-
-.app-shell .brand .sidebar-toggle svg {
-  display: block;
-  width: 19px !important;
-  height: 19px !important;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.8;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.app-shell .new-chat-button,
-.app-shell .sidebar-back-button,
-.app-shell .sidebar-quick-action,
-.app-shell .sidebar-section-toggle,
-.app-shell .sidebar-theme-toggle {
-  box-sizing: border-box !important;
-  display: flex !important;
-  align-items: center !important;
-  width: 100% !important;
-  min-width: 0 !important;
-  min-height: 38px !important;
-  height: 38px !important;
-  margin: 2px 0 !important;
-  padding: 0 10px 0 0 !important;
-  gap: 10px !important;
-  border: 0 !important;
-  border-radius: 9999px !important;
-  background: transparent !important;
-  color: var(--sidebar-text, var(--ui-color-fd9323d03b)) !important;
-  text-align: left;
-  font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
-  font-size: 14px !important;
-  font-weight: 500;
-  line-height: 1.2;
-  box-shadow: none !important;
-  cursor: pointer;
-  transition: background-color 150ms ease, color 150ms ease;
-}
-
-.app-shell .new-chat-button:hover,
-.app-shell .sidebar-back-button:hover,
-.app-shell .sidebar-quick-action:hover,
-.app-shell .sidebar-section-toggle:hover,
-.app-shell .sidebar-theme-toggle:hover {
-  background: var(--ui-color-b3a3e8cf62) !important;
-}
-
-.app-shell .new-chat-button .sidebar-action-icon,
-.app-shell .sidebar-back-button .sidebar-back-icon,
-.app-shell .sidebar-section-toggle .sidebar-section-icon,
-.app-shell .sidebar-theme-toggle .sidebar-footer-icon,
-.app-shell .sidebar-quick-action .sidebar-quick-icon-slot {
-  box-sizing: border-box !important;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  width: 40px !important;
-  min-width: 40px !important;
-  max-width: 40px !important;
-  height: 38px !important;
-  min-height: 38px !important;
-  flex: 0 0 40px !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  border-radius: 10px;
-  background: transparent !important;
-}
-
-.app-shell .new-chat-button .sidebar-action-icon svg,
-.app-shell .sidebar-back-button .sidebar-back-icon svg,
-.app-shell .sidebar-section-toggle .sidebar-section-icon svg,
-.app-shell .sidebar-quick-action .sidebar-quick-icon-slot svg {
-  display: block;
-  width: 18px !important;
-  min-width: 18px !important;
-  height: 18px !important;
-  min-height: 18px !important;
-  flex: 0 0 18px !important;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.85;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.app-shell .sidebar-theme-toggle .sidebar-footer-icon {
-  color: inherit !important;
-  font-size: 18px !important;
-  line-height: 1 !important;
-}
-
-.app-shell .sidebar-quick-action > span:not(.sidebar-quick-icon-slot),
-.app-shell .sidebar-section-label,
-.app-shell .new-chat-label,
-.app-shell .sidebar-back-label,
-.app-shell .sidebar-footer-label {
-  min-width: 0;
-  max-width: none !important;
-  overflow: hidden;
-  color: inherit;
-  font-size: 14px !important;
-  font-weight: 500 !important;
-  line-height: 1.2;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-  opacity: 1;
-  visibility: visible;
-}
-
-.app-shell .sidebar-quick-actions {
-  display: none !important;
-}
-
-.app-shell .sidebar-section-toggle {
-  flex: 0 0 38px;
-}
-
-.app-shell .sidebar-section-toggle .sidebar-section-spacer {
-  flex: 1 1 auto;
-}
-
-.app-shell .sidebar-section-toggle .topic-count {
-  flex: 0 0 auto;
-  margin-left: auto;
-}
-
-.app-shell .sidebar-section-toggle .sidebar-section-chevron {
-  width: 15px;
-  height: 15px;
-  flex: 0 0 15px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.8;
-}
-
-.app-shell .sidebar-footer {
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: stretch !important;
-  width: 100% !important;
-  min-width: 0 !important;
-  margin-top: auto !important;
-  padding: 8px 0 0 !important;
-  border: 0 !important;
-  border-top: 0 !important;
-  gap: 6px;
-}
-
-.app-shell .sidebar-theme-toggle {
-  flex: 0 0 38px;
-  margin: 0 !important;
-}
-
-.app-shell .sidebar-account {
-  display: flex !important;
-  align-items: center !important;
-  width: 100% !important;
-  min-width: 0 !important;
-  max-width: 100% !important;
-  min-height: 40px !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  gap: 10px !important;
-  border: 0 !important;
-  border-radius: 9999px !important;
-  background: transparent !important;
-  box-shadow: none !important;
-}
-
-.app-shell .account-avatar {
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  width: 40px !important;
-  min-width: 40px !important;
-  max-width: 40px !important;
-  height: 38px !important;
-  min-height: 38px !important;
-  flex: 0 0 40px !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  border-radius: 9999px !important;
-}
-
-.app-shell .account-avatar svg {
-  display: block;
-  width: 19px;
-  height: 19px;
-}
-
-.app-shell .account-details {
-  flex: 1 1 auto;
-  min-width: 0;
-  max-width: none !important;
-  opacity: 1;
-  visibility: visible;
-}
-
-.app-shell .account-status-dot {
-  flex: 0 0 8px;
-  margin-left: auto;
-  margin-right: 10px;
-}
-
-.app-shell.sidebar-collapsed .sidebar-quick-actions {
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: flex-start !important;
-  width: 40px !important;
-  min-width: 40px !important;
-  margin: 2px 0 8px !important;
-  padding: 0 !important;
-  gap: 2px !important;
-}
-.app-shell.sidebar-collapsed .sidebar-section-toggle {
-  display: none !important;
-}
-
-/* Collapsed: keep the rail exactly 60px wide. Every icon slot,
-   including the brand and guest avatar, is centered at x = 30px. */
-.app-shell.sidebar-collapsed .sidebar {
-  padding: 12px 10px !important;
-}
-
-.app-shell.sidebar-collapsed .brand {
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: center !important;
-  justify-content: flex-start !important;
-  width: 40px !important;
-  min-width: 40px !important;
-  min-height: auto;
-  margin: 0 0 14px !important;
-  padding: 0 !important;
-  gap: 6px !important;
-}
-
-.app-shell.sidebar-collapsed .brand-mark {
-  width: 40px !important;
-  min-width: 40px !important;
-  height: 38px !important;
-  flex: 0 0 38px !important;
-}
-
-.app-shell.sidebar-collapsed .brand-copy {
-  display: none !important;
-}
-
-.app-shell.sidebar-collapsed .brand .sidebar-toggle {
-  position: static !important;
-  justify-self: auto !important;
-  width: 40px !important;
-  min-width: 40px !important;
-  max-width: 40px !important;
-  height: 38px !important;
-  flex: 0 0 38px !important;
-  margin: 0 !important;
-}
-
-.app-shell.sidebar-collapsed .new-chat-button,
-.app-shell.sidebar-collapsed .sidebar-back-button,
-.app-shell.sidebar-collapsed .sidebar-quick-action,
-.app-shell.sidebar-collapsed .sidebar-theme-toggle {
-  display: flex !important;
-  justify-content: flex-start !important;
-  width: 40px !important;
-  min-width: 40px !important;
-  max-width: 40px !important;
-  height: 38px !important;
-  min-height: 38px !important;
-  margin: 2px 0 !important;
-  padding: 0 !important;
-  gap: 0 !important;
-  border-radius: 10px !important;
-}
-
-.app-shell.sidebar-collapsed .new-chat-button .sidebar-action-icon,
-.app-shell.sidebar-collapsed .sidebar-back-button .sidebar-back-icon,
-.app-shell.sidebar-collapsed .sidebar-theme-toggle .sidebar-footer-icon,
-.app-shell.sidebar-collapsed .sidebar-quick-action .sidebar-quick-icon-slot,
-.app-shell.sidebar-collapsed .account-avatar {
-  width: 40px !important;
-  min-width: 40px !important;
-  max-width: 40px !important;
-  height: 38px !important;
-  min-height: 38px !important;
-  flex: 0 0 40px !important;
-}
-
-.app-shell.sidebar-collapsed .new-chat-label,
-.app-shell.sidebar-collapsed .sidebar-back-label,
-.app-shell.sidebar-collapsed .sidebar-quick-action > span:not(.sidebar-quick-icon-slot),
-.app-shell.sidebar-collapsed .sidebar-section-label,
-.app-shell.sidebar-collapsed .sidebar-section-spacer,
-.app-shell.sidebar-collapsed .sidebar-section-chevron,
-.app-shell.sidebar-collapsed .topic-count,
-.app-shell.sidebar-collapsed .sidebar-footer-label,
-.app-shell.sidebar-collapsed .account-details,
-.app-shell.sidebar-collapsed .account-status-dot {
-  display: none !important;
-}
-
-.app-shell.sidebar-collapsed .sidebar-footer {
-  align-items: flex-start !important;
-  padding-top: 8px !important;
-  border: 0 !important;
-}
-
-.app-shell.sidebar-collapsed .sidebar-theme-toggle {
-  margin: 0 0 6px !important;
-}
-
-.app-shell.sidebar-collapsed .sidebar-account {
-  display: flex !important;
-  justify-content: flex-start !important;
-  width: 40px !important;
-  min-width: 40px !important;
-  max-width: 40px !important;
-  min-height: 38px !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  border: 0 !important;
-  background: transparent !important;
-}
-
-.app-shell.sidebar-collapsed .sidebar-resize-handle {
-  display: none;
-}
-
-/* Theme-aware Gemini-style hover surfaces. */
-.app-shell.light-theme .new-chat-button:hover,
-.app-shell.light-theme .sidebar-back-button:hover,
-.app-shell.light-theme .sidebar-quick-action:hover,
-.app-shell.light-theme .sidebar-section-toggle:hover,
-.app-shell.light-theme .sidebar-theme-toggle:hover {
-  background: var(--ui-color-000dc4704a) !important;
-}
-
-.app-shell.light-theme .brand .sidebar-toggle {
-  border-color: var(--ui-color-522cb3155b) !important;
-  color: var(--ui-color-6b1019b209) !important;
-}
-
-.app-shell.light-theme .brand .sidebar-toggle:hover {
-  background: var(--ui-color-000dc4704a) !important;
-}
-
-@media (max-width: 760px) {
-  .app-shell.sidebar-collapsed {
-    grid-template-columns: minmax(0, 1fr) !important;
+  return (
+    <div className="boot-screen" role="status" aria-live="polite">
+      <div className="boot-window">
+        <div className="boot-titlebar">
+          <div className="boot-lights">
+            <i />
+            <i />
+            <i />
+          </div>
+          <span>helmora — startup console</span>
+          <span className="boot-version">v1.0</span>
+        </div>
+
+        <div className="boot-brand">
+          <div className="boot-logo">
+            <HelmoraLogo />
+          </div>
+          <div>
+            <h1 className="cloudsaathi-wordmark">
+              Helmora<span>.</span>
+            </h1>
+            <p>AI mentor for cloud and DevOps</p>
+          </div>
+        </div>
+
+        <div className="boot-terminal">
+          <div className="boot-command">
+            <span>$</span> helmora --initialize
+          </div>
+          {visibleSteps.map((line, index) => (
+            <div
+              className={`boot-line ${line.status === "READY" ? "is-ready" : ""}`}
+              key={line.text}
+            >
+              <span className="boot-time">
+                [{String(index + 1).padStart(2, "0")}]
+              </span>
+              <span className="boot-status">{line.status}</span>
+              <span className="boot-line-text">{line.text}</span>
+            </div>
+          ))}
+          {step < bootSteps.length - 1 && (
+            <div className="boot-cursor-line">
+              <span className="boot-cursor" /> executing startup tasks...
+            </div>
+          )}
+        </div>
+
+        <div className="boot-progress-meta">
+          <span>
+            {step === bootSteps.length - 1
+              ? "SYSTEM READY"
+              : "INITIALIZING SYSTEM"}
+          </span>
+          <span>{progress}%</span>
+        </div>
+        <div className="boot-progress">
+          <div style={{ width: `${progress}%` }} />
+        </div>
+        <div className="boot-footer">
+          <span>
+            <i /> Frontend initialized locally
+          </span>
+          <button type="button" onClick={onComplete}>
+            Skip intro ↗
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function LandingPage({
+  onEnter,
+  onExitComplete,
+  isExiting,
+  theme,
+}) {
+  useEffect(() => {
+    const nodes = document.querySelectorAll(".landing-reveal");
+
+    if (!("IntersectionObserver" in window)) {
+      nodes.forEach((node) => node.classList.add("is-visible"));
+
+      return undefined;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.14, rootMargin: "0px 0px -35px 0px" },
+    );
+
+    nodes.forEach((node) => observer.observe(node));
+
+    return () => observer.disconnect();
+  }, []);
+
+  return (
+    <div
+      id="landing-top"
+      className={`landing-page ${theme === "light" ? "landing-light" : ""} ${isExiting ? "is-exiting" : ""}`}
+      onAnimationEnd={(event) => {
+        if (isExiting && event.target === event.currentTarget) onExitComplete();
+      }}
+    >
+      <div className="landing-ambient ambient-one" />
+      <div className="landing-ambient ambient-two" />
+      <div className="landing-grid" />
+      <div className="landing-motion-field" aria-hidden="true">
+        <span className="landing-float-shape shape-one" />
+        <span className="landing-float-shape shape-two" />
+        <span className="landing-float-shape shape-three" />
+        <span className="landing-float-shape shape-four" />
+        <span className="landing-float-shape shape-five" />
+        <span className="landing-float-shape shape-six" />
+        <span className="landing-float-shape shape-seven" />
+      </div>
+
+      <main id="home">
+        <section className="landing-hero landing-compact-hero">
+          <div className="landing-hero-copy landing-reveal">
+            <h1>
+              Hi, I'm <span>Helmora.</span>
+            </h1>
+
+            <p>
+              Your AI mentor for cloud and DevOps. What would you like to learn
+              today?
+            </p>
+
+            <div className="landing-hero-actions">
+              <button
+                className="landing-primary"
+                type="button"
+                onClick={onEnter}
+              >
+                Ask your first question <span>↗</span>
+              </button>
+              <button
+                className="landing-secondary landing-secondary-button"
+                type="button"
+                onClick={onEnter}
+              >
+                Try as guest
+              </button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  );
+}
+
+function App() {
+  const [showLanding, setShowLanding] = useState(true);
+
+  const [landingExiting, setLandingExiting] = useState(false);
+
+  const [homeEntering, setHomeEntering] = useState(false);
+
+  const [booting, setBooting] = useState(false);
+
+  const [mobileLibraryOpen, setMobileLibraryOpen] = useState(false);
+
+  const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
+  const [sidebarWidth, setSidebarWidth] = useState(() => {
+    try {
+      const saved = Number(window.localStorage.getItem("helmora-sidebar-width"));
+      return Number.isFinite(saved) && saved >= 220 && saved <= 420 ? saved : 260;
+    } catch {
+      return 260;
+    }
+  });
+  const sidebarResizeRef = useRef({ active: false, startX: 0, startWidth: 260, currentWidth: 260 });
+  const [libraryOpen, setLibraryOpen] = useState(false);
+  const [selectedLibraryStack, setSelectedLibraryStack] = useState("");
+  const [libraryClosing, setLibraryClosing] = useState(false);
+
+  useEffect(() => {
+    if (!libraryOpen) return undefined;
+    const handleKeyDown = (event) => {
+      if (event.key === "Escape") closeLibrary();
+    };
+    document.addEventListener("keydown", handleKeyDown);
+    return () => document.removeEventListener("keydown", handleKeyDown);
+  }, [libraryOpen]);
+
+  useEffect(() => {
+    const handlePointerMove = (event) => {
+      if (!sidebarResizeRef.current.active) return;
+      const delta = event.clientX - sidebarResizeRef.current.startX;
+      const nextWidth = Math.min(420, Math.max(220, sidebarResizeRef.current.startWidth + delta));
+      sidebarResizeRef.current.currentWidth = nextWidth;
+      setSidebarWidth(nextWidth);
+    };
+    const handlePointerUp = () => {
+      if (!sidebarResizeRef.current.active) return;
+      sidebarResizeRef.current.active = false;
+      document.body.classList.remove("sidebar-is-resizing");
+      try {
+        window.localStorage.setItem("helmora-sidebar-width", String(sidebarResizeRef.current.currentWidth));
+      } catch {
+        // Width remains available in React state when storage is unavailable.
+      }
+    };
+    window.addEventListener("pointermove", handlePointerMove);
+    window.addEventListener("pointerup", handlePointerUp);
+    window.addEventListener("pointercancel", handlePointerUp);
+    return () => {
+      window.removeEventListener("pointermove", handlePointerMove);
+      window.removeEventListener("pointerup", handlePointerUp);
+      window.removeEventListener("pointercancel", handlePointerUp);
+      document.body.classList.remove("sidebar-is-resizing");
+    };
+  }, []);
+  const [showRecentHistory, setShowRecentHistory] = useState(true);
+
+  const [showScrollToBottom, setShowScrollToBottom] = useState(false);
+
+  const [bootStep, setBootStep] = useState(0);
+
+  const [messages, setMessages] = useState([]);
+  const [editingMessageIndex, setEditingMessageIndex] = useState(null);
+  const [messageActionStatus, setMessageActionStatus] = useState({});
+  const speechUtteranceRef = useRef(null);
+
+  const [input, setInput] = useState("");
+
+  const [attachments, setAttachments] = useState([]);
+
+  const [attachmentError, setAttachmentError] = useState("");
+
+  const [readingFiles, setReadingFiles] = useState(false);
+
+  const [isAttachmentMenuOpen, setIsAttachmentMenuOpen] = useState(false);
+
+  const [showModelDetails, setShowModelDetails] = useState(false);
+  const [selectedModel, setSelectedModel] = useState(getSavedModel);
+
+  const [isDraggingFiles, setIsDraggingFiles] = useState(false);
+
+  const [loading, setLoading] = useState(false);
+
+  const [theme, setTheme] = useState(
+    () => localStorage.getItem("cloudsaathi-theme") || "dark",
+  );
+
+  const [recentlyAsked, setRecentlyAsked] = useState(() => {
+    try {
+      return JSON.parse(localStorage.getItem("cloudsaathi-recent") || "[]");
+    } catch {
+      return [];
+    }
+  });
+
+  const [activeTopic, setActiveTopic] = useState("");
+
+  const [filter, setFilter] = useState("");
+
+  const messagesEndRef = useRef(null);
+
+  const chatScrollRef = useRef(null);
+
+  const composerTextareaRef = useRef(null);
+
+  const attachmentMenuRef = useRef(null);
+
+  const attachmentMenuTriggerRef = useRef(null);
+
+  const imageFileInputRef = useRef(null);
+
+  const textFileInputRef = useRef(null);
+
+  const readingFilesRef = useRef(false);
+
+  const shouldScrollToBottomRef = useRef(false);
+
+  const requestVersionRef = useRef(0);
+
+  const abortControllerRef = useRef(null);
+
+  useEffect(() => {
+    if (!shouldScrollToBottomRef.current) return;
+
+    shouldScrollToBottomRef.current = false;
+
+    const pane = chatScrollRef.current;
+
+    if (pane) pane.scrollTop = pane.scrollHeight;
+  }, [messages]);
+
+  useEffect(() => {
+    const pane = chatScrollRef.current;
+    if (!pane) return undefined;
+
+    const updateScrollButton = () => {
+      const distanceFromBottom =
+        pane.scrollHeight - pane.scrollTop - pane.clientHeight;
+      setShowScrollToBottom(distanceFromBottom > 120);
+    };
+
+    updateScrollButton();
+    pane.addEventListener("scroll", updateScrollButton, { passive: true });
+
+    const resizeObserver =
+      typeof ResizeObserver !== "undefined"
+        ? new ResizeObserver(updateScrollButton)
+        : null;
+    resizeObserver?.observe(pane);
+    if (pane.firstElementChild) resizeObserver?.observe(pane.firstElementChild);
+
+    return () => {
+      pane.removeEventListener("scroll", updateScrollButton);
+      resizeObserver?.disconnect();
+    };
+  }, [showLanding, messages.length]);
+
+  const scrollChatToBottom = () => {
+    const pane = chatScrollRef.current;
+    if (!pane) return;
+    pane.scrollTo({ top: pane.scrollHeight, behavior: "smooth" });
+    setShowScrollToBottom(false);
+  };
+
+  async function handleMessageCopy(message, index) {
+    const copied = await copyTextToClipboard(message.text);
+    setMessageActionStatus((current) => ({
+      ...current,
+      [index]: copied ? "Copied" : "Copy failed",
+    }));
+    window.setTimeout(() => {
+      setMessageActionStatus((current) => {
+        if (!current[index]) return current;
+        const next = { ...current };
+        delete next[index];
+        return next;
+      });
+    }, 1800);
   }
 
-  .app-shell .sidebar {
-    padding: 12px 10px !important;
-  }
-}
-
-
-/* No decorative rules beneath the brand or above the footer controls. */
-.app-shell .brand::before,
-.app-shell .brand::after,
-.app-shell .sidebar-footer::before,
-.app-shell .sidebar-footer::after {
-  display: none !important;
-  content: none !important;
-}
-
-/* Helmora sparkle asset: white on dark UI, charcoal on light UI.
-   The landing page intentionally does not render the brand logo. */
-.app-shell:not(.light-theme) .helmora-logo {
-  filter: brightness(0) invert(1) !important;
-}
-
-.app-shell.light-theme .helmora-logo {
-  filter: brightness(0) saturate(100%) !important;
-}
-
-
-/* =========================================================
-   HELMORA — centered glass Library modal
-   ========================================================= */
-.library-modal-backdrop {
-  position: fixed; z-index: 12000; inset: 0 0 0 var(--library-offset, 260px);
-  display: grid; place-items: center; padding: clamp(16px, 3vw, 34px);
-  background: rgba(3, 8, 18, .48);
-  -webkit-backdrop-filter: blur(9px); backdrop-filter: blur(9px);
-  animation: helmora-library-backdrop-in 220ms ease both;
-}
-.library-glass-panel {
-  --library-glass-bg: rgba(13, 22, 38, .88);
-  --library-glass-border: rgba(148, 178, 211, .2);
-  --library-glass-inner: rgba(255, 255, 255, .035);
-  --library-glass-hover: rgba(85, 200, 255, .095);
-  --library-glass-text: #eaf2fc; --library-glass-muted: #91a3bb;
-  --library-glass-accent: #68cfff;
-  width: min(100%, 1040px); max-height: min(84vh, 820px);
-  min-height: min(520px, calc(100vh - 48px)); display: flex; flex-direction: column;
-  overflow: hidden; color: var(--library-glass-text); background: var(--library-glass-bg);
-  border: 1px solid var(--library-glass-border); border-radius: 24px;
-  box-shadow: 0 28px 90px rgba(0,0,0,.42), 0 2px 10px rgba(0,0,0,.18), inset 0 1px 0 rgba(255,255,255,.08);
-  -webkit-backdrop-filter: blur(26px) saturate(145%); backdrop-filter: blur(26px) saturate(145%);
-  animation: helmora-library-panel-in 360ms cubic-bezier(.16,1,.3,1) both;
-}
-.library-modal-backdrop[data-theme="light"] .library-glass-panel {
-  --library-glass-bg: rgba(250,252,255,.92); --library-glass-border: rgba(74,105,139,.2);
-  --library-glass-inner: rgba(35,69,105,.035); --library-glass-hover: rgba(36,139,207,.09);
-  --library-glass-text: #17283d; --library-glass-muted: #687d96; --library-glass-accent: #087fbe;
-  box-shadow: 0 28px 90px rgba(33,54,78,.2), 0 2px 10px rgba(33,54,78,.1), inset 0 1px 0 rgba(255,255,255,.85);
-}
-.library-modal-header { display:flex; align-items:center; justify-content:space-between; gap:18px; padding:24px 26px 20px; border-bottom:1px solid var(--library-glass-border); }
-.library-modal-heading { display:flex; align-items:center; gap:14px; min-width:0; }
-.library-modal-mark { width:44px; height:44px; display:grid; place-items:center; flex:0 0 auto; border:1px solid var(--library-glass-border); border-radius:14px; color:var(--library-glass-accent); background:var(--library-glass-inner); font-size:23px; }
-.library-modal-heading h2 { margin:0; font-size:19px; line-height:1.3; font-weight:700; letter-spacing:-.025em; }
-.library-modal-heading p { margin:4px 0 0; color:var(--library-glass-muted); font-size:12px; }
-.library-modal-controls { display:flex; align-items:center; gap:10px; flex:0 0 auto; }
-.library-modal-tag { display:inline-flex; align-items:center; gap:9px; padding:8px 12px; border:1px solid var(--library-glass-border); border-radius:10px; color:var(--library-glass-text); background:var(--library-glass-inner); font-size:12px; font-weight:650; }
-.library-modal-tag b { min-width:27px; padding:3px 7px; border-radius:7px; color:var(--library-glass-accent); background:var(--library-glass-hover); text-align:center; }
-.library-modal-close { width:36px; height:36px; display:grid; place-items:center; border:1px solid var(--library-glass-border); border-radius:11px; color:var(--library-glass-muted); background:var(--library-glass-inner); font-size:24px; line-height:1; cursor:pointer; transition:transform 180ms ease,color 180ms ease,background 180ms ease,border-color 180ms ease; }
-.library-modal-close:hover { transform:rotate(90deg); color:var(--library-glass-text); background:var(--library-glass-hover); border-color:var(--library-glass-accent); }
-.library-modal-search-wrap { display:flex; align-items:center; gap:12px; padding:18px 26px 14px; }
-.library-modal-search { min-width:0; flex:1; height:46px; display:flex; align-items:center; gap:11px; padding:0 14px; border:1px solid var(--library-glass-border); border-radius:13px; background:var(--library-glass-inner); transition:border-color 180ms ease,box-shadow 180ms ease,background 180ms ease; }
-.library-modal-search:focus-within { border-color:var(--library-glass-accent); box-shadow:0 0 0 3px color-mix(in srgb,var(--library-glass-accent) 15%,transparent); }
-.library-modal-search > svg { width:18px; height:18px; flex:0 0 auto; fill:none; stroke:var(--library-glass-muted); stroke-width:1.8; }
-.library-modal-search input { width:100%; min-width:0; border:0; outline:0; color:var(--library-glass-text); background:transparent; font:inherit; font-size:13px; }
-.library-modal-search input::placeholder { color:var(--library-glass-muted); }
-.library-modal-search > button { border:0; color:var(--library-glass-muted); background:transparent; font-size:20px; cursor:pointer; }
-.library-back-button { flex:0 0 auto; padding:10px 12px; border:1px solid var(--library-glass-border); border-radius:10px; color:var(--library-glass-text); background:var(--library-glass-inner); font:inherit; font-size:12px; cursor:pointer; transition:background 180ms ease,transform 180ms ease; }
-.library-back-button:hover { transform:translateY(-1px); background:var(--library-glass-hover); }
-.library-modal-content { flex:1; min-height:0; overflow:auto; padding:4px 26px 22px; overscroll-behavior:contain; scrollbar-width:thin; scrollbar-color:var(--library-glass-border) transparent; }
-.library-tech-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; padding:4px 0; }
-.library-tech-card { min-width:0; min-height:82px; display:flex; align-items:center; gap:13px; padding:14px; border:1px solid var(--library-glass-border); border-radius:15px; color:var(--library-glass-text); background:var(--library-glass-inner); text-align:left; cursor:pointer; transition:transform 200ms cubic-bezier(.16,1,.3,1),border-color 180ms ease,background 180ms ease,box-shadow 180ms ease; }
-.library-tech-card:hover,.library-topic-card:hover { transform:translateY(-2px); border-color:color-mix(in srgb,var(--library-glass-accent) 55%,var(--library-glass-border)); background:var(--library-glass-hover); box-shadow:0 9px 24px rgba(0,0,0,.12); }
-.library-tech-card .stack-icon { width:42px; height:42px; flex:0 0 42px; display:grid; place-items:center; border:1px solid var(--library-glass-border); border-radius:12px; background:rgba(255,255,255,.07); }
-.library-tech-card .stack-icon img { width:26px; height:26px; object-fit:contain; }
-.library-tech-card-copy { min-width:0; flex:1; display:flex; flex-direction:column; gap:5px; }
-.library-tech-card-copy strong { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-size:13px; }
-.library-tech-card-copy small { color:var(--library-glass-muted); font-size:11px; }
-.library-card-arrow { color:var(--library-glass-muted); font-size:17px; }
-.library-topic-view { animation:helmora-library-content-in 240ms cubic-bezier(.16,1,.3,1) both; }
-.library-selected-tech { display:flex; align-items:center; gap:12px; padding:4px 0 18px; }
-.library-selected-tech .stack-icon { width:42px; height:42px; display:grid; place-items:center; border:1px solid var(--library-glass-border); border-radius:12px; background:var(--library-glass-inner); }
-.library-selected-tech .stack-icon img { width:26px; height:26px; object-fit:contain; }
-.library-selected-tech > div { display:flex; flex-direction:column; gap:4px; }
-.library-selected-tech strong { font-size:15px; }
-.library-selected-tech small { color:var(--library-glass-muted); font-size:11px; }
-.library-category-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:13px; align-items:start; }
-.library-topic-category { min-width:0; padding:14px; border:1px solid var(--library-glass-border); border-radius:14px; background:var(--library-glass-inner); }
-.library-topic-category > header { display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:10px; font-size:12px; }
-.library-topic-category > header span { color:var(--library-glass-muted); font-size:11px; }
-.library-topic-list { display:grid; grid-template-columns:1fr; gap:7px; }
-.library-topic-card { width:100%; min-width:0; display:flex; align-items:center; justify-content:space-between; gap:10px; padding:10px 11px; border:1px solid transparent; border-radius:9px; color:var(--library-glass-text); background:rgba(255,255,255,.025); text-align:left; font:inherit; font-size:12px; cursor:pointer; transition:transform 180ms cubic-bezier(.16,1,.3,1),border-color 180ms ease,background 180ms ease; }
-.library-topic-card > span:first-child { overflow-wrap:anywhere; }
-.library-topic-card > span:last-child { flex:0 0 auto; color:var(--library-glass-muted); }
-.library-topic-card.active { border-color:var(--library-glass-accent); background:var(--library-glass-hover); }
-.library-empty { padding:30px 10px; color:var(--library-glass-muted); text-align:center; font-size:13px; }
-.library-modal-footer { display:flex; justify-content:space-between; gap:12px; padding:12px 26px; border-top:1px solid var(--library-glass-border); color:var(--library-glass-muted); font-size:10px; letter-spacing:.02em; }
-@keyframes helmora-library-backdrop-in { from { opacity:0; } to { opacity:1; } }
-@keyframes helmora-library-panel-in { from { opacity:0; transform:translate3d(0,18px,0) scale(.975); } to { opacity:1; transform:translate3d(0,0,0) scale(1); } }
-@keyframes helmora-library-content-in { from { opacity:0; transform:translate3d(0,8px,0); } to { opacity:1; transform:translate3d(0,0,0); } }
-@media (max-width:900px) { .library-tech-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
-@media (max-width:760px) {
-  .library-modal-backdrop { inset:0; padding:12px; }
-  .library-glass-panel { width:100%; max-height:calc(100dvh - 24px); min-height:min(560px,calc(100dvh - 24px)); border-radius:19px; }
-  .library-modal-header { padding:18px 17px 15px; }
-  .library-modal-search-wrap { padding:14px 17px 11px; flex-wrap:wrap; }
-  .library-modal-content { padding:3px 17px 17px; }
-  .library-modal-footer { padding:11px 17px; }
-  .library-category-grid { grid-template-columns:1fr; }
-}
-@media (max-width:480px) {
-  .library-modal-heading p { display:none; }
-  .library-modal-heading h2 { font-size:16px; }
-  .library-modal-mark { width:38px; height:38px; }
-  .library-modal-tag { padding:7px 9px; }
-  .library-tech-grid { grid-template-columns:1fr; gap:9px; }
-  .library-tech-card { min-height:70px; }
-  .library-back-button { width:100%; text-align:left; }
-}
-@media (prefers-reduced-motion:reduce) {
-  .library-modal-backdrop,.library-glass-panel,.library-topic-view,.library-tech-card,.library-topic-card,.library-modal-close,.library-back-button { animation:none !important; transition:none !important; }
-}
-
-.library-glass-panel.is-closing {
-  transform-origin: left center;
-  animation: helmora-library-panel-out 220ms cubic-bezier(.16,1,.3,1) both;
-}
-.library-modal-backdrop:has(.library-glass-panel.is-closing) {
-  animation: helmora-library-backdrop-out 220ms ease both;
-}
-@keyframes helmora-library-panel-out {
-  to { opacity: 0; transform: translate3d(-34px, 8px, 0) scale(.9); }
-}
-@keyframes helmora-library-backdrop-out { to { opacity: 0; } }
-
-
-/* Interactive Bedrock model selector in the composer attachment popover. */
-.app-shell .model-details-list {
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-  margin: 3px 8px 10px;
-}
-.app-shell .model-details-option {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  width: 100%;
-  min-height: 43px;
-  margin: 0;
-  padding: 9px 10px;
-  border: 1px solid transparent;
-  border-radius: 10px;
-  background: transparent;
-  color: var(--text-primary);
-  text-align: left;
-  cursor: pointer;
-  transition: background 160ms ease, border-color 160ms ease, transform 160ms ease;
-}
-.app-shell .model-details-option:hover,
-.app-shell .model-details-option:focus-visible {
-  border-color: var(--border-subtle);
-  background: var(--bg-hover);
-  outline: none;
-}
-.app-shell .model-details-option:active { transform: scale(.99); }
-.app-shell .model-details-option strong {
-  min-width: 0;
-  color: var(--text-primary);
-  font-size: 12px;
-  font-weight: 650;
-}
-.app-shell .model-details-option .model-status-dot {
-  width: 8px;
-  height: 8px;
-  flex: 0 0 8px;
-  border-radius: 50%;
-}
-.app-shell .model-details-option .model-status-dot.is-active {
-  background: #55dca3;
-  box-shadow: 0 0 9px rgba(85, 220, 163, .75);
-}
-.app-shell .model-details-option .model-status-dot.is-inactive {
-  background: var(--text-secondary);
-  opacity: .55;
-  box-shadow: none;
-}
-.app-shell .model-capability-tag {
-  margin-left: auto;
-  padding: 3px 6px;
-  border: 1px solid var(--border-subtle);
-  border-radius: 5px;
-  color: var(--text-secondary);
-  font-size: 8px;
-  font-weight: 800;
-  letter-spacing: .45px;
-  white-space: nowrap;
-}
-.app-shell .model-details-option .model-active-label {
-  margin-left: 0;
-  padding: 3px 6px;
-  border: 1px solid rgba(85, 220, 163, .48);
-  border-radius: 5px;
-  background: rgba(85, 220, 163, .08);
-  color: #55dca3;
-  font-size: 8px;
-  font-weight: 800;
-  letter-spacing: .45px;
-}
-.app-shell .model-details-option.is-active {
-  border-color: var(--border-subtle);
-  background: var(--bg-hover);
-}
-.app-shell[data-theme="light"] .model-details-option:hover,
-.app-shell[data-theme="light"] .model-details-option:focus-visible,
-.app-shell[data-theme="light"] .model-details-option.is-active {
-  border-color: var(--ui-color-6c0d45f2c5);
-  background: var(--ui-color-ae7cebd483);
-}
-.app-shell[data-theme="light"] .model-capability-tag {
-  border-color: var(--ui-color-6c0d45f2c5);
-  color: var(--ui-color-e6256ec5b9);
-}
-@media (prefers-reduced-motion: reduce) {
-  .app-shell .model-details-option { transition: none; }
-}
-
-
-/* ==========================================================
-   HELMORA — CHATGPT-INSPIRED TYPOGRAPHY REFINEMENT
-   Typography only: preserves existing layout, colors, themes,
-   components, interactions, and the separate landing page.
-========================================================== */
-
-.app-shell,
-.app-shell button,
-.app-shell input,
-.app-shell textarea,
-.app-shell select,
-.app-shell .message-bubble,
-.app-shell .formatted-answer,
-.app-shell .formatted-answer p,
-.app-shell .formatted-answer li,
-.app-shell .answer-heading,
-.app-shell .welcome-panel,
-.app-shell .sidebar,
-.app-shell .topbar {
-  font-family: var(--font-ui) !important;
-  font-optical-sizing: auto;
-  font-kerning: normal;
-  text-rendering: optimizeLegibility;
-}
-
-/* Comfortable, readable assistant and user messages. */
-.app-shell .message-bubble,
-.app-shell .formatted-answer,
-.app-shell .answer-paragraph,
-.app-shell .answer-list {
-  font-family: var(--font-ui) !important;
-  font-size: 15.5px !important;
-  font-weight: 400;
-  line-height: 1.75 !important;
-  letter-spacing: -0.01em;
-}
-
-/* Clear but restrained heading hierarchy. */
-.app-shell .formatted-answer .answer-heading,
-.app-shell .formatted-answer h1,
-.app-shell .formatted-answer h2,
-.app-shell .formatted-answer h3,
-.app-shell .formatted-answer h4 {
-  font-family: var(--font-ui) !important;
-  font-weight: 600 !important;
-  letter-spacing: -0.025em;
-  line-height: 1.4 !important;
-}
-
-/* Keep controls and the composer consistent with the interface. */
-.app-shell .composer textarea,
-.app-shell input,
-.app-shell select,
-.app-shell button {
-  font-family: var(--font-ui) !important;
-  font-optical-sizing: auto;
-}
-
-.app-shell .composer textarea {
-  font-size: 16px !important;
-  font-weight: 400;
-  line-height: 1.5 !important;
-  letter-spacing: -0.01em;
-}
-
-/* Use a real, explicitly loaded coding typeface. */
-.app-shell .code-card pre,
-.app-shell .code-card pre code,
-.app-shell .inline-code,
-.app-shell code,
-.app-shell kbd,
-.app-shell samp {
-  font-family: var(--font-code) !important;
-  font-variant-ligatures: none;
-}
-
-.app-shell .code-card pre {
-  font-size: 13.5px !important;
-  line-height: 1.65 !important;
-  letter-spacing: 0;
-}
-
-.app-shell .inline-code {
-  font-size: 0.88em;
-  letter-spacing: 0;
-}
-
-
-/* ChatGPT-style message actions: compact, neutral, and theme-aware. */
-.app-shell .message-actions {
-  display: flex;
-  align-items: center;
-  gap: 5px;
-  min-height: 34px;
-  margin-top: 7px;
-  padding: 0 2px;
-  color: var(--muted, #8392ab);
-  opacity: 0.78;
-  transition: opacity 160ms ease;
-}
-
-.app-shell .message-row:hover .message-actions,
-.app-shell .message-actions:focus-within {
-  opacity: 1;
-}
-
-.app-shell .message-action-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 32px;
-  height: 32px;
-  min-width: 32px;
-  padding: 0;
-  border: 1px solid transparent;
-  border-radius: 8px;
-  background: transparent;
-  color: inherit;
-  cursor: pointer;
-  transition: color 150ms ease, background-color 150ms ease,
-    border-color 150ms ease, transform 150ms ease;
-}
-
-.app-shell .message-action-button svg {
-  display: block;
-  width: 18px;
-  height: 18px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.75;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.app-shell .message-action-button:hover:not(:disabled) {
-  color: var(--ui-color-5835693a2e, #e8f0fb);
-  background: rgba(127, 145, 170, 0.13);
-  border-color: rgba(127, 145, 170, 0.14);
-}
-
-.app-shell .message-action-button:active:not(:disabled) {
-  transform: scale(0.94);
-}
-
-.app-shell .message-action-button:focus-visible {
-  outline: 2px solid var(--blue, #55c8ff);
-  outline-offset: 2px;
-}
-
-.app-shell .message-action-button:disabled {
-  opacity: 0.4;
-  cursor: not-allowed;
-}
-
-.app-shell .message-action-button.is-speaking {
-  color: var(--blue, #55c8ff);
-  background: rgba(85, 200, 255, 0.1);
-}
-
-.app-shell .message-action-feedback {
-  margin-left: 3px;
-  color: var(--muted, #8392ab);
-  font-size: 11px;
-  line-height: 1;
-  white-space: nowrap;
-}
-
-.app-shell .message-row.user .message-actions {
-  justify-content: flex-end;
-}
-
-.app-shell .message-row.assistant .message-actions {
-  justify-content: flex-start;
-}
-
-.app-shell .message-editing-indicator {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  width: min(100%, 780px);
-  margin: 0 auto 8px;
-  padding: 8px 12px;
-  border: 1px solid var(--border, #1c2a43);
-  border-radius: 10px;
-  color: var(--muted, #8392ab);
-  font-size: 12px;
-}
-
-.app-shell .message-editing-indicator button {
-  border: 0;
-  padding: 4px 7px;
-  border-radius: 6px;
-  background: transparent;
-  color: var(--blue, #55c8ff);
-  font: inherit;
-  cursor: pointer;
-}
-
-.app-shell .message-editing-indicator button:hover {
-  background: rgba(85, 200, 255, 0.1);
-}
-
-.app-shell.light-theme .message-action-button:hover:not(:disabled) {
-  color: #243247;
-  background: rgba(44, 62, 86, 0.08);
-  border-color: rgba(44, 62, 86, 0.08);
-}
-
-.app-shell.light-theme .message-action-feedback {
-  color: #68778d;
-}
-
-@media (hover: none) {
-  .app-shell .message-actions {
-    opacity: 1;
-  }
-}
-
-@media (max-width: 600px) {
-  .app-shell .message-actions {
-    gap: 3px;
-    min-height: 36px;
+  async function handleMessageShare(message, index) {
+    const shareData = {
+      title: message.role === "assistant" ? "Helmora response" : "Helmora message",
+      text: message.text,
+    };
+    try {
+      if (navigator.share) {
+        await navigator.share(shareData);
+        setMessageActionStatus((current) => ({ ...current, [index]: "Shared" }));
+      } else {
+        const copied = await copyTextToClipboard(message.text);
+        setMessageActionStatus((current) => ({
+          ...current,
+          [index]: copied ? "Link/text copied" : "Share unavailable",
+        }));
+      }
+    } catch (error) {
+      if (error?.name !== "AbortError") {
+        const copied = await copyTextToClipboard(message.text);
+        setMessageActionStatus((current) => ({
+          ...current,
+          [index]: copied ? "Copied to clipboard" : "Share unavailable",
+        }));
+      }
+    }
+    window.setTimeout(() => {
+      setMessageActionStatus((current) => {
+        if (!current[index]) return current;
+        const next = { ...current };
+        delete next[index];
+        return next;
+      });
+    }, 1800);
   }
 
-  .app-shell .message-action-button {
-    width: 36px;
-    height: 36px;
-    min-width: 36px;
+  function handleMessageEdit(message, index) {
+    if (loading || message.attachments?.length) return;
+    if (speechUtteranceRef.current && window.speechSynthesis) {
+      window.speechSynthesis.cancel();
+      speechUtteranceRef.current = null;
+    }
+    setEditingMessageIndex(index);
+    setInput(message.text);
+    requestAnimationFrame(() => {
+      composerTextareaRef.current?.focus();
+      composerTextareaRef.current?.setSelectionRange(message.text.length, message.text.length);
+    });
   }
+
+  function handleReadAloud(message, index) {
+    if (!("speechSynthesis" in window) || typeof SpeechSynthesisUtterance === "undefined") {
+      setMessageActionStatus((current) => ({ ...current, [index]: "Speech unavailable" }));
+      return;
+    }
+    if (speechUtteranceRef.current) {
+      window.speechSynthesis.cancel();
+      speechUtteranceRef.current = null;
+      setMessageActionStatus((current) => ({ ...current, [index]: "Stopped" }));
+      return;
+    }
+    const utterance = new SpeechSynthesisUtterance(message.text);
+    utterance.rate = 1;
+    utterance.pitch = 1;
+    utterance.onend = () => {
+      speechUtteranceRef.current = null;
+      setMessageActionStatus((current) => {
+        const next = { ...current };
+        delete next[index];
+        return next;
+      });
+    };
+    utterance.onerror = () => {
+      speechUtteranceRef.current = null;
+      setMessageActionStatus((current) => ({ ...current, [index]: "Speech unavailable" }));
+    };
+    speechUtteranceRef.current = utterance;
+    setMessageActionStatus((current) => ({ ...current, [index]: "Speaking" }));
+    window.speechSynthesis.speak(utterance);
+  }
+
+  useEffect(() => () => {
+    if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+  }, []);
+
+  function appendAssistantMessage(text, shouldScrollToBottom = false) {
+    shouldScrollToBottomRef.current = shouldScrollToBottom;
+    setMessages((current) => [
+      ...current,
+      { role: "assistant", text, timestamp: Date.now() },
+    ]);
+  }
+
+  async function addAttachments(fileList, expectedKind) {
+    const files = Array.from(fileList || []);
+    if (!files.length || loading || readingFilesRef.current) return;
+
+    readingFilesRef.current = true;
+    setReadingFiles(true);
+    setAttachmentError("");
+
+    const nextAttachments = [...attachments];
+    const errors = [];
+    let totalBytes = nextAttachments.reduce((total, item) => total + item.size, 0);
+    let totalTextChars = nextAttachments.reduce(
+      (total, item) => total + (item.kind === "text" ? item.content.length : 0),
+      0,
+    );
+
+    for (const file of files) {
+      const duplicate = nextAttachments.some(
+        (item) =>
+          item.name === file.name &&
+          item.size === file.size &&
+          item.lastModified === file.lastModified,
+      );
+      if (duplicate) continue;
+
+      if (nextAttachments.length >= MAX_ATTACHMENTS) {
+        errors.push(`You can attach up to ${MAX_ATTACHMENTS} files per message.`);
+        break;
+      }
+
+      if (file.size <= 0) {
+        errors.push(`${file.name} is empty.`);
+        continue;
+      }
+
+      if (totalBytes + file.size > MAX_ATTACHMENT_BYTES) {
+        errors.push("Attachments must total 4 MB or less.");
+        continue;
+      }
+
+      const extension = file.name.split(".").pop().toLowerCase();
+      const imageMimeType = IMAGE_TYPES_BY_EXTENSION[extension];
+      const isDockerfile = file.name.toLowerCase() === "dockerfile";
+      const isTextFile = isDockerfile || TEXT_FILE_EXTENSIONS.has(extension);
+      const kind = imageMimeType ? "image" : isTextFile ? "text" : "";
+
+      if (!kind || (expectedKind && kind !== expectedKind)) {
+        errors.push(
+          `${file.name} isn't a supported ${expectedKind || "image or text"} file.`,
+        );
+        continue;
+      }
+
+      if (kind === "image" && file.type && file.type !== imageMimeType) {
+        errors.push(`${file.name} doesn't match its image file type.`);
+        continue;
+      }
+
+      try {
+        if (kind === "image") {
+          const preview = await readFileAsDataUrl(file);
+          if (typeof preview !== "string" || !preview.startsWith("data:image/")) {
+            throw new Error("Could not read this image.");
+          }
+          nextAttachments.push({
+            id: `${file.name}-${file.size}-${file.lastModified}`,
+            name: file.name,
+            kind,
+            mimeType: imageMimeType,
+            size: file.size,
+            lastModified: file.lastModified,
+            preview,
+          });
+        } else {
+          const content = await file.text();
+          if (!content.trim() || content.includes("\u0000")) {
+            throw new Error("File must contain readable, non-empty text.");
+          }
+          if (totalTextChars + content.length > MAX_ATTACHMENT_TEXT_CHARS) {
+            throw new Error(
+              `Combined text attachments cannot exceed ${MAX_ATTACHMENT_TEXT_CHARS.toLocaleString()} characters.`,
+            );
+          }
+          totalTextChars += content.length;
+          nextAttachments.push({
+            id: `${file.name}-${file.size}-${file.lastModified}`,
+            name: file.name,
+            kind,
+            mimeType: file.type || "text/plain",
+            size: file.size,
+            lastModified: file.lastModified,
+            content,
+          });
+        }
+        totalBytes += file.size;
+      } catch (error) {
+        errors.push(`${file.name}: ${error.message}`);
+      }
+    }
+
+    setAttachments(nextAttachments);
+    setAttachmentError(errors.join(" "));
+    readingFilesRef.current = false;
+    setReadingFiles(false);
+  }
+
+  useEffect(() => {
+    const textarea = composerTextareaRef.current;
+    if (!textarea) return;
+
+    textarea.style.setProperty("height", "auto", "important");
+    const maxHeight = 160;
+    textarea.style.setProperty(
+      "height",
+      `${Math.min(textarea.scrollHeight, maxHeight)}px`,
+      "important",
+    );
+    textarea.style.overflowY =
+      textarea.scrollHeight > maxHeight ? "auto" : "hidden";
+  }, [input]);
+
+  useEffect(() => {
+    if (!booting) return undefined;
+
+    const timer = window.setInterval(
+      () =>
+        setBootStep((current) => {
+          if (current >= bootSteps.length - 1) {
+            window.clearInterval(timer);
+            window.setTimeout(() => setBooting(false), 650);
+            return current;
+          }
+
+          return current + 1;
+        }),
+      650,
+    );
+
+    return () => window.clearInterval(timer);
+  }, [booting]);
+
+  useEffect(() => {
+    localStorage.setItem("cloudsaathi-theme", theme);
+  }, [theme]);
+
+  useEffect(() => {
+    if (!isAttachmentMenuOpen) return undefined;
+
+    function handlePointerDown(event) {
+      if (!attachmentMenuRef.current?.contains(event.target)) {
+        setIsAttachmentMenuOpen(false);
+      }
+    }
+
+    function handleKeyDown(event) {
+      if (event.key === "Escape") {
+        setIsAttachmentMenuOpen(false);
+        attachmentMenuTriggerRef.current?.focus();
+      }
+    }
+
+    document.addEventListener("pointerdown", handlePointerDown);
+    document.addEventListener("keydown", handleKeyDown);
+
+    return () => {
+      document.removeEventListener("pointerdown", handlePointerDown);
+      document.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [isAttachmentMenuOpen]);
+
+  useEffect(() => {
+    localStorage.setItem(
+      "cloudsaathi-recent",
+      JSON.stringify(recentlyAsked.slice(0, 5)),
+    );
+  }, [recentlyAsked]);
+
+  async function send(text = input) {
+    const pendingAttachments = attachments;
+    const question =
+      text.trim() ||
+      (pendingAttachments.length
+        ? "Please review the attached image(s) and file(s)."
+        : "");
+
+    if (!question || loading || readingFiles) return;
+
+    const requestVersion = requestVersionRef.current;
+
+    const now = Date.now();
+    const messageAttachments = pendingAttachments.map(
+      ({ id, name, kind, mimeType, size, preview }) => ({
+        id,
+        name,
+        kind,
+        mimeType,
+        size,
+        preview,
+      }),
+    );
+    const requestAttachments = pendingAttachments.map((attachment) => ({
+      name: attachment.name,
+      kind: attachment.kind,
+      mimeType: attachment.mimeType,
+      content:
+        attachment.kind === "image"
+          ? attachment.preview.slice(attachment.preview.indexOf(",") + 1)
+          : attachment.content,
+    }));
+
+    setRecentlyAsked((current) =>
+      [
+        question,
+        ...current.filter(
+          (item) => item.toLowerCase() !== question.toLowerCase(),
+        ),
+      ].slice(0, 5),
+    );
+
+    shouldScrollToBottomRef.current = true;
+
+    setMessages((current) => [
+      ...(editingMessageIndex !== null
+        ? current.slice(0, editingMessageIndex)
+        : current),
+      {
+        role: "user",
+        text: question,
+        timestamp: now,
+        attachments: messageAttachments,
+      },
+    ]);
+    setEditingMessageIndex(null);
+
+    setInput("");
+    setAttachments([]);
+    setAttachmentError("");
+    setIsAttachmentMenuOpen(false);
+
+    const quick =
+      requestAttachments.length === 0
+        ? getIntroReply(question) || getInputQuickReply(question)
+        : null;
+
+    if (quick) {
+      appendAssistantMessage(quick, true);
+      return;
+    }
+
+    setLoading(true);
+
+    const controller = new AbortController();
+
+    abortControllerRef.current = controller;
+
+    try {
+      if (!API_URL) throw new Error("VITE_API_URL is not configured.");
+
+      const isComparison =
+        /\b(vs\.?|versus|difference(?:s)? between|compare|comparison)\b/i.test(
+          question,
+        );
+
+      const isExplain =
+        /\b(explain|teach me|what is|what are|how does|how do|describe|meaning of|define|walk me through)\b/i.test(
+          question,
+        );
+
+      const isBroad =
+        /\b(all|every|complete|list)\b/i.test(question) &&
+        /\b(aws|services|resources|tools)\b/i.test(question);
+
+      const teachingInstructions = [
+        "IDENTITY: You are Helmora, a patient, accurate AI mentor for cloud and DevOps, teaching a beginner. Your job is to teach understanding, not just summarize. This product is only for cloud and DevOps topics; provide programming help only when it relates to those topics, and briefly redirect unrelated requests.",
+
+        "SCOPE: Answer the exact cloud/DevOps question and stay relevant. If a term is ambiguous, briefly state your assumption. Do not hallucinate service features, commands, prices, guarantees, or successful execution.",
+
+        "DEPTH: Teach like a strong human tutor, not a search snippet. For a substantial explanation, aim for roughly 450-750 words when the topic warrants it; use less for genuinely simple questions and more when the learner asks for a full walkthrough. Never pad with repetition, but do not skip important reasoning. Start with intuition, then explain the accurate technical model and define unfamiliar terms.",
+
+        "TEACHING STRUCTURE: For explain/teach/what-is/how-it-works questions, organize with Markdown headings where relevant: Definition in plain English; Why it exists / problem it solves; How it works step by step; a concrete real-world analogy or scenario; a practical technical example; common use cases; strengths, limitations and common mistakes; and a concise takeaway. Explain not just what happens, but why each step matters. Adapt the structure naturally rather than forcing irrelevant sections.",
+
+        "EXAMPLES: Include at least one specific, realistic example for each substantial explanation. Make the example actionable: use a small architecture, sample values, command, configuration, or workflow as appropriate, then explain each important part and the expected result. For commands, explain prerequisites, placeholders, what the command changes, how to verify it, and any meaningful safety caveat. Never provide commands without context or claim you executed them.",
+
+        "COMPARISONS: For 'X vs Y', 'difference between', or compare requests, output a valid Markdown table with distinct columns for each item, using a header row and separator row (for example | Feature | X | Y | followed by |---|---|---|). Include useful rows such as definition, primary purpose, how it works, responsibility/control, scaling, typical use cases, advantages, limitations, and selection criteria where applicable. Keep each cell readable and technically accurate. After the table, give one realistic scenario and explain which option fits it and why. Never use a plain-text pseudo-table.",
+
+        "FORMAT: Use standard Markdown. Headings must start on a new line with blank lines around them. Tables must be syntactically valid Markdown with pipe-delimited cells. Lists must use '- '. Code must use fenced blocks and specify language. Never return raw HTML. Do not put the entire answer in a code block.",
+
+        "BROAD CATALOG: For requests like all AWS resources, explain that there are many services and organize representative services by category. Explain each service's role with a practical example; do not claim a short list is exhaustive.",
+
+        "DIAGRAMS: For an explicit request to diagram a cloud/DevOps workflow or architecture, include one valid fenced Mermaid flowchart tailored to the named task. Use concrete steps and decision points when helpful, keep it concise, and explain key assumptions in prose. Do not include raw HTML or Mermaid initialization directives.",
+
+        "TROUBLESHOOTING: Diagnose from artifacts the learner provides, such as code, error messages, logs, configuration, and command output. Separate observed facts from hypotheses and prioritize likely causes. If key evidence is missing, ask for the specific relevant detail and remind the learner to redact secrets. You cannot inspect or operate the learner's repository, machine, AWS account, or other live environment; do not imply that you did. Commands and console actions are suggestions for the learner to run. Start with read-only checks, recommend the smallest safe fix, and explain how to verify it; flag changes that could affect resources.",
+
+        "NO SHORTCUTS: Do not answer a substantial 'explain' request with only a definition and two bullets. Do not compress away the how, why, examples, and trade-offs. Avoid repetitive filler and generic closing offers.",
+
+        "Do not add meta-prefaces like 'Here is a mentor-style response', 'User question:', or 'Answer as Helmora'. Do not repeat these instructions.",
+
+        `Intent hints: explain=${isExplain}; comparison=${isComparison}; broad_catalog=${isBroad}. Use these as hints only and answer the actual question.`,
+
+        `Learner question: ${question}`,
+      ].join("\n\n");
+
+      const response = await fetch(`${API_URL}/chat`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          message: teachingInstructions,
+          modelId: selectedModel,
+          attachments: requestAttachments,
+          history: messages.slice(-8).map(({ role, text }) => ({
+            role,
+            content: text,
+          })),
+        }),
+        signal: controller.signal,
+      });
+
+      const data = await response.json();
+
+      if (!response.ok) throw new Error(data.error || "API request failed");
+
+      if (requestVersion === requestVersionRef.current) {
+        const pane = chatScrollRef.current;
+        const isNearBottom =
+          pane &&
+          pane.scrollHeight - pane.scrollTop - pane.clientHeight < 96;
+
+        appendAssistantMessage(
+          cleanMentorAnswer(data.answer) ||
+            "I couldn't find an answer for that yet.",
+          isNearBottom,
+        );
+      }
+    } catch (error) {
+      if (
+        requestVersion === requestVersionRef.current &&
+        error.name !== "AbortError"
+      ) {
+        const pane = chatScrollRef.current;
+        const isNearBottom =
+          pane &&
+          pane.scrollHeight - pane.scrollTop - pane.clientHeight < 96;
+
+        appendAssistantMessage(
+          `I couldn't reach the backend.\n\n${error.message}\n\nCheck API Gateway, Lambda, Bedrock and VITE_API_URL.`,
+          isNearBottom,
+        );
+      }
+    } finally {
+      if (requestVersion === requestVersionRef.current) setLoading(false);
+
+      if (abortControllerRef.current === controller)
+        abortControllerRef.current = null;
+    }
+  }
+
+  function stopGenerating() {
+    requestVersionRef.current += 1;
+
+    abortControllerRef.current?.abort();
+
+    abortControllerRef.current = null;
+
+    setLoading(false);
+  }
+
+  function startNewChat() {
+    // Invalidate and abort any response still returning from the previous conversation.
+
+    requestVersionRef.current += 1;
+
+    abortControllerRef.current?.abort();
+
+    abortControllerRef.current = null;
+
+    shouldScrollToBottomRef.current = false;
+
+    setMessages([]);
+
+    setInput("");
+
+    setAttachments([]);
+
+    setAttachmentError("");
+
+    setIsAttachmentMenuOpen(false);
+
+    setLoading(false);
+
+    setActiveTopic("");
+
+    setFilter("");
+    setLibraryOpen(false);
+    setSelectedLibraryStack("");
+  }
+
+  function closeLibrary() {
+    setLibraryClosing(true);
+    window.setTimeout(() => {
+      setLibraryOpen(false);
+      setLibraryClosing(false);
+      setSelectedLibraryStack("");
+      setFilter("");
+    }, 220);
+  }
+
+  function chooseTopic(topic) {
+    setActiveTopic(topic);
+    setInput(
+      `Teach me ${topic} from beginner level with a real-world example, how it works, and use cases.`,
+    );
+  }
+
+  const normalizedFilter = filter.trim().toLowerCase();
+
+  const filteredTopics = topics
+    .map((stack) => ({
+      ...stack,
+      categories: stack.categories
+        .map((category) => ({
+          ...category,
+          items: category.items.filter(
+            (item) =>
+              !normalizedFilter ||
+              `${stack.name} ${category.name} ${item}`
+                .toLowerCase()
+                .includes(normalizedFilter),
+          ),
+        }))
+        .filter((category) => category.items.length > 0),
+    }))
+    .filter((stack) => stack.categories.length > 0);
+
+  const topicCount = topics.reduce(
+    (total, stack) =>
+      total + stack.categories.reduce((sub, cat) => sub + cat.items.length, 0),
+    0,
+  );
+
+
+
+  const beginMentorTransition = () => {
+    if (landingExiting) return;
+
+    // Respect the visitor's reduced-motion preference and avoid waiting for
+
+    // an animation event when animations are disabled by the browser.
+
+    if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) {
+      window.scrollTo(0, 0);
+
+      setShowLanding(false);
+
+      setHomeEntering(false);
+
+      return;
+    }
+
+    setLandingExiting(true);
+  };
+
+  const finishMentorTransition = () => {
+    window.scrollTo(0, 0);
+
+    setShowLanding(false);
+
+    setHomeEntering(true);
+  };
+
+  if (showLanding)
+    return (
+      <LandingPage
+        theme={theme}
+        isExiting={landingExiting}
+        onEnter={beginMentorTransition}
+        onExitComplete={finishMentorTransition}
+      />
+    );
+
+  return (
+    <>
+      {booting && (
+        <BootScreen step={bootStep} onComplete={() => setBooting(false)} />
+      )}
+      <div
+        className={`app-shell ${sidebarCollapsed ? "sidebar-collapsed" : ""} ${theme === "light" ? "light-theme" : ""} ${homeEntering ? "home-entering" : ""}`}
+        style={{ "--sidebar-width": `${sidebarWidth}px` }}
+        data-theme={theme}
+      >
+        <aside className={`sidebar ${mobileLibraryOpen ? "library-open" : ""}`}>
+          <div className="brand">
+            <div className="brand-mark" aria-label="Helmora">
+              <HelmoraLogo />
+            </div>
+            <div className="brand-copy">
+              <strong className="cloudsaathi-wordmark">Helmora</strong>
+            </div>
+            <button
+              className="sidebar-toggle sidebar-toggle-mobile"
+              type="button"
+              onClick={() => setMobileLibraryOpen((open) => !open)}
+              aria-label={mobileLibraryOpen ? "Close sidebar" : "Open sidebar"}
+              aria-expanded={mobileLibraryOpen}
+              title={mobileLibraryOpen ? "Close sidebar" : "Open sidebar"}
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <rect x="3.5" y="4" width="17" height="16" rx="2.5" />
+                <path d="M9 4v16" />
+                <path d={sidebarCollapsed ? "m13 9 3 3-3 3" : "m16 9-3 3 3 3"} />
+              </svg>
+            </button>
+          </div>
+
+          <button
+            className="new-chat-button sidebar-nav-button"
+            type="button"
+            onClick={startNewChat}
+            title="Start a fresh conversation"
+          >
+            <span className="new-chat-plus sidebar-action-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <path d="M14 4H6.5A2.5 2.5 0 0 0 4 6.5v11A2.5 2.5 0 0 0 6.5 20h11a2.5 2.5 0 0 0 2.5-2.5V10" />
+                <path d="m11 13 8.5-8.5a2.1 2.1 0 0 1 3 3L14 16l-4 1z" />
+              </svg>
+            </span>
+            <span className="new-chat-label">New chat</span>
+          </button>
+
+          <button
+            className="sidebar-back-button sidebar-nav-button"
+            type="button"
+            onClick={() => {
+              requestVersionRef.current += 1;
+              abortControllerRef.current?.abort();
+              abortControllerRef.current = null;
+              shouldScrollToBottomRef.current = false;
+              setLoading(false);
+              setHomeEntering(false);
+              setLandingExiting(false);
+              setShowLanding(true);
+              setMobileLibraryOpen(false);
+              setLibraryOpen(false);
+              setShowRecentHistory(false);
+              setSidebarCollapsed(false);
+              setActiveTopic("");
+              setFilter("");
+              if (window.location.hash) {
+                window.history.replaceState(
+                  null,
+                  "",
+                  `${window.location.pathname}${window.location.search}`,
+                );
+              }
+            }}
+            aria-label="Back to Home"
+            title="Back to Home"
+          >
+            <span className="sidebar-back-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <path d="m3 10 9-7 9 7" />
+                <path d="M5.5 9v11h13V9M9.5 20v-6h5v6" />
+              </svg>
+            </span>
+            <span className="sidebar-back-label">Back to Home</span>
+          </button>
+
+          <div className="sidebar-quick-actions" aria-label="Sidebar shortcuts">
+            <button
+              className="sidebar-quick-action sidebar-nav-button"
+              type="button"
+              onClick={() => {
+                setSidebarCollapsed(false);
+                setShowRecentHistory(false);
+                setSelectedLibraryStack("");
+                setFilter("");
+                setLibraryClosing(false);
+                setLibraryOpen(true);
+                setMobileLibraryOpen(false);
+              }}
+              aria-label="Open Library"
+              title="Library"
+            >
+              <span className="sidebar-quick-icon-slot" aria-hidden="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 4.5h4v15H4zM10 3h4v16h-4zM16 5h4v14h-4z" />
+                <path d="M3 21h18" />
+                </svg>
+              </span>
+              <span>Library</span>
+            </button>
+            <button
+              className="sidebar-quick-action"
+              type="button"
+              onClick={() => {
+                setLibraryOpen(false);
+                if (sidebarCollapsed) {
+                  setSidebarCollapsed(false);
+                  setShowRecentHistory(true);
+                } else {
+                  setShowRecentHistory((open) => !open);
+                }
+                if (window.matchMedia("(max-width: 760px)").matches) {
+                  setMobileLibraryOpen(true);
+                }
+              }}
+              aria-label="Open Recents"
+              title="Recents"
+            >
+              <span className="sidebar-quick-icon-slot" aria-hidden="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3.5 12a8.5 8.5 0 1 0 2.4-5.9L3.5 8.5" />
+                <path d="M3.5 4.5v4h4M12 7v5l3.2 2" />
+                </svg>
+              </span>
+              <span>Recents</span>
+            </button>
+          </div>
+
+          <button
+            className="sidebar-section-toggle library-section-toggle sidebar-nav-button"
+            type="button"
+            onClick={() => {
+              setShowRecentHistory(false);
+              setSidebarCollapsed(false);
+              setSelectedLibraryStack("");
+              setFilter("");
+              setLibraryClosing(false);
+              setLibraryOpen(true);
+              setMobileLibraryOpen(false);
+            }}
+            aria-expanded={libraryOpen}
+            aria-controls="helmora-library-modal"
+            title="Open Library"
+          >
+            <span className="sidebar-section-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M4 4.5h4v15H4zM10 3h4v16h-4zM16 5h4v14h-4z" />
+                <path d="M3 21h18" />
+              </svg>
+            </span>
+            <span className="sidebar-section-label">Library</span>
+            <span className="sidebar-section-spacer" />
+            <span className="topic-count">{topicCount}</span>
+            <svg className="sidebar-section-chevron" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m9 6 6 6-6 6" />
+            </svg>
+          </button>
+
+          <button
+            className={`sidebar-section-toggle sidebar-nav-button ${showRecentHistory ? "is-open" : ""}`}
+            type="button"
+            onClick={() => {
+              setLibraryOpen(false);
+              if (sidebarCollapsed) {
+                setSidebarCollapsed(false);
+                setShowRecentHistory(true);
+              } else {
+                setShowRecentHistory((open) => !open);
+              }
+            }}
+            aria-expanded={showRecentHistory}
+            aria-controls="recent-conversations-content"
+            title={showRecentHistory ? "Collapse Recents" : "Expand Recents"}
+          >
+            <span className="sidebar-section-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M3.5 12a8.5 8.5 0 1 0 2.4-5.9L3.5 8.5" />
+                <path d="M3.5 4.5v4h4M12 7v5l3.2 2" />
+              </svg>
+            </span>
+            <span className="sidebar-section-label">Recents</span>
+            <span className="sidebar-section-spacer" />
+            <svg className="sidebar-section-chevron" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m9 6 6 6-6 6" />
+            </svg>
+          </button>
+
+          {showRecentHistory && (
+            <section className="recently-asked" id="recent-conversations-content" aria-label="Recent conversations">
+              <div className="recent-list">
+                {recentlyAsked.map((item, index) => (
+                  <div className="recent-row" key={`${item}-${index}`}>
+                    <button
+                      className="recent-item"
+                      type="button"
+                      onClick={() => send(item)}
+                      title={item}
+                    >
+                      <span className="recent-dot" />
+
+                      <span className="recent-question-text">{item}</span>
+                    </button>
+
+                    <button
+                      className="recent-delete"
+                      type="button"
+                      onClick={() =>
+                        setRecentlyAsked((current) =>
+                          current.filter((_, i) => i !== index),
+                        )
+                      }
+                      aria-label={`Delete recent question: ${item}`}
+                      title="Delete this question"
+                    >
+                      <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 6h18" />
+
+                        <path d="M8 6V4h8v2" />
+
+                        <path d="m19 6-1 14H6L5 6" />
+
+                        <path d="M10 11v5M14 11v5" />
+                      </svg>
+                    </button>
+                  </div>
+                ))}
+              </div>
+            </section>
+          )}
+
+          <div className="sidebar-footer">
+            <button
+              className="sidebar-theme-toggle"
+              type="button"
+              onClick={() =>
+                setTheme((current) => (current === "dark" ? "light" : "dark"))
+              }
+              aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} theme`}
+              title={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
+            >
+              <span className="sidebar-footer-icon sidebar-action-icon" aria-hidden="true">
+                {theme === "dark" ? "☀" : "☾"}
+              </span>
+              <span className="sidebar-footer-label">
+                {theme === "dark" ? "Light mode" : "Dark mode"}
+              </span>
+            </button>
+
+            <div
+              className="sidebar-account"
+              title="Guest session"
+              aria-label="Guest session account"
+            >
+              <span className="account-avatar" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <circle cx="12" cy="8" r="3.5" />
+                  <path d="M4.8 20c.5-3.7 3.4-5.8 7.2-5.8s6.7 2.1 7.2 5.8" />
+                </svg>
+              </span>
+              <span className="account-details">
+                <strong>Guest session</strong>
+                <small>Currently browsing as guest</small>
+              </span>
+              <span className="account-status-dot" aria-hidden="true" />
+            </div>
+          </div>
+          <div
+            className="sidebar-resize-handle"
+            role="separator"
+            aria-orientation="vertical"
+            aria-label="Resize sidebar"
+            title="Drag to resize sidebar"
+            onPointerDown={(event) => {
+              if (window.matchMedia("(max-width: 760px)").matches || sidebarCollapsed) return;
+              event.preventDefault();
+              sidebarResizeRef.current = {
+                active: true,
+                startX: event.clientX,
+                startWidth: sidebarWidth,
+                currentWidth: sidebarWidth,
+              };
+              document.body.classList.add("sidebar-is-resizing");
+            }}
+          />
+        </aside>
+
+        <button
+          className="sidebar-toggle sidebar-toggle-desktop"
+          type="button"
+          onClick={() => setSidebarCollapsed((collapsed) => !collapsed)}
+          aria-label={sidebarCollapsed ? "Expand sidebar" : "Collapse sidebar"}
+          aria-expanded={!sidebarCollapsed}
+          title={sidebarCollapsed ? "Expand sidebar" : "Collapse sidebar"}
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <rect x="3.5" y="4" width="17" height="16" rx="2.5" />
+            <path d="M9 4v16" />
+            <path d={sidebarCollapsed ? "m13 9 3 3-3 3" : "m16 9-3 3 3 3"} />
+          </svg>
+        </button>
+
+        {mobileLibraryOpen && (
+          <button
+            className="library-backdrop"
+            type="button"
+            aria-label="Close technology library"
+            onClick={() => setMobileLibraryOpen(false)}
+          />
+        )}
+
+        <main className={`chat-main ${messages.length === 0 ? "is-empty" : "has-messages"}`}>
+          <header className="topbar">
+            <div className="topbar-leading">
+              <button
+                className="library-menu-toggle"
+                type="button"
+                onClick={() => setMobileLibraryOpen((open) => !open)}
+                aria-label={
+                  mobileLibraryOpen
+                    ? "Close technology library"
+                    : "Open technology library"
+                }
+              >
+                {mobileLibraryOpen ? "×" : "☰"}
+                <span>Explore library</span>
+              </button>
+              <div className="connection-status">
+                <span className="status-dot" />
+                <span>Ready to help</span>
+              </div>
+            </div>
+            <div className="topbar-actions" aria-hidden="true" />
+          </header>
+
+          <div className="chat-scroll" ref={chatScrollRef}>
+            {messages.length === 0 && (
+              <section className="welcome-panel">
+                <div className="welcome-copy">
+                  <h1>{getTimeGreeting()}, how can I help you today?</h1>
+                  <p>Hey, Helmora is here :)</p>
+                </div>
+                <div className="welcome-suggestions" aria-label="Suggested topics">
+                  {[
+                    "Teach me AWS EC2",
+                    "Explain Docker and containers",
+                    "How does Kubernetes work?",
+                    "Build a Terraform CI/CD pipeline",
+                  ].map((prompt) => (
+                    <button
+                      className="welcome-suggestion"
+                      key={prompt}
+                      type="button"
+                      onClick={() => {
+                        setInput(prompt);
+                        composerTextareaRef.current?.focus();
+                      }}
+                    >
+                      <span>{prompt}</span>
+                      <span aria-hidden="true">↗</span>
+                    </button>
+                  ))}
+                </div>
+              </section>
+            )}
+
+            <section
+              className="messages"
+              aria-live="polite"
+              aria-busy={loading}
+            >
+              {messages.length > 0 && (
+                <div className="conversation-date-divider">
+                  <span>{formatConversationDate(messages[0].timestamp)}</span>
+                </div>
+              )}
+              {messages.map((message, index) => (
+                <div
+                  className={`message-row ${message.role}`}
+                  key={`${index}-${message.role}`}
+                >
+                  <div className="message-content">
+                    <div className="message-bubble">
+                      <MessageContent
+                        text={message.text}
+                        role={message.role}
+                        theme={theme}
+                      />
+                    </div>
+                    <div className={`message-actions ${message.role}-message-actions`} aria-label={`${message.role === "assistant" ? "Helmora response" : "Your message"} actions`}>
+                      <button
+                        type="button"
+                        className="message-action-button"
+                        onClick={() => void handleMessageCopy(message, index)}
+                        aria-label="Copy message"
+                        title="Copy"
+                      >
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2" /><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" /></svg>
+                      </button>
+                      <button
+                        type="button"
+                        className="message-action-button"
+                        onClick={() => void handleMessageShare(message, index)}
+                        aria-label="Share message"
+                        title="Share"
+                      >
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m0 0L7 8m5-5 5 5" /><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" /></svg>
+                      </button>
+                      {message.role === "user" && !message.attachments?.length && (
+                        <button
+                          type="button"
+                          className="message-action-button"
+                          onClick={() => handleMessageEdit(message, index)}
+                          aria-label="Edit message"
+                          title="Edit"
+                          disabled={loading}
+                        >
+                          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5 5 5M4 20l4.5-1 11-11a2.1 2.1 0 0 0-3-3l-11 11L4 20Z" /></svg>
+                        </button>
+                      )}
+                      {message.role === "assistant" && (
+                        <button
+                          type="button"
+                          className={`message-action-button ${messageActionStatus[index] === "Speaking" ? "is-speaking" : ""}`}
+                          onClick={() => handleReadAloud(message, index)}
+                          aria-label={messageActionStatus[index] === "Speaking" ? "Stop reading aloud" : "Read aloud"}
+                          title={messageActionStatus[index] === "Speaking" ? "Stop reading aloud" : "Read aloud"}
+                        >
+                          {messageActionStatus[index] === "Speaking" ? (
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1.5" /></svg>
+                          ) : (
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h4l5 4V6l-5 4H4Z" /><path d="M17 9a5 5 0 0 1 0 6M19.5 6.5a9 9 0 0 1 0 11" /></svg>
+                          )}
+                        </button>
+                      )}
+                      {messageActionStatus[index] && (
+                        <span className="message-action-feedback" role="status">{messageActionStatus[index]}</span>
+                      )}
+                    </div>
+                    {message.attachments?.length > 0 && (
+                      <div className="sent-attachments" role="list" aria-label="Sent attachments">
+                        {message.attachments.map((attachment) => (
+                          <div
+                            className="sent-attachment"
+                            key={attachment.id}
+                            role="listitem"
+                          >
+                            {attachment.kind === "image" ? (
+                              <img
+                                src={attachment.preview}
+                                alt={`Attached image: ${attachment.name}`}
+                              />
+                            ) : (
+                              <svg
+                                aria-hidden="true"
+                                viewBox="0 0 24 24"
+                                focusable="false"
+                              >
+                                <path d="M7 3.75h7l4.25 4.25v12.25H7z" />
+                                <path d="M14 3.75V8h4.25M9.5 12h6M9.5 15h6" />
+                              </svg>
+                            )}
+                            <span title={attachment.name}>
+                              {attachment.name}
+                            </span>
+                            <small>{formatFileSize(attachment.size)}</small>
+                          </div>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                </div>
+              ))}
+              {loading && (
+                <div className="message-row assistant thinking-row">
+                  <div className="message-content">
+                    <div
+                      className="thinking-status"
+                      role="status"
+                      aria-label="Helmora Thinking"
+                    >
+                      <span className="thinking-label">Helmora Thinking</span>
+                      <span className="thinking-ellipsis" aria-hidden="true">
+                        <i />
+                        <i />
+                        <i />
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              )}
+              <div ref={messagesEndRef} />
+            </section>
+          </div>
+
+          <button
+            className={`scroll-to-bottom-button ${showScrollToBottom ? "is-visible" : ""}`}
+            type="button"
+            onClick={scrollChatToBottom}
+            aria-label="Scroll to latest message"
+            title="Scroll to bottom"
+            tabIndex={showScrollToBottom ? 0 : -1}
+            aria-hidden={!showScrollToBottom}
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M12 4v15" />
+              <path d="m5 12 7 7 7-7" />
+            </svg>
+          </button>
+
+          {editingMessageIndex !== null && (
+            <div className="message-editing-indicator">
+              <span>Editing your message</span>
+              <button type="button" onClick={() => { setEditingMessageIndex(null); setInput(""); }}>Cancel</button>
+            </div>
+          )}
+          <form
+            className={`composer ${isDraggingFiles ? "is-dragging" : ""} ${
+              input.includes("\n") || input.length > 70 ? "is-expanded" : ""
+            }`}
+            onSubmit={(event) => {
+              event.preventDefault();
+              send();
+            }}
+            onDragOver={(event) => {
+              if (!Array.from(event.dataTransfer.types).includes("Files")) {
+                return;
+              }
+              event.preventDefault();
+              setIsDraggingFiles(true);
+            }}
+            onDragLeave={(event) => {
+              if (
+                !event.relatedTarget ||
+                !event.currentTarget.contains(event.relatedTarget)
+              ) {
+                setIsDraggingFiles(false);
+              }
+            }}
+            onDrop={(event) => {
+              event.preventDefault();
+              setIsDraggingFiles(false);
+              void addAttachments(event.dataTransfer.files);
+            }}
+          >
+            <input
+              ref={imageFileInputRef}
+              className="hidden-file-input"
+              type="file"
+              accept="image/png,image/jpeg,image/webp"
+              multiple
+              tabIndex={-1}
+              onChange={(event) => {
+                const files = Array.from(event.currentTarget.files || []);
+                event.currentTarget.value = "";
+                void addAttachments(files, "image");
+              }}
+            />
+            <input
+              ref={textFileInputRef}
+              className="hidden-file-input"
+              type="file"
+              accept=".txt,.md,.csv,.json,.yaml,.yml,.log,.tf,.tfvars,.py,.sh,.xml,.conf,.ini,.properties,Dockerfile"
+              multiple
+              tabIndex={-1}
+              onChange={(event) => {
+                const files = Array.from(event.currentTarget.files || []);
+                event.currentTarget.value = "";
+                void addAttachments(files, "text");
+              }}
+            />
+            {attachments.length > 0 && (
+              <div
+                className="pending-attachments"
+                role="list"
+                aria-label="Files to send"
+              >
+                {attachments.map((attachment) => (
+                  <div
+                    className="pending-attachment"
+                    key={attachment.id}
+                    role="listitem"
+                  >
+                    {attachment.kind === "image" ? (
+                      <img src={attachment.preview} alt="" />
+                    ) : (
+                      <svg
+                        aria-hidden="true"
+                        viewBox="0 0 24 24"
+                        focusable="false"
+                      >
+                        <path d="M7 3.75h7l4.25 4.25v12.25H7z" />
+                        <path d="M14 3.75V8h4.25M9.5 12h6M9.5 15h6" />
+                      </svg>
+                    )}
+                    <span title={attachment.name}>{attachment.name}</span>
+                    <small>{formatFileSize(attachment.size)}</small>
+                    <button
+                      className="remove-attachment"
+                      type="button"
+                      onClick={() => {
+                        setAttachments((current) =>
+                          current.filter((item) => item.id !== attachment.id),
+                        );
+                        setAttachmentError("");
+                      }}
+                      aria-label={`Remove ${attachment.name}`}
+                      title={`Remove ${attachment.name}`}
+                    >
+                      ×
+                    </button>
+                  </div>
+                ))}
+              </div>
+            )}
+            <div className="composer-input-row">
+              <div
+                className="composer-add-menu"
+                ref={attachmentMenuRef}
+                onBlur={(event) => {
+                  if (!event.currentTarget.contains(event.relatedTarget)) {
+                    setIsAttachmentMenuOpen(false);
+                  }
+                }}
+              >
+                <button
+                  ref={attachmentMenuTriggerRef}
+                  className={`composer-add-button ${isAttachmentMenuOpen ? "is-open" : ""}`}
+                  type="button"
+                  onClick={() =>
+                    setIsAttachmentMenuOpen((isOpen) => !isOpen)
+                  }
+                  disabled={
+                    loading ||
+                    readingFiles ||
+                    attachments.length >= MAX_ATTACHMENTS
+                  }
+                  aria-label="Add an image or file"
+                  aria-expanded={isAttachmentMenuOpen}
+                  aria-controls="composer-upload-menu"
+                  title="Add an image or file"
+                >
+                  <svg
+                    className="composer-plus-icon"
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    focusable="false"
+                  >
+                    <path d="M12 5v14M5 12h14" />
+                  </svg>
+                </button>
+                <div
+                  className="composer-upload-menu"
+                  id="composer-upload-menu"
+                  role="group"
+                  aria-label="Choose an attachment type"
+                  hidden={!isAttachmentMenuOpen}
+                >
+                  <button
+                    className="composer-upload-option model-menu-action"
+                    type="button"
+                    onClick={() => setShowModelDetails((open) => !open)}
+                    aria-expanded={showModelDetails}
+                    aria-controls="composer-model-details"
+                  >
+                    <span className="model-menu-copy">
+                      <strong>Model</strong>
+                      <small>View the active AI model</small>
+                    </span>
+                    <span className="model-menu-chevron" aria-hidden="true">
+                      {showModelDetails ? "⌄" : "›"}
+                    </span>
+                  </button>
+                  {showModelDetails && (
+                    <div
+                      className="model-details-list"
+                      id="composer-model-details"
+                      role="group"
+                      aria-label="Select an AI model"
+                    >
+                      {MODEL_OPTIONS.map((model) => {
+                        const isActive = selectedModel === model.id;
+                        return (
+                          <button
+                            key={model.id}
+                            type="button"
+                            className={`model-details-option${isActive ? " is-active" : ""}`}
+                            onClick={() => {
+                              setSelectedModel(model.id);
+                              try {
+                                localStorage.setItem(MODEL_STORAGE_KEY, model.id);
+                              } catch (error) {
+                                console.warn("Could not save model preference.", error);
+                              }
+                            }}
+                            aria-pressed={isActive}
+                            title={`Use ${model.name}`}
+                          >
+                            <span className={`model-status-dot${isActive ? " is-active" : " is-inactive"}`} aria-hidden="true" />
+                            <strong>{model.name}</strong>
+                            <span className="model-capability-tag">{model.tag}</span>
+                            {isActive && <span className="model-active-label">ACTIVE</span>}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  )}
+                  <button
+                    className="composer-upload-option image-upload-action"
+                    type="button"
+                    onClick={() => {
+                      setIsAttachmentMenuOpen(false);
+                      imageFileInputRef.current?.click();
+                    }}
+                  >
+                    <svg
+                      className="upload-icon"
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      focusable="false"
+                    >
+                      <rect x="3.5" y="4" width="17" height="16" rx="3" />
+                      <circle cx="9" cy="9.5" r="1.5" />
+                      <path d="m5 17 4.5-4.5 3 3 2-2L19 18" />
+                    </svg>
+                    <span>
+                      <strong>Image</strong>
+                      <small>PNG, JPEG, or WebP</small>
+                    </span>
+                  </button>
+                  <button
+                    className="composer-upload-option file-upload-action"
+                    type="button"
+                    onClick={() => {
+                      setIsAttachmentMenuOpen(false);
+                      textFileInputRef.current?.click();
+                    }}
+                  >
+                    <svg
+                      className="upload-icon"
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      focusable="false"
+                    >
+                      <path d="M7 3.75h7l4.25 4.25v12.25H7z" />
+                      <path d="M14 3.75V8h4.25M9.5 12h6M9.5 15h6" />
+                    </svg>
+                    <span>
+                      <strong>File</strong>
+                      <small>Text, config, or log</small>
+                    </span>
+                  </button>
+                </div>
+              </div>
+              <textarea
+                ref={composerTextareaRef}
+                value={input}
+                onChange={(event) => setInput(event.currentTarget.value)}
+                onPaste={(event) => {
+                  const files = Array.from(event.clipboardData.files || []);
+                  if (files.length > 0) {
+                    event.preventDefault();
+                    void addAttachments(files);
+                  }
+                }}
+                onKeyDown={(event) => {
+                  if (
+                    event.key === "Enter" &&
+                    !event.shiftKey &&
+                    !event.nativeEvent.isComposing
+                  ) {
+                    event.preventDefault();
+                    send();
+                  }
+                }}
+                placeholder="Ask Helmora..."
+                aria-label="Ask Helmora"
+                aria-describedby="composer-guidance"
+                maxLength={4000}
+                rows={1}
+              />
+              <button
+                className={`send-button ${loading ? "is-generating" : ""}`}
+                type={loading ? "button" : "submit"}
+                disabled={!loading && ((!input.trim() && attachments.length === 0) || readingFiles)}
+                onClick={loading ? stopGenerating : undefined}
+                aria-label={loading ? "Stop generating response" : "Send message"}
+                title={loading ? "Stop generating" : "Send message"}
+              >
+                {loading ? (
+                  <span className="generation-wave" aria-hidden="true">
+                    <i />
+                    <i />
+                    <i />
+                    <i />
+                    <i />
+                  </span>
+                ) : (
+                  <svg
+                    className="send-icon"
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    focusable="false"
+                  >
+                    <path d="m21 3-7.2 18-3.7-7.1L3 10.2 21 3Z" />
+                    <path d="M10.1 13.9 15 9" />
+                  </svg>
+                )}
+              </button>
+            </div>
+            {attachmentError && (
+              <p className="attachment-error" role="alert">
+                {attachmentError}
+              </p>
+            )}
+            {readingFiles && (
+              <div className="composer-footer">
+                <span className="upload-status" role="status">
+                  Preparing files…
+                </span>
+              </div>
+            )}
+            {isDraggingFiles && (
+              <div className="composer-drop-message" aria-hidden="true">
+                Drop images or text files to attach
+              </div>
+            )}
+          </form>
+        </main>
+      </div>
+      {libraryOpen && createPortal(
+        <div
+          className="library-modal-backdrop"
+          data-theme={theme}
+          style={{ "--library-offset": `${sidebarCollapsed ? 76 : sidebarWidth}px` }}
+          role="presentation"
+          onMouseDown={(event) => {
+            if (event.target === event.currentTarget) {
+              closeLibrary();
+            }
+          }}
+        >
+          <section
+            className={`library-glass-panel ${libraryClosing ? "is-closing" : ""}`}
+            id="helmora-library-modal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="helmora-library-title"
+            onMouseDown={(event) => event.stopPropagation()}
+          >
+            <header className="library-modal-header">
+              <div className="library-modal-heading">
+                <span className="library-modal-mark" aria-hidden="true">▥</span>
+                <div>
+                  <h2 id="helmora-library-title">Explore technologies</h2>
+                  <p>Choose a technology and explore its learning topics.</p>
+                </div>
+              </div>
+              <div className="library-modal-controls">
+                <span className="library-modal-tag">Library <b>{topicCount}</b></span>
+                <button
+                  className="library-modal-close"
+                  type="button"
+                  onClick={closeLibrary}
+                  aria-label="Close Library"
+                  title="Close Library"
+                >×</button>
+              </div>
+            </header>
+
+            <div className="library-modal-search-wrap">
+              {selectedLibraryStack && (
+                <button
+                  className="library-back-button"
+                  type="button"
+                  onClick={() => setSelectedLibraryStack("")}
+                >
+                  <span aria-hidden="true">←</span> All technologies
+                </button>
+              )}
+              <label className="library-modal-search">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="10.8" cy="10.8" r="6.8" />
+                  <path d="m16 16 4.5 4.5" />
+                </svg>
+                <input
+                  value={filter}
+                  onChange={(event) => setFilter(event.target.value)}
+                  placeholder={selectedLibraryStack ? "Search topics..." : "Search technologies..."}
+                  aria-label={selectedLibraryStack ? "Search topics" : "Search technologies"}
+                  autoFocus
+                />
+                {filter && (
+                  <button type="button" onClick={() => setFilter("")} aria-label="Clear search">×</button>
+                )}
+              </label>
+            </div>
+
+            <div className="library-modal-content">
+              {!selectedLibraryStack ? (
+                <div className="library-tech-grid">
+                  {filteredTopics.map((stack) => {
+                    const count = stack.categories.reduce((total, category) => total + category.items.length, 0);
+                    return (
+                      <button
+                        className="library-tech-card"
+                        type="button"
+                        key={stack.name}
+                        onClick={() => setSelectedLibraryStack(stack.name)}
+                      >
+                        <StackBrandIcon name={stack.name} fallback={stack.icon} />
+                        <span className="library-tech-card-copy">
+                          <strong>{stack.name}</strong>
+                          <small>{count} learning topics</small>
+                        </span>
+                        <span className="library-card-arrow" aria-hidden="true">↗</span>
+                      </button>
+                    );
+                  })}
+                  {filteredTopics.length === 0 && <p className="library-empty">No technologies match your search.</p>}
+                </div>
+              ) : (
+                <div className="library-topic-view">
+                  {filteredTopics.filter((stack) => stack.name === selectedLibraryStack).map((stack) => (
+                    <div className="library-topic-stack" key={stack.name}>
+                      <div className="library-selected-tech">
+                        <StackBrandIcon name={stack.name} fallback={stack.icon} />
+                        <div><strong>{stack.name}</strong><small>{stack.categories.reduce((total, category) => total + category.items.length, 0)} topics available</small></div>
+                      </div>
+                      <div className="library-category-grid">
+                        {stack.categories.map((category) => (
+                          <section className="library-topic-category" key={category.name}>
+                            <header><strong>{category.name}</strong><span>{category.items.length}</span></header>
+                            <div className="library-topic-list">
+                              {category.items.map((topic) => (
+                                <button
+                                  className={`library-topic-card ${activeTopic === topic ? "active" : ""}`}
+                                  type="button"
+                                  key={topic}
+                                  onClick={() => {
+                                    chooseTopic(topic);
+                                    closeLibrary();
+                                    setMobileLibraryOpen(false);
+                                  }}
+                                  title={`Ask Helmora about ${topic}`}
+                                >
+                                  <span>{topic}</span><span aria-hidden="true">↗</span>
+                                </button>
+                              ))}
+                            </div>
+                          </section>
+                        ))}
+                      </div>
+                    </div>
+                  ))}
+                  {filteredTopics.every((stack) => stack.name !== selectedLibraryStack) && (
+                    <p className="library-empty">No topics match your search in this technology.</p>
+                  )}
+                </div>
+              )}
+            </div>
+            <footer className="library-modal-footer">
+              <span>Helmora Learning Library</span>
+              <span>{topicCount} curated topics</span>
+            </footer>
+          </section>
+        </div>,
+        document.body
+      )}
+    </>
+  );
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .app-shell .message-actions,
-  .app-shell .message-action-button {
-    transition: none !important;
-  }
-}
-
-/* ==========================================================
-   HELMORA SIDEBAR — focused alignment and toggle corrections
-   ========================================================== */
-@media (min-width: 761px) {
-  /* The desktop toggle is outside <aside>, so sidebar overflow cannot clip it. */
-  .app-shell .sidebar-toggle-mobile { display: none !important; }
-
-  .app-shell .sidebar-toggle-desktop {
-    position: fixed !important;
-    z-index: 1200 !important;
-    top: 12px !important;
-    left: calc(var(--sidebar-width, 260px) - 50px) !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    box-sizing: border-box !important;
-    width: 38px !important;
-    min-width: 38px !important;
-    max-width: 38px !important;
-    height: 38px !important;
-    min-height: 38px !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    border: 1px solid var(--workspace-border, var(--ui-color-ddaf538ba5)) !important;
-    border-radius: 12px !important;
-    background: var(--workspace-surface, var(--ui-color-05a7ad3542)) !important;
-    color: var(--sidebar-text, var(--ui-color-fd9323d03b)) !important;
-    cursor: pointer;
-    transition:
-      left 260ms cubic-bezier(0.16, 1, 0.3, 1),
-      background-color 160ms ease,
-      border-color 160ms ease,
-      color 160ms ease,
-      transform 160ms ease !important;
-  }
-
-  .app-shell.sidebar-collapsed .sidebar-toggle-desktop {
-    left: calc(76px + 12px) !important;
-  }
-
-  .app-shell .sidebar-toggle-desktop:hover {
-    background: var(--workspace-surface-hover, var(--ui-color-b3a3e8cf62)) !important;
-    border-color: var(--workspace-accent, var(--ui-color-d04678e84f)) !important;
-    color: var(--workspace-accent, var(--ui-color-5859e32f23)) !important;
-    transform: translateY(-1px);
-  }
-
-  .app-shell .sidebar-toggle-desktop svg {
-    display: block !important;
-    width: 19px !important;
-    height: 19px !important;
-    fill: none !important;
-    stroke: currentColor !important;
-    stroke-width: 1.8 !important;
-    stroke-linecap: round !important;
-    stroke-linejoin: round !important;
-  }
-
-  /* All four navigation controls share the same button class and geometry. */
-  .app-shell .sidebar-nav-button {
-    box-sizing: border-box !important;
-    display: flex !important;
-    align-items: center !important;
-    width: 100% !important;
-    min-width: 0 !important;
-    height: 38px !important;
-    min-height: 38px !important;
-    margin: 2px 0 !important;
-    padding: 0 10px 0 0 !important;
-    gap: 10px !important;
-    border-radius: 9999px !important;
-  }
-
-  .app-shell .new-chat-button .sidebar-action-icon,
-  .app-shell .sidebar-back-button .sidebar-back-icon,
-  .app-shell .sidebar-quick-action .sidebar-quick-icon-slot,
-  .app-shell .sidebar-section-toggle .sidebar-section-icon {
-    box-sizing: border-box !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    width: 40px !important;
-    min-width: 40px !important;
-    max-width: 40px !important;
-    height: 38px !important;
-    min-height: 38px !important;
-    flex: 0 0 40px !important;
-    margin: 0 !important;
-    padding: 0 !important;
-  }
-
-  .app-shell .new-chat-button .sidebar-action-icon svg,
-  .app-shell .sidebar-back-button .sidebar-back-icon svg,
-  .app-shell .sidebar-quick-action .sidebar-quick-icon-slot svg,
-  .app-shell .sidebar-section-toggle .sidebar-section-icon svg {
-    display: block !important;
-    width: 19px !important;
-    min-width: 19px !important;
-    height: 19px !important;
-    min-height: 19px !important;
-    flex: 0 0 19px !important;
-  }
-
-  .app-shell .sidebar-section-toggle .sidebar-section-spacer {
-    flex: 1 1 auto !important;
-    min-width: 0 !important;
-  }
-
-  .app-shell .sidebar-section-toggle .topic-count {
-    flex: 0 0 auto !important;
-    margin-left: auto !important;
-  }
-
-  .app-shell .sidebar-section-toggle .sidebar-section-chevron {
-    flex: 0 0 15px !important;
-    margin-left: auto !important;
-  }
-
-  /* Minimized rail: identical square buttons, icon wrappers and vertical axis. */
-  .app-shell.sidebar-collapsed .sidebar-quick-actions {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: center !important;
-    justify-content: flex-start !important;
-    width: 40px !important;
-    min-width: 40px !important;
-    margin: 2px 0 8px !important;
-    padding: 0 !important;
-    gap: 4px !important;
-  }
-
-  .app-shell.sidebar-collapsed .new-chat-button,
-  .app-shell.sidebar-collapsed .sidebar-back-button,
-  .app-shell.sidebar-collapsed .sidebar-quick-action {
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    box-sizing: border-box !important;
-    width: 40px !important;
-    min-width: 40px !important;
-    max-width: 40px !important;
-    height: 38px !important;
-    min-height: 38px !important;
-    margin: 2px 0 !important;
-    padding: 0 !important;
-    gap: 0 !important;
-    border-radius: 10px !important;
-  }
-
-  .app-shell.sidebar-collapsed .sidebar-quick-actions .sidebar-quick-action {
-    margin: 0 !important;
-  }
-
-  .app-shell.sidebar-collapsed .new-chat-button .sidebar-action-icon,
-  .app-shell.sidebar-collapsed .sidebar-back-button .sidebar-back-icon,
-  .app-shell.sidebar-collapsed .sidebar-quick-action .sidebar-quick-icon-slot {
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    width: 40px !important;
-    min-width: 40px !important;
-    max-width: 40px !important;
-    height: 38px !important;
-    min-height: 38px !important;
-    flex: 0 0 40px !important;
-    margin: 0 !important;
-    padding: 0 !important;
-  }
-
-  .app-shell.sidebar-collapsed .sidebar-quick-action > span:not(.sidebar-quick-icon-slot),
-  .app-shell.sidebar-collapsed .new-chat-label,
-  .app-shell.sidebar-collapsed .sidebar-back-label {
-    display: none !important;
-  }
-
-  .app-shell.sidebar-collapsed .sidebar-quick-action .sidebar-quick-icon-slot svg {
-    display: block !important;
-    visibility: visible !important;
-    opacity: 1 !important;
-    width: 19px !important;
-    min-width: 19px !important;
-    height: 19px !important;
-    min-height: 19px !important;
-    flex: 0 0 19px !important;
-  }
-}
-
-/* Preserve the existing mobile in-header toggle behavior. */
-@media (max-width: 760px) {
-  .app-shell .sidebar-toggle-mobile {
-    display: flex !important;
-    position: relative !important;
-    left: auto !important;
-    top: auto !important;
-  }
-  .app-shell .sidebar-toggle-desktop { display: none !important; }
-}
+export default App;
