@@ -1630,20 +1630,6 @@ function App() {
             <div className="brand-copy">
               <strong className="cloudsaathi-wordmark">Helmora</strong>
             </div>
-            <button
-              className="sidebar-toggle sidebar-toggle-mobile"
-              type="button"
-              onClick={() => setMobileLibraryOpen((open) => !open)}
-              aria-label={mobileLibraryOpen ? "Close sidebar" : "Open sidebar"}
-              aria-expanded={mobileLibraryOpen}
-              title={mobileLibraryOpen ? "Close sidebar" : "Open sidebar"}
-            >
-              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                <rect x="3.5" y="4" width="17" height="16" rx="2.5" />
-                <path d="M9 4v16" />
-                <path d={sidebarCollapsed ? "m13 9 3 3-3 3" : "m16 9-3 3 3 3"} />
-              </svg>
-            </button>
           </div>
 
           <button
@@ -1724,7 +1710,7 @@ function App() {
               <span>Library</span>
             </button>
             <button
-              className="sidebar-quick-action"
+              className="sidebar-quick-action sidebar-nav-button"
               type="button"
               onClick={() => {
                 setLibraryOpen(false);
@@ -1912,10 +1898,28 @@ function App() {
         <button
           className="sidebar-toggle sidebar-toggle-desktop"
           type="button"
-          onClick={() => setSidebarCollapsed((collapsed) => !collapsed)}
-          aria-label={sidebarCollapsed ? "Expand sidebar" : "Collapse sidebar"}
-          aria-expanded={!sidebarCollapsed}
-          title={sidebarCollapsed ? "Expand sidebar" : "Collapse sidebar"}
+          onClick={() => {
+            if (window.matchMedia("(max-width: 760px)").matches) {
+              setMobileLibraryOpen((open) => !open);
+            } else {
+              setSidebarCollapsed((collapsed) => !collapsed);
+            }
+          }}
+          aria-label={
+            window.matchMedia("(max-width: 760px)").matches
+              ? (mobileLibraryOpen ? "Close sidebar" : "Open sidebar")
+              : (sidebarCollapsed ? "Expand sidebar" : "Collapse sidebar")
+          }
+          aria-expanded={
+            window.matchMedia("(max-width: 760px)").matches
+              ? mobileLibraryOpen
+              : !sidebarCollapsed
+          }
+          title={
+            window.matchMedia("(max-width: 760px)").matches
+              ? (mobileLibraryOpen ? "Close sidebar" : "Open sidebar")
+              : (sidebarCollapsed ? "Expand sidebar" : "Collapse sidebar")
+          }
         >
           <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
             <rect x="3.5" y="4" width="17" height="16" rx="2.5" />

@@ -13209,17 +13209,22 @@ body.sidebar-is-resizing {
 }
 
 /* ==========================================================
-   HELMORA SIDEBAR — focused alignment and toggle corrections
+   HELMORA SIDEBAR — single toggle + aligned collapsed rail
    ========================================================== */
-@media (min-width: 761px) {
-  /* The desktop toggle is outside <aside>, so sidebar overflow cannot clip it. */
-  .app-shell .sidebar-toggle-mobile { display: none !important; }
+.app-shell {
+  position: relative !important;
+  --sidebar-rail-width: 40px;
+}
 
+@media (min-width: 761px) {
+  /* One toggle only: this sibling sits in the brand header when expanded,
+     and just outside the 76px rail when collapsed. */
   .app-shell .sidebar-toggle-desktop {
-    position: fixed !important;
-    z-index: 1200 !important;
+    position: absolute !important;
+    z-index: 1300 !important;
     top: 12px !important;
     left: calc(var(--sidebar-width, 260px) - 50px) !important;
+    right: auto !important;
     display: flex !important;
     align-items: center !important;
     justify-content: center !important;
@@ -13231,28 +13236,26 @@ body.sidebar-is-resizing {
     min-height: 38px !important;
     margin: 0 !important;
     padding: 0 !important;
-    border: 1px solid var(--workspace-border, var(--ui-color-ddaf538ba5)) !important;
+    border: 1px solid var(--ui-color-ddaf538ba5) !important;
     border-radius: 12px !important;
-    background: var(--workspace-surface, var(--ui-color-05a7ad3542)) !important;
+    background: transparent !important;
     color: var(--sidebar-text, var(--ui-color-fd9323d03b)) !important;
-    cursor: pointer;
+    cursor: pointer !important;
+    transform: none !important;
     transition:
       left 260ms cubic-bezier(0.16, 1, 0.3, 1),
       background-color 160ms ease,
       border-color 160ms ease,
-      color 160ms ease,
-      transform 160ms ease !important;
+      color 160ms ease !important;
   }
 
   .app-shell.sidebar-collapsed .sidebar-toggle-desktop {
-    left: calc(76px + 12px) !important;
+    left: 88px !important;
   }
 
   .app-shell .sidebar-toggle-desktop:hover {
-    background: var(--workspace-surface-hover, var(--ui-color-b3a3e8cf62)) !important;
-    border-color: var(--workspace-accent, var(--ui-color-d04678e84f)) !important;
-    color: var(--workspace-accent, var(--ui-color-5859e32f23)) !important;
-    transform: translateY(-1px);
+    background: var(--ui-color-b3a3e8cf62) !important;
+    border-color: var(--ui-color-d04678e84f) !important;
   }
 
   .app-shell .sidebar-toggle-desktop svg {
@@ -13266,12 +13269,18 @@ body.sidebar-is-resizing {
     stroke-linejoin: round !important;
   }
 
-  /* All four navigation controls share the same button class and geometry. */
-  .app-shell .sidebar-nav-button {
+  /* Keep the brand row clear of any old in-brand toggle styling. */
+  .app-shell .brand .sidebar-toggle {
+    display: none !important;
+  }
+
+  /* Common dimensions and icon column for New chat, Home, Library and Recents. */
+  .app-shell .new-chat-button,
+  .app-shell .sidebar-back-button,
+  .app-shell .sidebar-quick-action {
     box-sizing: border-box !important;
     display: flex !important;
     align-items: center !important;
-    width: 100% !important;
     min-width: 0 !important;
     height: 38px !important;
     min-height: 38px !important;
@@ -13283,8 +13292,7 @@ body.sidebar-is-resizing {
 
   .app-shell .new-chat-button .sidebar-action-icon,
   .app-shell .sidebar-back-button .sidebar-back-icon,
-  .app-shell .sidebar-quick-action .sidebar-quick-icon-slot,
-  .app-shell .sidebar-section-toggle .sidebar-section-icon {
+  .app-shell .sidebar-quick-action .sidebar-quick-icon-slot {
     box-sizing: border-box !important;
     display: flex !important;
     align-items: center !important;
@@ -13301,9 +13309,10 @@ body.sidebar-is-resizing {
 
   .app-shell .new-chat-button .sidebar-action-icon svg,
   .app-shell .sidebar-back-button .sidebar-back-icon svg,
-  .app-shell .sidebar-quick-action .sidebar-quick-icon-slot svg,
-  .app-shell .sidebar-section-toggle .sidebar-section-icon svg {
+  .app-shell .sidebar-quick-action .sidebar-quick-icon-slot svg {
     display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
     width: 19px !important;
     min-width: 19px !important;
     height: 19px !important;
@@ -13311,22 +13320,34 @@ body.sidebar-is-resizing {
     flex: 0 0 19px !important;
   }
 
-  .app-shell .sidebar-section-toggle .sidebar-section-spacer {
-    flex: 1 1 auto !important;
-    min-width: 0 !important;
+  /* In collapsed mode, center the icon buttons on one shared vertical axis. */
+  .app-shell.sidebar-collapsed {
+    grid-template-columns: 76px minmax(0, 1fr) !important;
   }
 
-  .app-shell .sidebar-section-toggle .topic-count {
-    flex: 0 0 auto !important;
-    margin-left: auto !important;
+  .app-shell.sidebar-collapsed > .sidebar {
+    width: 76px !important;
+    min-width: 76px !important;
+    padding: 12px 18px !important;
+    overflow: hidden !important;
   }
 
-  .app-shell .sidebar-section-toggle .sidebar-section-chevron {
-    flex: 0 0 15px !important;
-    margin-left: auto !important;
+  .app-shell.sidebar-collapsed .brand {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 40px !important;
+    min-width: 40px !important;
+    margin: 0 0 12px !important;
+    padding: 0 !important;
+    gap: 0 !important;
   }
 
-  /* Minimized rail: identical square buttons, icon wrappers and vertical axis. */
+  .app-shell.sidebar-collapsed .brand-copy {
+    display: none !important;
+  }
+
   .app-shell.sidebar-collapsed .sidebar-quick-actions {
     display: flex !important;
     flex-direction: column !important;
@@ -13345,7 +13366,6 @@ body.sidebar-is-resizing {
     display: flex !important;
     align-items: center !important;
     justify-content: center !important;
-    box-sizing: border-box !important;
     width: 40px !important;
     min-width: 40px !important;
     max-width: 40px !important;
@@ -13393,15 +13413,20 @@ body.sidebar-is-resizing {
     min-height: 19px !important;
     flex: 0 0 19px !important;
   }
+
+  .app-shell.sidebar-collapsed .sidebar-section-toggle {
+    display: none !important;
+  }
 }
 
-/* Preserve the existing mobile in-header toggle behavior. */
+/* Mobile: the same single toggle opens/closes the drawer. */
 @media (max-width: 760px) {
-  .app-shell .sidebar-toggle-mobile {
+  .app-shell .sidebar-toggle-desktop {
+    position: absolute !important;
+    z-index: 1300 !important;
+    top: 12px !important;
+    left: 12px !important;
+    right: auto !important;
     display: flex !important;
-    position: relative !important;
-    left: auto !important;
-    top: auto !important;
   }
-  .app-shell .sidebar-toggle-desktop { display: none !important; }
 }
