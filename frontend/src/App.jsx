@@ -1617,13 +1617,15 @@ function App() {
   }
 
   function stopGenerating() {
+    if (!loading) return;
+
     requestVersionRef.current += 1;
 
     abortControllerRef.current?.abort();
-
     abortControllerRef.current = null;
 
     setLoading(false);
+    appendAssistantMessage("You stopped the generation", true);
   }
 
   function startNewChat() {
@@ -2665,6 +2667,13 @@ function App() {
                 maxLength={4000}
                 rows={1}
               />
+              <span
+                className="composer-model-hint"
+                aria-label={`Selected model: ${MODEL_OPTIONS.find((model) => model.id === selectedModel)?.name || "AI model"}`}
+                title={MODEL_OPTIONS.find((model) => model.id === selectedModel)?.name || "AI model"}
+              >
+                {MODEL_OPTIONS.find((model) => model.id === selectedModel)?.name || "AI model"}
+              </span>
               <button
                 className={`send-button ${loading ? "is-generating" : ""}`}
                 type={loading ? "button" : "submit"}

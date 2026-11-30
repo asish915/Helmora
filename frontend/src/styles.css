@@ -13675,3 +13675,48 @@ body.sidebar-is-resizing {
     display: flex !important;
   }
 }
+
+
+/* Quiet model indicator inside the composer, beside the send control. */
+.chat-main > .composer .composer-input-row {
+  position: relative;
+}
+
+.chat-main > .composer .composer-model-hint {
+  position: absolute;
+  right: 53px;
+  bottom: 7px;
+  z-index: 1;
+  display: block;
+  max-width: min(150px, 34%);
+  overflow: hidden;
+  color: var(--muted, #8392ab);
+  font-size: 9px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: .01em;
+  text-align: right;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  opacity: .42;
+  pointer-events: none;
+  user-select: none;
+}
+
+.chat-main > .composer .composer-input-row > textarea {
+  padding-right: 158px !important;
+}
+
+@media (max-width: 520px) {
+  .chat-main > .composer .composer-model-hint {
+    right: 47px;
+    bottom: 5px;
+    max-width: 96px;
+    font-size: 8px;
+    opacity: .36;
+  }
+
+  .chat-main > .composer .composer-input-row > textarea {
+    padding-right: 108px !important;
+  }
+}
