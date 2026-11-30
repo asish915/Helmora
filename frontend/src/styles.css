@@ -13207,3 +13207,116 @@ body.sidebar-is-resizing {
     transition: none !important;
   }
 }
+
+
+
+/* ==========================================
+   HELMORA SIDEBAR - TARGETED FIXES
+   ========================================== */
+
+/* Smooth sidebar collapse and expansion */
+.app-shell {
+  transition: grid-template-columns 220ms cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.sidebar {
+  transition:
+    padding 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    width 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 220ms cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+/* ------------------------------------------
+   FIX 1: Library and Recents icons
+   ------------------------------------------ */
+
+@media (min-width: 761px) {
+
+  .app-shell.sidebar-collapsed .sidebar-quick-actions {
+    display: flex !important;
+  }
+
+  /* Preserve icon containers */
+  .app-shell.sidebar-collapsed .sidebar-quick-action {
+    display: flex !important;
+    width: 46px !important;
+    height: 46px !important;
+    min-height: 46px !important;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 3px !important;
+  }
+
+  /* Hide only Library and Recents text labels */
+  .app-shell.sidebar-collapsed .sidebar-quick-action > span:not(.sidebar-quick-icon-slot) {
+    display: none !important;
+  }
+
+  /* Keep both SVG icon containers visible */
+  .app-shell.sidebar-collapsed .sidebar-quick-icon-slot {
+    display: grid !important;
+    width: 24px;
+    height: 24px;
+    flex: 0 0 24px;
+    place-items: center;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+
+  .app-shell.sidebar-collapsed .sidebar-quick-icon-slot svg {
+    display: block !important;
+    width: 22px !important;
+    height: 22px !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+}
+
+/* ------------------------------------------
+   FIX 2: Floating sidebar toggle
+   ------------------------------------------ */
+
+/* Expanded state: preserve existing header placement */
+.app-shell:not(.sidebar-collapsed) .sidebar-toggle {
+  position: relative;
+  left: auto;
+  top: auto;
+  transition:
+    left 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    background 160ms ease,
+    border-color 160ms ease,
+    color 160ms ease;
+}
+
+/* Collapsed state: move toggle outside sidebar rail */
+@media (min-width: 761px) {
+
+  .app-shell.sidebar-collapsed .sidebar-toggle {
+    position: fixed !important;
+    left: 76px !important;
+    top: 23px !important;
+    z-index: 1000;
+
+    margin: 0 !important;
+    transform: translateX(0);
+
+    transition:
+      left 220ms cubic-bezier(0.16, 1, 0.3, 1),
+      transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+      background 160ms ease,
+      border-color 160ms ease,
+      color 160ms ease;
+  }
+
+}
+
+/* Keep mobile sidebar behavior unchanged */
+@media (max-width: 760px) {
+  .sidebar-toggle {
+    position: relative;
+    left: auto;
+    top: auto;
+  }
+}
+
