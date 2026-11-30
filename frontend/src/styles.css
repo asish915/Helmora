@@ -13209,114 +13209,115 @@ body.sidebar-is-resizing {
 }
 
 
-
-/* ==========================================
-   HELMORA SIDEBAR - TARGETED FIXES
-   ========================================== */
-
-/* Smooth sidebar collapse and expansion */
-.app-shell {
-  transition: grid-template-columns 220ms cubic-bezier(0.16, 1, 0.3, 1) !important;
-}
-
-.sidebar {
-  transition:
-    padding 220ms cubic-bezier(0.16, 1, 0.3, 1),
-    width 220ms cubic-bezier(0.16, 1, 0.3, 1),
-    transform 220ms cubic-bezier(0.16, 1, 0.3, 1) !important;
-}
-
-/* ------------------------------------------
-   FIX 1: Library and Recents icons
-   ------------------------------------------ */
+/* ==========================================================
+   HELMORA SIDEBAR FIXES — Library/Recents icons + toggle
+   These overrides intentionally affect only the two requested
+   sidebar behaviors. Keep this block at the end of style.css.
+   ========================================================== */
 
 @media (min-width: 761px) {
-
+  /* Keep the Library and Recents icon slots visible in the rail.
+     Hide only their labels; title attributes continue to provide tooltips. */
   .app-shell.sidebar-collapsed .sidebar-quick-actions {
     display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    width: 100% !important;
+    margin: 6px 0 10px !important;
+    gap: 8px !important;
   }
 
-  /* Preserve icon containers */
   .app-shell.sidebar-collapsed .sidebar-quick-action {
     display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
     width: 46px !important;
+    min-width: 46px !important;
+    max-width: 46px !important;
     height: 46px !important;
     min-height: 46px !important;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding: 6px 3px !important;
+    flex: 0 0 46px !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
   }
 
-  /* Hide only Library and Recents text labels */
   .app-shell.sidebar-collapsed .sidebar-quick-action > span:not(.sidebar-quick-icon-slot) {
     display: none !important;
   }
 
-  /* Keep both SVG icon containers visible */
-  .app-shell.sidebar-collapsed .sidebar-quick-icon-slot {
-    display: grid !important;
-    width: 24px;
-    height: 24px;
-    flex: 0 0 24px;
-    place-items: center;
+  .app-shell.sidebar-collapsed .sidebar-quick-action > .sidebar-quick-icon-slot {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
     visibility: visible !important;
     opacity: 1 !important;
-  }
-
-  .app-shell.sidebar-collapsed .sidebar-quick-icon-slot svg {
-    display: block !important;
-    width: 22px !important;
-    height: 22px !important;
-    visibility: visible !important;
-    opacity: 1 !important;
-  }
-}
-
-/* ------------------------------------------
-   FIX 2: Floating sidebar toggle
-   ------------------------------------------ */
-
-/* Expanded state: preserve existing header placement */
-.app-shell:not(.sidebar-collapsed) .sidebar-toggle {
-  position: relative;
-  left: auto;
-  top: auto;
-  transition:
-    left 220ms cubic-bezier(0.16, 1, 0.3, 1),
-    background 160ms ease,
-    border-color 160ms ease,
-    color 160ms ease;
-}
-
-/* Collapsed state: move toggle outside sidebar rail */
-@media (min-width: 761px) {
-
-  .app-shell.sidebar-collapsed .sidebar-toggle {
-    position: fixed !important;
-    left: 76px !important;
-    top: 23px !important;
-    z-index: 1000;
-
+    width: 40px !important;
+    min-width: 40px !important;
+    max-width: 40px !important;
+    height: 40px !important;
+    min-height: 40px !important;
+    flex: 0 0 40px !important;
     margin: 0 !important;
-    transform: translateX(0);
+    padding: 0 !important;
+  }
 
+  .app-shell.sidebar-collapsed .sidebar-quick-action > .sidebar-quick-icon-slot svg {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    width: 21px !important;
+    min-width: 21px !important;
+    height: 21px !important;
+    min-height: 21px !important;
+    flex: 0 0 21px !important;
+    stroke: currentColor !important;
+  }
+
+  /* Expanded: preserve the toggle in the existing brand header. */
+  .app-shell:not(.sidebar-collapsed) .brand .sidebar-toggle {
+    position: relative !important;
+    left: auto !important;
+    top: auto !important;
     transition:
       left 220ms cubic-bezier(0.16, 1, 0.3, 1),
       transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
-      background 160ms ease,
+      background-color 160ms ease,
       border-color 160ms ease,
-      color 160ms ease;
+      color 160ms ease !important;
   }
 
+  /* Collapsed: override the older, more-specific position:static rule.
+     Fixed positioning takes the toggle out of the narrow sidebar layout. */
+  .app-shell.sidebar-collapsed .brand .sidebar-toggle {
+    position: fixed !important;
+    left: 76px !important;
+    top: 12px !important;
+    z-index: 1200 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 38px !important;
+    min-width: 38px !important;
+    max-width: 38px !important;
+    height: 38px !important;
+    min-height: 38px !important;
+    flex: 0 0 38px !important;
+    margin: 0 !important;
+    transform: translateX(0);
+    transition:
+      left 220ms cubic-bezier(0.16, 1, 0.3, 1),
+      transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+      background-color 160ms ease,
+      border-color 160ms ease,
+      color 160ms ease !important;
+  }
 }
 
-/* Keep mobile sidebar behavior unchanged */
+/* Do not change the existing mobile sidebar/toggle behavior. */
 @media (max-width: 760px) {
-  .sidebar-toggle {
-    position: relative;
-    left: auto;
-    top: auto;
+  .app-shell .brand .sidebar-toggle {
+    position: relative !important;
+    left: auto !important;
+    top: auto !important;
   }
 }
-
