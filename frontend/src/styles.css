@@ -13720,3 +13720,160 @@ body.sidebar-is-resizing {
     padding-right: 108px !important;
   }
 }
+
+
+/* ==========================================================
+   RECENTS — compact ChatGPT-like rows and opaque action menu
+   Scoped strictly to the Recents sidebar.
+   ========================================================== */
+
+/* Keep the existing outer Recents container/border as requested. */
+.app-shell .recent-list {
+  gap: 4px !important;
+}
+
+.app-shell .recent-group {
+  gap: 1px !important;
+}
+
+.app-shell .recent-group-label {
+  padding: 12px 12px 6px !important;
+  color: var(--text-tertiary, var(--muted)) !important;
+  font-size: 0.72rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.25 !important;
+  text-transform: none !important;
+}
+
+/* Each row gets its own stacking level; the open row rises above siblings. */
+.app-shell .recent-row {
+  z-index: 1 !important;
+  min-height: 36px !important;
+  height: 36px !important;
+  border-radius: 8px !important;
+  isolation: isolate;
+}
+
+.app-shell .recent-row.menu-open {
+  z-index: 100 !important;
+}
+
+.app-shell .recent-item {
+  min-height: 36px !important;
+  height: 36px !important;
+  padding: 0 10px !important;
+  border-radius: 8px !important;
+  font-size: 0.875rem !important;
+  font-weight: 400 !important;
+  line-height: 1.25 !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  white-space: nowrap !important;
+}
+
+.app-shell .recent-question-text {
+  min-width: 0 !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  white-space: nowrap !important;
+}
+
+.app-shell:not(.light-theme) .recent-row.is-active .recent-item {
+  background: rgba(255, 255, 255, 0.08) !important;
+}
+
+.app-shell.light-theme .recent-row.is-active .recent-item {
+  background: rgba(0, 0, 0, 0.06) !important;
+}
+
+.app-shell .recent-row:hover .recent-question-text,
+.app-shell .recent-row.menu-open .recent-question-text {
+  padding-right: 30px !important;
+  -webkit-mask-image: linear-gradient(to right, #000 70%, transparent 100%) !important;
+  mask-image: linear-gradient(to right, #000 70%, transparent 100%) !important;
+}
+
+.app-shell .recent-menu-trigger {
+  z-index: 3 !important;
+  right: 3px !important;
+  width: 28px !important;
+  height: 28px !important;
+  border-radius: 7px !important;
+}
+
+.app-shell .recent-context-menu {
+  position: absolute !important;
+  z-index: 9999 !important;
+  top: calc(100% - 1px) !important;
+  right: 2px !important;
+  width: 168px !important;
+  padding: 5px !important;
+  gap: 2px !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 12px !important;
+  background-color: #262626 !important;
+  background-image: none !important;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45) !important;
+  opacity: 1 !important;
+  isolation: isolate;
+}
+
+.app-shell.light-theme .recent-context-menu {
+  border-color: rgba(0, 0, 0, 0.1) !important;
+  background-color: #ffffff !important;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.18) !important;
+}
+
+.app-shell .recent-context-menu button {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  width: 100% !important;
+  min-height: 36px !important;
+  padding: 8px 12px !important;
+  gap: 10px !important;
+  border: 0 !important;
+  border-radius: 8px !important;
+  background: transparent !important;
+  color: var(--text-primary) !important;
+  font-size: 0.875rem !important;
+  font-weight: 400 !important;
+  line-height: 1.25 !important;
+  text-align: left !important;
+  white-space: nowrap !important;
+  opacity: 1 !important;
+}
+
+.app-shell .recent-context-menu button:hover,
+.app-shell .recent-context-menu button:focus-visible {
+  background: rgba(255, 255, 255, 0.09) !important;
+  outline: none;
+}
+
+.app-shell.light-theme .recent-context-menu button:hover,
+.app-shell.light-theme .recent-context-menu button:focus-visible {
+  background: rgba(0, 0, 0, 0.06) !important;
+}
+
+.app-shell .recent-context-menu button > span {
+  display: inline-flex;
+  flex: 0 0 16px;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  color: currentColor;
+  font-size: 15px;
+  line-height: 1;
+}
+
+.app-shell .recent-context-menu button.is-danger,
+.app-shell .recent-context-menu button.is-danger > span {
+  color: #ef6464 !important;
+}
+
+.app-shell .recent-context-menu button.is-danger:hover,
+.app-shell .recent-context-menu button.is-danger:focus-visible {
+  background: rgba(239, 68, 68, 0.12) !important;
+}
