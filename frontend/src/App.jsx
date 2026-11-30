@@ -55,6 +55,75 @@ const MODEL_OPTIONS = [
   },
 ];
 
+
+const CONVERSATIONS_STORAGE_KEY = "helmora-conversations";
+
+function createConversationId() {
+  return `chat-${Date.now()}-${Math.random().toString(36).slice(2, 9)}`;
+}
+
+function makeConversationTitle(prompt) {
+  const clean = String(prompt || "")
+    .replace(/\s+/g, " ")
+    .replace(/^[#>*\-\s]+/, "")
+    .trim();
+  if (!clean) return "New conversation";
+  const words = clean.split(" ");
+  const title = words.slice(0, 6).join(" ");
+  return words.length > 6 ? `${title}…` : title;
+}
+
+function loadSavedConversations() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(CONVERSATIONS_STORAGE_KEY) || "null");
+    if (Array.isArray(saved)) {
+      return saved
+        .filter((item) => item && typeof item.id === "string")
+        .map((item) => ({
+          id: item.id,
+          title: String(item.title || "New conversation"),
+          messages: Array.isArray(item.messages) ? item.messages : [],
+          createdAt: Number(item.createdAt) || Date.now(),
+          updatedAt: Number(item.updatedAt) || Number(item.createdAt) || Date.now(),
+          pinned: Boolean(item.pinned),
+        }));
+    }
+
+    // Migrate the old "recent questions" list into individually openable chats.
+    const legacy = JSON.parse(localStorage.getItem("cloudsaathi-recent") || "[]");
+    if (!Array.isArray(legacy)) return [];
+    return legacy
+      .filter((item) => typeof item === "string" && item.trim())
+      .map((item, index) => {
+        const timestamp = Date.now() - index * 1000;
+        return {
+          id: `legacy-${timestamp}-${index}`,
+          title: makeConversationTitle(item),
+          messages: [{ role: "user", text: item, timestamp }],
+          createdAt: timestamp,
+          updatedAt: timestamp,
+          pinned: false,
+        };
+      });
+  } catch {
+    return [];
+  }
+}
+
+function getConversationGroup(timestamp, now = new Date()) {
+  const date = new Date(timestamp || Date.now());
+  const today = new Date(now);
+  today.setHours(0, 0, 0, 0);
+  const yesterday = today.getTime() - 86400000;
+  const age = today.getTime() - new Date(date.getFullYear(), date.getMonth(), date.getDate()).getTime();
+
+  if (date >= today) return "Today";
+  if (date.getTime() >= yesterday && date < today) return "Yesterday";
+  if (age < 7 * 86400000) return "Previous 7 Days";
+  if (age < 30 * 86400000) return "Previous 30 Days";
+  return "Older";
+}
+
 const MODEL_STORAGE_KEY = "helmora-selected-model";
 const getSavedModel = () => {
   try {
@@ -948,13 +1017,13 @@ function App() {
     () => localStorage.getItem("cloudsaathi-theme") || "dark",
   );
 
-  const [recentlyAsked, setRecentlyAsked] = useState(() => {
-    try {
-      return JSON.parse(localStorage.getItem("cloudsaathi-recent") || "[]");
-    } catch {
-      return [];
-    }
-  });
+  const [conversations, setConversations] = useState(loadSavedConversations);
+  const [activeConversationId, setActiveConversationId] = useState(null);
+  const [recentMenuId, setRecentMenuId] = useState(null);
+  const [renamingConversationId, setRenamingConversationId] = useState(null);
+  const [renameValue, setRenameValue] = useState("");
+  const renameInputRef = useRef(null);
+  const renameCancelledRef = useRef(false);
 
   const [activeTopic, setActiveTopic] = useState("");
 
@@ -1304,11 +1373,53 @@ function App() {
   }, [isAttachmentMenuOpen]);
 
   useEffect(() => {
-    localStorage.setItem(
-      "cloudsaathi-recent",
-      JSON.stringify(recentlyAsked.slice(0, 5)),
-    );
-  }, [recentlyAsked]);
+    try {
+      localStorage.setItem(
+        CONVERSATIONS_STORAGE_KEY,
+        JSON.stringify(conversations.slice(0, 200)),
+      );
+    } catch (error) {
+      console.warn("Could not persist Helmora conversations.", error);
+    }
+  }, [conversations]);
+
+  // Keep the active conversation's complete message list in sync, including
+  // assistant replies, while leaving its chronological activity timestamp intact.
+  useEffect(() => {
+    if (!activeConversationId || messages.length === 0) return;
+    setConversations((current) => {
+      const exists = current.some((chat) => chat.id === activeConversationId);
+      if (!exists) return current;
+      const lastMessageAt = messages[messages.length - 1]?.timestamp || Date.now();
+      return current.map((chat) =>
+        chat.id === activeConversationId
+          ? { ...chat, messages, updatedAt: Math.max(chat.updatedAt || 0, lastMessageAt) }
+          : chat,
+      );
+    });
+  }, [messages, activeConversationId]);
+
+  useEffect(() => {
+    if (!renamingConversationId) return;
+    renameInputRef.current?.focus();
+    renameInputRef.current?.select();
+  }, [renamingConversationId]);
+
+  useEffect(() => {
+    if (!recentMenuId) return undefined;
+    const closeMenu = (event) => {
+      if (!event.target.closest?.(".recent-row")) setRecentMenuId(null);
+    };
+    const closeOnEscape = (event) => {
+      if (event.key === "Escape") setRecentMenuId(null);
+    };
+    document.addEventListener("pointerdown", closeMenu);
+    document.addEventListener("keydown", closeOnEscape);
+    return () => {
+      document.removeEventListener("pointerdown", closeMenu);
+      document.removeEventListener("keydown", closeOnEscape);
+    };
+  }, [recentMenuId]);
 
   async function send(text = input) {
     const pendingAttachments = attachments;
@@ -1343,28 +1454,44 @@ function App() {
           : attachment.content,
     }));
 
-    setRecentlyAsked((current) =>
-      [
-        question,
-        ...current.filter(
-          (item) => item.toLowerCase() !== question.toLowerCase(),
-        ),
-      ].slice(0, 5),
-    );
+    const conversationId = activeConversationId || createConversationId();
+    const userMessage = {
+      role: "user",
+      text: question,
+      timestamp: now,
+      attachments: messageAttachments,
+    };
+    const previousConversation = conversations.find((chat) => chat.id === conversationId);
+    const nextMessages = [
+      ...(editingMessageIndex !== null
+        ? messages.slice(0, editingMessageIndex)
+        : messages),
+      userMessage,
+    ];
+    const nextTitle =
+      previousConversation?.messages?.length
+        ? previousConversation.title
+        : makeConversationTitle(question);
+
+    setActiveConversationId(conversationId);
+    setConversations((current) => {
+      const existing = current.find((chat) => chat.id === conversationId);
+      const nextChat = {
+        id: conversationId,
+        title: existing?.title || nextTitle,
+        messages: nextMessages,
+        createdAt: existing?.createdAt || now,
+        updatedAt: now,
+        pinned: Boolean(existing?.pinned),
+      };
+      return [
+        nextChat,
+        ...current.filter((chat) => chat.id !== conversationId),
+      ].slice(0, 200);
+    });
 
     shouldScrollToBottomRef.current = true;
-
-    setMessages((current) => [
-      ...(editingMessageIndex !== null
-        ? current.slice(0, editingMessageIndex)
-        : current),
-      {
-        role: "user",
-        text: question,
-        timestamp: now,
-        attachments: messageAttachments,
-      },
-    ]);
+    setMessages(nextMessages);
     setEditingMessageIndex(null);
 
     setInput("");
@@ -1500,18 +1627,15 @@ function App() {
   }
 
   function startNewChat() {
-    // Invalidate and abort any response still returning from the previous conversation.
-
+    // Keep the previous conversation saved and open a clean, unsaved draft.
     requestVersionRef.current += 1;
-
     abortControllerRef.current?.abort();
-
     abortControllerRef.current = null;
-
     shouldScrollToBottomRef.current = false;
-
+    setActiveConversationId(null);
     setMessages([]);
-
+    setRecentMenuId(null);
+    setRenamingConversationId(null);
     setInput("");
 
     setAttachments([]);
@@ -1527,6 +1651,69 @@ function App() {
     setFilter("");
     setLibraryOpen(false);
     setSelectedLibraryStack("");
+  }
+
+  function openConversation(chat) {
+    requestVersionRef.current += 1;
+    abortControllerRef.current?.abort();
+    abortControllerRef.current = null;
+    setLoading(false);
+    setActiveConversationId(chat.id);
+    setMessages(chat.messages || []);
+    setInput("");
+    setAttachments([]);
+    setAttachmentError("");
+    setEditingMessageIndex(null);
+    setRecentMenuId(null);
+    setRenamingConversationId(null);
+    setLibraryOpen(false);
+    setShowRecentHistory(true);
+    shouldScrollToBottomRef.current = true;
+  }
+
+  function toggleConversationPin(chatId) {
+    setConversations((current) =>
+      current.map((chat) =>
+        chat.id === chatId ? { ...chat, pinned: !chat.pinned } : chat,
+      ),
+    );
+    setRecentMenuId(null);
+  }
+
+  function saveConversationRename(chatId) {
+    if (renameCancelledRef.current) {
+      renameCancelledRef.current = false;
+      setRenamingConversationId(null);
+      setRecentMenuId(null);
+      return;
+    }
+    const title = renameValue.trim();
+    if (title) {
+      setConversations((current) =>
+        current.map((chat) => chat.id === chatId ? { ...chat, title } : chat),
+      );
+    }
+    setRenamingConversationId(null);
+    setRecentMenuId(null);
+    renameCancelledRef.current = false;
+  }
+
+  function deleteConversation(chatId) {
+    setConversations((current) => current.filter((chat) => chat.id !== chatId));
+    if (activeConversationId === chatId) {
+      requestVersionRef.current += 1;
+      abortControllerRef.current?.abort();
+      abortControllerRef.current = null;
+      setLoading(false);
+      setActiveConversationId(null);
+      setMessages([]);
+      setInput("");
+      setAttachments([]);
+      setAttachmentError("");
+      setEditingMessageIndex(null);
+    }
+    setRecentMenuId(null);
+    setRenamingConversationId(null);
   }
 
   function closeLibrary() {
@@ -1573,6 +1760,86 @@ function App() {
   );
 
 
+
+  const renderRecentConversation = (chat) => (
+    <div
+      className={`recent-row${activeConversationId === chat.id ? " is-active" : ""}${recentMenuId === chat.id ? " menu-open" : ""}`}
+      key={chat.id}
+    >
+      {renamingConversationId === chat.id ? (
+        <input
+          ref={renameInputRef}
+          className="recent-rename-input"
+          value={renameValue}
+          aria-label="Rename conversation"
+          maxLength={80}
+          onChange={(event) => setRenameValue(event.target.value)}
+          onBlur={() => saveConversationRename(chat.id)}
+          onKeyDown={(event) => {
+            if (event.key === "Enter") {
+              event.preventDefault();
+              saveConversationRename(chat.id);
+            } else if (event.key === "Escape") {
+              event.preventDefault();
+              renameCancelledRef.current = true;
+              setRenamingConversationId(null);
+              setRecentMenuId(null);
+            }
+          }}
+        />
+      ) : (
+        <button
+          className="recent-item"
+          type="button"
+          onClick={() => openConversation(chat)}
+          title={chat.title}
+          aria-current={activeConversationId === chat.id ? "page" : undefined}
+        >
+          {chat.pinned && <span className="recent-pin-indicator" aria-hidden="true">⌖</span>}
+          <span className="recent-question-text">{chat.title}</span>
+        </button>
+      )}
+      <button
+        className="recent-menu-trigger"
+        type="button"
+        aria-label={`Actions for ${chat.title}`}
+        aria-haspopup="menu"
+        aria-expanded={recentMenuId === chat.id}
+        onClick={(event) => {
+          event.stopPropagation();
+          setRecentMenuId((current) => current === chat.id ? null : chat.id);
+        }}
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="5" cy="12" r="1" />
+          <circle cx="12" cy="12" r="1" />
+          <circle cx="19" cy="12" r="1" />
+        </svg>
+      </button>
+      {recentMenuId === chat.id && (
+        <div className="recent-context-menu" role="menu">
+          <button type="button" role="menuitem" onClick={() => toggleConversationPin(chat.id)}>
+            <span aria-hidden="true">{chat.pinned ? "⌖" : "⌖"}</span>
+            {chat.pinned ? "Unpin" : "Pin"}
+          </button>
+          <button
+            type="button"
+            role="menuitem"
+            onClick={() => {
+              setRenameValue(chat.title);
+              setRenamingConversationId(chat.id);
+              setRecentMenuId(null);
+            }}
+          >
+            <span aria-hidden="true">✎</span> Rename
+          </button>
+          <button className="is-danger" type="button" role="menuitem" onClick={() => deleteConversation(chat.id)}>
+            <span aria-hidden="true">⌫</span> Delete
+          </button>
+        </div>
+      )}
+    </div>
+  );
 
   const beginMentorTransition = () => {
     if (landingExiting) return;
@@ -1796,45 +2063,36 @@ function App() {
             </svg>
           </button>
 
-          {showRecentHistory && (
+          {showRecentHistory && !sidebarCollapsed && (
             <section className="recently-asked" id="recent-conversations-content" aria-label="Recent conversations">
               <div className="recent-list">
-                {recentlyAsked.map((item, index) => (
-                  <div className="recent-row" key={`${item}-${index}`}>
-                    <button
-                      className="recent-item"
-                      type="button"
-                      onClick={() => send(item)}
-                      title={item}
-                    >
-                      <span className="recent-dot" />
-
-                      <span className="recent-question-text">{item}</span>
-                    </button>
-
-                    <button
-                      className="recent-delete"
-                      type="button"
-                      onClick={() =>
-                        setRecentlyAsked((current) =>
-                          current.filter((_, i) => i !== index),
-                        )
-                      }
-                      aria-label={`Delete recent question: ${item}`}
-                      title="Delete this question"
-                    >
-                      <svg viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M3 6h18" />
-
-                        <path d="M8 6V4h8v2" />
-
-                        <path d="m19 6-1 14H6L5 6" />
-
-                        <path d="M10 11v5M14 11v5" />
-                      </svg>
-                    </button>
-                  </div>
-                ))}
+                {conversations.length === 0 ? (
+                  <div className="recent-empty">No recent chats yet</div>
+                ) : (
+                  <>
+                    {conversations.some((chat) => chat.pinned) && (
+                      <div className="recent-group">
+                        <div className="recent-group-label"><span aria-hidden="true">⌖</span> Pinned</div>
+                        {conversations
+                          .filter((chat) => chat.pinned)
+                          .sort((a, b) => b.updatedAt - a.updatedAt)
+                          .map((chat) => renderRecentConversation(chat))}
+                      </div>
+                    )}
+                    {["Today", "Yesterday", "Previous 7 Days", "Previous 30 Days", "Older"].map((group) => {
+                      const groupChats = conversations
+                        .filter((chat) => !chat.pinned && getConversationGroup(chat.updatedAt) === group)
+                        .sort((a, b) => b.updatedAt - a.updatedAt);
+                      if (!groupChats.length) return null;
+                      return (
+                        <div className="recent-group" key={group}>
+                          <div className="recent-group-label">{group}</div>
+                          {groupChats.map((chat) => renderRecentConversation(chat))}
+                        </div>
+                      );
+                    })}
+                  </>
+                )}
               </div>
             </section>
           )}
